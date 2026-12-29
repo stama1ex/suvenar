@@ -1,0 +1,159 @@
+/* Подвал: контакты, ссылки, обязательный текст конкурса, имя бренда точками. */
+
+.site-footer {
+  position: relative;
+  overflow: clip;
+  padding-bottom: var(--bottom-nav-height);
+  border-top: 1px solid var(--border);
+}
+
+.site-footer__heading {
+  margin-bottom: 1.1rem;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--muted-foreground);
+}
+
+.site-footer__grid {
+  display: grid;
+  gap: 3rem;
+  padding-block: clamp(3.5rem, 6vw, 6rem) clamp(3rem, 5vw, 5rem);
+}
+
+.site-footer__contacts {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.site-footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.site-footer__socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-footer__list li + li {
+  margin-top: 0.7rem;
+}
+
+.site-footer__grid li {
+  font-size: 1.0625rem;
+}
+
+.site-footer__disclaimer {
+  display: grid;
+  gap: 0.75rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--border);
+  text-wrap: pretty;
+}
+
+.site-footer__disclaimer p {
+  max-width: 60rem;
+}
+
+.site-footer__legal {
+  display: grid;
+  gap: 0.9rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.site-footer__tagline {
+  max-width: 34rem;
+  text-wrap: pretty;
+}
+
+.site-footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
+@media (hover: hover) {
+  .site-footer a:hover,
+  .site-footer__links button:hover {
+    color: var(--primary);
+  }
+}
+
+/* Имя бренда из точек: контур надписи и сетка кружков — две маски, видно их пересечение. */
+.site-footer__wordmark {
+  --dot: clamp(3.4px, 0.5vw, 9px);
+  --dots: radial-gradient(circle, #000 36%, transparent 42%) 0 0 / var(--dot) var(--dot);
+  position: relative;
+  aspect-ratio: 696 / 84;
+  margin-top: clamp(2rem, 5vw, 5rem);
+  background: color-mix(in oklch, var(--foreground) 38%, var(--background));
+  -webkit-mask: url('../img/wordmark.svg') 63% 0 / 103.4% auto no-repeat, var(--dots);
+  -webkit-mask-composite: source-in;
+  mask: url('../img/wordmark.svg') 63% 0 / 103.4% auto no-repeat, var(--dots);
+  mask-composite: intersect;
+}
+
+.site-footer__wordmark::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle 16rem at var(--spot-x, -20rem) var(--spot-y, 0), var(--primary), transparent);
+  opacity: 0;
+  transition: opacity 450ms ease;
+}
+
+@media (hover: hover) {
+  .site-footer__wordmark:hover::before {
+    opacity: 1;
+  }
+}
+
+@media (min-width: 640px) {
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-footer__contacts {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-footer__grid {
+    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+  }
+
+  .site-footer__contacts {
+    grid-column: auto;
+  }
+}
+
+@media (min-width: 1280px) {
+  .site-footer__legal {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 2.5rem;
+  }
+}
+
+/* Пока скрипт не построил шапку и подвал, видны простые ссылки. */
+.plain-nav,
+.plain-footer p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+}
+
+.plain-footer {
+  display: grid;
+  gap: 1.5rem;
+  padding-block: 3rem;
+}

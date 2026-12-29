@@ -1,0 +1,244 @@
+/* Повторяющиеся детали: кнопки, шапка страницы, числа, разделы в две колонки. */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3.25rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius);
+  font-family: var(--font-poster);
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: 0.005em;
+  text-align: center;
+  text-transform: uppercase;
+  color: var(--primary-foreground);
+  background: var(--primary);
+  transition: scale 160ms var(--ease), color 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.button--ghost {
+  color: var(--foreground);
+  background: transparent;
+  box-shadow: inset 0 0 0 2px color-mix(in oklch, var(--foreground) 24%, transparent);
+}
+
+.button:active {
+  scale: 0.98;
+}
+
+.button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+@media (min-width: 640px) {
+  .button {
+    padding: 0 1.5rem;
+    white-space: nowrap;
+  }
+}
+
+@media (hover: hover) {
+  .button:not(:disabled):hover {
+    color: var(--background);
+    background: var(--foreground);
+  }
+
+  .button--ghost:not(:disabled):hover {
+    box-shadow: inset 0 0 0 2px var(--foreground);
+  }
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.icon-button {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius);
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+.count-badge {
+  position: absolute;
+  top: 0;
+  left: calc(50% + 0.25rem);
+  min-width: 1.125rem;
+  padding-inline: 0.25rem;
+  border-radius: 1rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.125rem;
+  text-align: center;
+  color: var(--primary-foreground);
+  background: var(--primary);
+  box-shadow: 0 0 0 2px var(--background);
+}
+
+.poster-link {
+  font-family: var(--font-poster);
+  font-size: clamp(2.5rem, 4.6vw, 5rem);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  transition: color 200ms ease;
+}
+
+.text-link {
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: underline 1px;
+  text-underline-offset: 0.28em;
+}
+
+@media (hover: hover) {
+  .icon-button:hover {
+    color: var(--primary);
+  }
+
+  .text-link:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+/* Заголовок внутренних страниц. --word-em — ширина самого длинного слова, см. js/lib/headline.js. */
+.page-head {
+  display: grid;
+  gap: 2rem;
+  padding-block: clamp(2.25rem, 6vw, 6rem) clamp(2rem, 4.5vw, 4.5rem);
+}
+
+.page-head__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(1.25rem, 2.2vw, 2.25rem);
+}
+
+.page-title {
+  max-width: 9em;
+  font-size: min(clamp(3.75rem, 11.5vw, 12rem), calc(var(--col) / var(--word-em)));
+  line-height: 0.86;
+}
+
+.page-text {
+  max-width: 40rem;
+  font-size: clamp(1.0625rem, 1.35vw, 1.375rem);
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+}
+
+@media (min-width: 1024px) {
+  .page-head--aside {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: 3.5rem;
+    padding-block: clamp(2rem, 3.4vw, 3.5rem);
+  }
+
+  .page-head--aside .page-title {
+    font-size: min(clamp(4.5rem, 8.4vw, 10rem), calc(46vw / var(--word-em)));
+  }
+}
+
+/* Крупные числа с подписью. */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  max-width: 9.5rem;
+}
+
+.stats dt {
+  order: 2;
+  font-size: 0.875rem;
+  line-height: 1.35;
+  color: var(--muted-foreground);
+}
+
+.stats dd {
+  font-size: clamp(2.75rem, 4.4vw, 4.5rem);
+  line-height: 0.8;
+}
+
+/* Раздел: название слева держится при прокрутке, содержимое справа. */
+.split {
+  display: grid;
+  gap: 1.25rem;
+  padding-block: clamp(2rem, 4.2vw, 4.25rem);
+  border-top: 1px solid var(--border);
+  scroll-margin-top: var(--header-height);
+}
+
+.split__title {
+  font-size: clamp(2.5rem, 1.6rem + 3vw, 5rem);
+  line-height: 0.86;
+  overflow-wrap: break-word;
+}
+
+.split__note {
+  margin-top: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--muted-foreground);
+}
+
+.split__text {
+  max-width: 40rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+}
+
+@media (min-width: 1024px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 3.5rem;
+  }
+
+  .split__head {
+    position: sticky;
+    top: calc(var(--header-height) + 1.75rem);
+    align-self: start;
+  }
+}
+
+/* Выгоды для партнёров. */
+.benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.benefits li {
+  display: grid;
+  gap: 0.6rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid color-mix(in oklch, currentcolor 16%, transparent);
+}
+
+.benefits .headline {
+  font-size: clamp(1.875rem, 2.4vw, 2.5rem);
+}
+
+.benefits p {
+  text-wrap: pretty;
+  color: var(--muted-foreground);
+}

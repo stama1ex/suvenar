@@ -1,686 +1,758 @@
 {
- "HomePage": {
-  "meta": {
-   "title": "Suveniruri cu realitate augmentată",
-   "description": "Magneți, farfurii, felicitări și brelocuri care prind viață în camera telefonului: îndreptați camera spre imagine și ea devine o scenă 3D. Fără aplicație. Prețuri en-gros pentru magazine."
+  "HomePage": {
+    "meta": {
+      "title": "Suveniruri cu realitate augmentată",
+      "description": "Magneți, farfurii, felicitări și brelocuri care prind viață în camera telefonului: îndreptați camera spre imagine și ea devine o scenă 3D. Fără aplicație. Prețuri en-gros pentru magazine."
+    },
+    "ar_demo_title": "Încearcă chiar acum",
+    "ar_demo_subtitle": "Scanează codul cu telefonul și îndreaptă camera spre magnetul de pe ecran — imaginea prinde viață. Iar suvenirul îl poți roti în 3D.",
+    "ar_demo_tab_ar": "Marker AR",
+    "ar_demo_tab_3d": "Model 3D",
+    "ar_demo_marker_caption": "Îndreaptă aici camera telefonului",
+    "ar_demo_drag": "Trage pentru a roti",
+    "ar_demo_swipe": "Glisează lateral pentru a roti",
+    "ar_demo_loading": "Se încarcă modelul 3D…",
+    "ar_demo_failed": "Modelul 3D nu s-a încărcat",
+    "ar_demo_phone_title": "Însuflețește magnetul direct de pe ecran",
+    "ar_demo_qr_label": "Cod QR: deschide animația magnetului pe telefon",
+    "ar_demo_step_scan": "Scanează codul cu camera telefonului",
+    "ar_demo_step_point": "Îndreaptă telefonul spre magnetul de pe ecran",
+    "ar_demo_show_marker": "Arată magnetul",
+    "ar_demo_step_watch": "Privește cum imaginea prinde viață",
+    "ar_demo_touch_title": "Însuflețește magnetul cu camera",
+    "ar_demo_touch_text": "Îndreaptă camera spre un suvenir cu cod QR — sau deschide această pagină pe calculator și îndreaptă telefonul spre ecran.",
+    "ar_demo_open_camera": "Deschide camera",
+    "ar_demo_watch": "Vezi fără cameră",
+    "ar_demo_3d_title": "Rotește suvenirul în 3D",
+    "ar_demo_3d_text": "Chiar acest magnet — privește relieful din toate părțile.",
+    "hero_title": "Un suvenir care",
+    "hero_title_accent": "prinde viață",
+    "hero_subtitle": "Scanați codul QR de pe suvenir. Imaginea prinde viață în 3D direct în browserul telefonului, fără aplicație.",
+    "stat_products": "{count, plural, one {suvenir} few {suvenire} other {de suveniruri}} în catalog",
+    "stat_collections": "{count, plural, one {colecție} few {colecții} other {de colecții}} și materiale",
+    "stat_categories": "{count, plural, one {categorie} few {categorii} other {de categorii}} de produse",
+    "hero_video_step_point": "Îndreaptă",
+    "hero_video_step_scan": "Scanează",
+    "hero_video_step_alive": "Însuflețește",
+    "hero_video_alive": "Prinde viață",
+    "hero_video_pause": "Pune videoclipul pe pauză",
+    "hero_video_play": "Redă videoclipul",
+    "hero_video_on_screen": "Pe ecran",
+    "hero_video_in_hand": "În mână",
+    "hero_video_souvenir": "Doar un suvenir",
+    "hero_video_from_print": "Dintr-o imagine plată",
+    "hero_video_3d": "O scenă 3D",
+    "hero_video_magnet": "Magnetul",
+    "hero_video_relief": "Relief în volum",
+    "categories_title": "Ce facem",
+    "categories_subtitle": "{live, plural, =0 {Deocamdată nicio categorie nu este la vânzare} =1 {O categorie este deja la vânzare} =2 {Două categorii sunt deja la vânzare} =3 {Trei categorii sunt deja la vânzare} =4 {Patru categorii sunt deja la vânzare} =5 {Cinci categorii sunt deja la vânzare} =6 {Șase categorii sunt deja la vânzare} other {# categorii sunt deja la vânzare}}{soon, plural, =0 {.} =1 {, încă una urmează.} =2 {, alte două urmează.} other {, alte # urmează.}}",
+    "category_go": "Catalog",
+    "lens_hint": "Telefonul poate fi mutat",
+    "lens_pause": "Oprește telefonul",
+    "lens_play": "Continuă prezentarea",
+    "how_title": "Cum funcționează",
+    "how_subtitle": "Trei pași de la raft până la o scenă 3D în mâinile tale.",
+    "how_hint": "Derulează mai jos",
+    "how_scan_open": "Deschide animația",
+    "how_alive_loading": "Se încarcă animația…",
+    "how_step_1_title": "Alege suvenirul",
+    "how_step_1_text": "Magnet, farfurie sau felicitare — fiecare are propriul cod QR.",
+    "how_step_2_title": "Scanează codul QR",
+    "how_step_2_text": "Camera telefonului deschide pagina AR. Nimic de instalat.",
+    "how_step_3_title": "Privește cum prinde viață",
+    "how_step_3_text": "Îndreaptă camera spre imagine și ea devine o scenă 3D chiar pe ecran.",
+    "how_preview_title": "Iată cum prinde viață magnetul",
+    "how_preview_description": "Așa va prinde viață suvenirul când îndreptați camera spre el în realitate. Aici puteți vedea demonstrația fără cameră.",
+    "how_preview_unavailable": "Demonstrația nu este disponibilă momentan. Încercați din nou mai târziu.",
+    "partner_title": "Vindeți suveniruri?",
+    "partner_text": "Partenerii primesc prețuri en-gros pentru suveniruri cu realitate augmentată și un cont personal cu istoricul comenzilor.",
+    "partner_cta": "Trimite cererea",
+    "install_title": "Suvenar pe ecranul telefonului",
+    "install_text": "Adăugați site-ul pe ecranul principal: catalogul, comenzile și contul de partener se deschid dintr-o atingere, pe tot ecranul și fără bara de adrese. Nu e nevoie de magazinul de aplicații.",
+    "install_cta": "Instalează",
+    "install_cta_note": "Pictograma va apărea lângă celelalte aplicații.",
+    "install_ios_1": "Apăsați „Partajează” — în Safari poate fi în meniul „•••”",
+    "install_ios_2": "Alegeți „Adaugă pe ecranul principal”",
+    "install_ios_3": "Apăsați „Adaugă” — pictograma apare pe ecran",
+    "install_android_1": "Deschideți meniul browserului",
+    "install_android_2": "Alegeți „Instalați aplicația” sau „Adăugați pe ecranul de pornire”",
+    "install_android_3": "Confirmați — pictograma apare pe ecran",
+    "install_done_title": "Gata — Suvenar e pe ecran",
+    "install_done_text": "Deschideți site-ul din pictograma de pe ecranul principal: pornește imediat, pe tot ecranul."
   },
-  "ar_demo_title": "Încearcă chiar acum",
-  "ar_demo_subtitle": "Scanează codul cu telefonul și îndreaptă camera spre magnetul de pe ecran — imaginea prinde viață. Iar suvenirul îl poți roti în 3D.",
-  "ar_demo_tab_ar": "Marker AR",
-  "ar_demo_tab_3d": "Model 3D",
-  "ar_demo_marker_caption": "Îndreaptă aici camera telefonului",
-  "ar_demo_drag": "Trage pentru a roti",
-  "ar_demo_swipe": "Glisează lateral pentru a roti",
-  "ar_demo_loading": "Se încarcă modelul 3D…",
-  "ar_demo_failed": "Modelul 3D nu s-a încărcat",
-  "ar_demo_phone_title": "Însuflețește magnetul direct de pe ecran",
-  "ar_demo_qr_label": "Cod QR: deschide animația magnetului pe telefon",
-  "ar_demo_step_scan": "Scanează codul cu camera telefonului",
-  "ar_demo_step_point": "Îndreaptă telefonul spre magnetul de pe ecran",
-  "ar_demo_show_marker": "Arată magnetul",
-  "ar_demo_step_watch": "Privește cum imaginea prinde viață",
-  "ar_demo_touch_title": "Însuflețește magnetul cu camera",
-  "ar_demo_touch_text": "Îndreaptă camera spre un suvenir cu cod QR — sau deschide această pagină pe calculator și îndreaptă telefonul spre ecran.",
-  "ar_demo_open_camera": "Deschide camera",
-  "ar_demo_watch": "Vezi fără cameră",
-  "ar_demo_3d_title": "Rotește suvenirul în 3D",
-  "ar_demo_3d_text": "Chiar acest magnet — privește relieful din toate părțile.",
-  "hero_title": "Un suvenir care",
-  "hero_title_accent": "prinde viață",
-  "hero_subtitle": "Scanați codul QR de pe suvenir. Imaginea prinde viață în 3D direct în browserul telefonului, fără aplicație.",
-  "stat_products": "{count, plural, one {suvenir} few {suvenire} other {de suveniruri}} în catalog",
-  "stat_collections": "{count, plural, one {colecție} few {colecții} other {de colecții}} și materiale",
-  "stat_categories": "{count, plural, one {categorie} few {categorii} other {de categorii}} de produse",
-  "hero_video_step_point": "Îndreaptă",
-  "hero_video_step_scan": "Scanează",
-  "hero_video_step_alive": "Însuflețește",
-  "hero_video_alive": "Prinde viață",
-  "hero_video_pause": "Pune videoclipul pe pauză",
-  "hero_video_play": "Redă videoclipul",
-  "hero_video_on_screen": "Pe ecran",
-  "hero_video_in_hand": "În mână",
-  "hero_video_souvenir": "Doar un suvenir",
-  "hero_video_from_print": "Dintr-o imagine plată",
-  "hero_video_3d": "O scenă 3D",
-  "hero_video_magnet": "Magnetul",
-  "hero_video_relief": "Relief în volum",
-  "categories_title": "Ce facem",
-  "categories_subtitle": "{live, plural, =0 {Deocamdată nicio categorie nu este la vânzare} =1 {O categorie este deja la vânzare} =2 {Două categorii sunt deja la vânzare} =3 {Trei categorii sunt deja la vânzare} =4 {Patru categorii sunt deja la vânzare} =5 {Cinci categorii sunt deja la vânzare} =6 {Șase categorii sunt deja la vânzare} other {# categorii sunt deja la vânzare}}{soon, plural, =0 {.} =1 {, încă una urmează.} =2 {, alte două urmează.} other {, alte # urmează.}}",
-  "category_go": "Catalog",
-  "lens_hint": "Telefonul poate fi mutat",
-  "lens_pause": "Oprește telefonul",
-  "lens_play": "Continuă prezentarea",
-  "how_title": "Cum funcționează",
-  "how_subtitle": "Trei pași de la raft până la o scenă 3D în mâinile tale.",
-  "how_hint": "Derulează mai jos",
-  "how_scan_open": "Deschide animația",
-  "how_alive_loading": "Se încarcă animația…",
-  "how_step_1_title": "Alege suvenirul",
-  "how_step_1_text": "Magnet, farfurie sau felicitare — fiecare are propriul cod QR.",
-  "how_step_2_title": "Scanează codul QR",
-  "how_step_2_text": "Camera telefonului deschide pagina AR. Nimic de instalat.",
-  "how_step_3_title": "Privește cum prinde viață",
-  "how_step_3_text": "Îndreaptă camera spre imagine și ea devine o scenă 3D chiar pe ecran.",
-  "how_preview_title": "Iată cum prinde viață magnetul",
-  "how_preview_description": "Așa va prinde viață suvenirul când îndreptați camera spre el în realitate. Aici puteți vedea demonstrația fără cameră.",
-  "how_preview_unavailable": "Demonstrația nu este disponibilă momentan. Încercați din nou mai târziu.",
-  "partner_title": "Vindeți suveniruri?",
-  "partner_text": "Partenerii primesc prețuri en-gros pentru suveniruri cu realitate augmentată și un cont personal cu istoricul comenzilor.",
-  "partner_cta": "Trimite cererea",
-  "install_title": "Suvenar pe ecranul telefonului",
-  "install_text": "Adăugați site-ul pe ecranul principal: catalogul, comenzile și contul de partener se deschid dintr-o atingere, pe tot ecranul și fără bara de adrese. Nu e nevoie de magazinul de aplicații.",
-  "install_cta": "Instalează",
-  "install_cta_note": "Pictograma va apărea lângă celelalte aplicații.",
-  "install_ios_1": "Apăsați „Partajează” — în Safari poate fi în meniul „•••”",
-  "install_ios_2": "Alegeți „Adaugă pe ecranul principal”",
-  "install_ios_3": "Apăsați „Adaugă” — pictograma apare pe ecran",
-  "install_android_1": "Deschideți meniul browserului",
-  "install_android_2": "Alegeți „Instalați aplicația” sau „Adăugați pe ecranul de pornire”",
-  "install_android_3": "Confirmați — pictograma apare pe ecran",
-  "install_done_title": "Gata — Suvenar e pe ecran",
-  "install_done_text": "Deschideți site-ul din pictograma de pe ecranul principal: pornește imediat, pe tot ecranul."
- },
- "ContactsPage": {
-  "meta": {
-   "title": "Contact Suvenar",
-   "description": "Contactați-l pe Yuri Stamat, fondatorul Suvenar, pentru colaborări, consultanță AR/VR și comenzi de suveniruri."
+  "ContactsPage": {
+    "meta": {
+      "title": "Contact Suvenar",
+      "description": "Contactați-l pe Yuri Stamat, fondatorul Suvenar, pentru colaborări, consultanță AR/VR și comenzi de suveniruri."
+    },
+    "title": "Iuri Stamat",
+    "description": "Fondator și lider al Suvenar. Contactați-mă pentru colaborări, consultanță și servicii.",
+    "contact_title": "Luați legătura",
+    "services_title": "Servicii",
+    "phone": "Telefon: +373 680 33 007",
+    "email": "Email: info@suvenar.com",
+    "telegram": "Telegram: @Starion_digital",
+    "instagram": "Instagram: @starion_digital",
+    "youtube": "YouTube: @suvenar_com",
+    "services": {
+      "ar_souvenirs": "Suveniruri AR personalizate",
+      "ar_vr_consulting": "Consultanță AR/VR",
+      "souvenir_design": "Design și dezvoltare de suveniruri"
+    }
   },
-  "title": "Iuri Stamat",
-  "description": "Fondator și lider al Suvenar. Contactați-mă pentru colaborări, consultanță și servicii.",
-  "contact_title": "Luați legătura",
-  "services_title": "Servicii",
-  "phone": "Telefon: +373 680 33 007",
-  "email": "Email: info@suvenar.com",
-  "telegram": "Telegram: @Starion_digital",
-  "instagram": "Instagram: @starion_digital",
-  "youtube": "YouTube: @suvenar_com",
-  "services": {
-   "ar_souvenirs": "Suveniruri AR personalizate",
-   "ar_vr_consulting": "Consultanță AR/VR",
-   "souvenir_design": "Design și dezvoltare de suveniruri"
+  "PartnerBenefits": {
+    "title_1": "Prețuri en-gros",
+    "text_1": "Prețurile dumneavoastră apar direct în catalog după autentificare.",
+    "title_2": "Cont personal",
+    "text_2": "Comenzile și istoricul lor într-un singur loc.",
+    "title_3": "Realitate augmentată",
+    "text_3": "Clientul îndreaptă camera telefonului, iar suvenirul prinde viață. Fără aplicație."
+  },
+  "Header": {
+    "skip_to_content": "Salt la conținut",
+    "logo": "Suvenar",
+    "open_menu": "Deschide Meniu",
+    "menu": "Meniu",
+    "home": "Acasă",
+    "categories": "Suveniruri",
+    "contacts": "Contacte",
+    "contact_call": "Sunați-ne",
+    "contact_telegram": "Scrieți-ne pe Telegram",
+    "contact_email": "Scrieți-ne pe e-mail",
+    "language": "Limbă",
+    "soon": "În curând",
+    "my_account": "Contul meu",
+    "email_recommended": "Recomandăm să asociați un email în setările contului",
+    "partners": "Parteneri",
+    "where_to_buy": "Unde cumpărați",
+    "models_count": "{count, plural, one {# model} few {# modele} other {# de modele}}",
+    "menu_how": "Cum funcționează",
+    "tab_home": "Acasă",
+    "tab_where": "Magazine",
+    "tab_orders": "Comenzi",
+    "tab_admin": "Admin",
+    "bottom_nav": "Secțiunile site-ului",
+    "picker_title": "Ce suveniruri vă interesează?",
+    "picker_hint": "Alegeți tipul — vă arătăm toate modelele",
+    "order_cta": "Plasează o comandă",
+    "order_title": "Cu ce începem?",
+    "order_hint": "Alegeți tipul de suvenir și se deschide catalogul cu prețuri"
+  },
+  "Categories": {
+    "magnet": {
+      "name": "Magnete",
+      "description": "Magnete interactive cu realitate augmentată."
+    },
+    "plate": {
+      "name": "Farfurii",
+      "description": "Farfurii suvenir frumoase cu realitate augmentată."
+    },
+    "card": {
+      "name": "Felicitări",
+      "description": "Felicitări cu realitate augmentată (AR)."
+    },
+    "keychain": {
+      "name": "Brelocuri",
+      "description": "Brelocuri cu realitate augmentată și personalizare expresivă."
+    },
+    "statue": {
+      "name": "Statuete",
+      "description": "Figurine ale diverselor personalități și locuri."
+    },
+    "ball": {
+      "name": "Globuri de sticlă",
+      "description": "Globuri de sticlă cu diverse scene."
+    }
+  },
+  "Catalog": {
+    "meta": {
+      "description": "Magneți din marmură, lemn și metal cu imagini din Moldova: îndreptați camera telefonului spre unul și imaginea prinde viață.",
+      "description_plates": "Farfurii suvenir cu imagini din Moldova care prind viață în camera telefonului.",
+      "description_cards": "Explorați colecția noastră de felicitări cu realitate augmentată, unde fiecare design prinde viață cu AR.",
+      "description_keychains": "Explorați colecția noastră de brelocuri cu realitate augmentată și personalizare expresivă.",
+      "description_statues": "Descoperiți statuetele noastre suvenir — figurine ale unor personalități și locuri celebre."
+    },
+    "magnets_title": "Catalog Magnete",
+    "plates_title": "Catalog Farfurii",
+    "cards_title": "Catalog Felicitări",
+    "keychains_title": "Catalog Brelocuri",
+    "statues_title": "Catalog Statuete",
+    "prev_category": "Înapoi la: {name}",
+    "next_category": "Mergi la: {name}",
+    "search_placeholder": "Căutare după articol sau denumire...",
+    "article": "Articol",
+    "add_to_order": "Adaugă în comandă",
+    "product_page": "Pagina produsului",
+    "buy_title": "Vreți să cumpărați?",
+    "buy_text": "Se vând în magazine de suveniruri și librării din toată Moldova.",
+    "buy_cta": "Unde cumpărați",
+    "retail_link": "Unde le găsiți în magazine",
+    "partner_cta_short": "Vindeți suveniruri?",
+    "partner_cta_description": "Înregistrați-vă ca partener pentru a vedea prețurile și a plasa comenzi direct",
+    "partner_cta_button": "Trimiteți cerere de parteneriat",
+    "in_cart_qty": "În comandă: {qty} buc.",
+    "add_more": "Adaugă încă",
+    "remove_from_cart": "Elimină din comandă",
+    "items_count": "{count} în catalog",
+    "flip_side": "Arată cealaltă parte",
+    "side_front": "Față",
+    "side_back": "Verso",
+    "price_on_request": "Preț la cerere",
+    "no_price_hint": "Pentru acest produs încă nu v-a fost stabilit un preț. Scrieți-ne și îl adăugăm, ca să-l puteți comanda.",
+    "qty_label": "Cantitate",
+    "qty_decrease": "Cu unul mai puțin",
+    "qty_increase": "Cu unul mai mult"
+  },
+  "ExampleBlock": {
+    "model_failed": "Modelul 3D nu s-a încărcat. Verificați conexiunea și reîncărcați pagina.",
+    "try_product": "Vizualizare 3D",
+    "try_hint": "Chiar suvenirul — privește-l din toate părțile",
+    "drag_hint": "Trageți pentru a roti · rotița sau două degete pentru zoom",
+    "ar_note": "În realitate prinde viață: scanați codul QR și îndreptați camera spre suvenir"
+  },
+  "Scene": {
+    "loading": "Încărcare {progress}%"
+  },
+  "Footer": {
+    "contents": "Cuprins",
+    "tagline": "Suveniruri cu realitate augmentată: magneți, farfurii și felicitări care prind viață în camera telefonului.",
+    "channel": "Canalul nostru de YouTube",
+    "channel_text": "Filme scurte despre suvenirurile noastre și despre lumile care se deschid în spatele codurilor QR.",
+    "channel_subscribe": "Abonează-te",
+    "channel_watch": "Vezi „{title}” pe YouTube",
+    "channel_play": "Redă videoclipul",
+    "channel_pause": "Pune videoclipul pe pauză",
+    "catalog": "Catalog",
+    "how": "Cum funcționează",
+    "where_to_buy": "Unde cumpărați",
+    "partnership": "Deveniți partener",
+    "contact": "Contact",
+    "back_to_top": "Sus",
+    "company": "Companie",
+    "contacts": "Contacte",
+    "copyright": "© 2026 suvenar.com. Toate drepturile rezervate.",
+    "terms": "Condiții de utilizare",
+    "privacy": "Politica de confidențialitate"
+  },
+  "ThemeToggle": {
+    "toggle": "Schimbă Tema",
+    "light": "Luminos",
+    "dark": "Întunecat",
+    "mono": "Monocrom",
+    "system": "Sistem"
+  },
+  "PrivacyPolicy": {
+    "meta": {
+      "description": "Ce date colectează site-ul Suvenar, în ce scop, cui le transmite și cum le puteți controla."
+    },
+    "title": "Politica de confidențialitate",
+    "introduction": "Ce colectăm pe acest site, în ce scop, cui transmitem datele și cum le puteți controla. Fără vorbe generale: mai jos este descris ceea ce se întâmplă în realitate.",
+    "lastUpdated": "Ultima actualizare",
+    "lastUpdatedDate": "19 noiembrie 2026",
+    "contact": "Întrebări despre date: info@suvenar.com",
+    "sections": [
+      {
+        "id": "controller",
+        "title": "Cine răspunde de datele dumneavoastră",
+        "text": "Operatorul de date este S.R.L. Starion Digital (Republica Moldova), proprietarul site-ului suvenar.com și al vizualizatorului de realitate augmentată de la ar3d.io. Pentru orice chestiune legată de date, inclusiv cereri de acces sau de ștergere, scrieți la info@suvenar.com ori sunați la +373 680 33 007; răspundem în termen de 30 de zile. Nu avem un responsabil separat cu protecția datelor — cererile sunt tratate de conducerea companiei."
+      },
+      {
+        "id": "dataCollection",
+        "title": "Ce date colectăm",
+        "text": "Colectăm exact ceea ce este necesar pentru funcționarea site-ului și nimic în plus:",
+        "items": [
+          "Vizitatorii catalogului: date tehnice ale cererii — adresa IP, tipul browserului și al dispozitivului, adresa paginii. Acestea ajung automat la furnizorul de găzduire și sunt necesare pentru funcționarea și protecția site-ului.",
+          "Contorul de vizite ale site-ului: câți vizitatori diferiți și câte vizualizări de pagini au fost într-o zi. Serverul recunoaște vizitatorul după o amprentă ireversibilă calculată din adresa IP și șirul browserului cu o cheie secretă, iar amprenta ajunge imediat într-un contor probabilistic (HyperLogLog), care poate doar să numere valorile distincte: nu se păstrează nici amprenta, nici adresa IP. Pentru aceasta nu se folosesc cookie-uri sau stocarea browserului; zona de administrare și paginile „însuflețirilor” nu sunt numărate. Contorul numără separat și țara din care vin vizitatorii: țara este determinată de furnizorul de găzduire (Vercel) după adresa IP, iar în contor ajunge doar codul țării — adresa în sine nu se păstrează.",
+          "Cererea de colaborare: numărul de telefon, numele de utilizator și parola alese de dumneavoastră, opțional e-mailul, adresa și un mesaj. Se păstrează și adresa IP a expeditorului: de la o singură adresă se acceptă cel mult două cereri pe zi, de aceea adresa este păstrată două zile, apoi este ștearsă.",
+          "Contul de partener: numele, numele de utilizator, telefonul, e-mailul și adresa, prețurile dumneavoastră și rolul în sistem. Parola este păstrată doar sub formă de hash ireversibil — nu o putem citi nici noi, nici cineva care ar obține acces la baza de date.",
+          "Comenzile: produsele și cantitățile, sumele, observațiile și adresa de livrare, data, precum și cine a plasat efectiv comanda — dumneavoastră sau un manager în numele dumneavoastră. Se păstrează și istoricul modificărilor comenzii.",
+          "Autentificările: pentru fiecare sesiune activă — identificatorul browserului (User-Agent), data creării și a ultimei utilizări, precum și denumirea pe care ați dat-o sesiunii, dacă ați dat una. Jetoanele propriu-zise se păstrează sub formă de hash. Pentru fiecare browser din care v-ați autentificat păstrăm hash-ul etichetei device și data ultimei autentificări: pe baza lor, o sesiune nouă primește înapoi denumirea anterioară.",
+          "Confirmarea e-mailului și recuperarea parolei: adresa, hash-ul codului de unică folosință, numărul de încercări și termenul de valabilitate.",
+          "Vizualizatorul de realitate augmentată: contorul de scanări; etapele unei vizionări (pagina deschisă, camera permisă, suvenirul găsit) cu limba, țara determinată după adresa IP, tipul dispozitivului și al browserului; detalii tehnice despre erori. Pentru ca o vizionare repetată de pe același telefon să nu fie numărată ca una nouă, serverul calculează din adresa IP și șirul browserului o amprentă ireversibilă, cu o cheie secretă. Pentru aceasta nu se păstrează nimic în browser, iar adresa IP în sine nu se păstrează în aceste înregistrări."
+        ]
+      },
+      {
+        "id": "camera",
+        "title": "Camera în realitatea augmentată",
+        "text": "Pagina de „însuflețire” cere acces la cameră — fără el suvenirul nu poate fi recunoscut. Imaginea de la cameră este prelucrată integral pe dispozitivul dumneavoastră, de către browser: nu ajunge pe serverele noastre, nu este înregistrată și nu este stocată. Nu primim nici cadre, nici fotografii, nici ceea ce s-a nimerit în cadru lângă suvenir. Permisiunea este acordată de browser și o puteți retrage oricând din setările lui."
+      },
+      {
+        "id": "purposes",
+        "title": "În ce scop și în ce temei",
+        "text": "Fiecare categorie de date are un scop concret:",
+        "items": [
+          "Afișarea site-ului și protejarea lui împotriva supraîncărcării și a ghicirii parolelor — interesul nostru legitim.",
+          "Examinarea cererii de colaborare și crearea contului — demersuri făcute la cererea dumneavoastră înainte de încheierea contractului.",
+          "Ținerea contului, primirea și executarea comenzilor, evidența decontărilor — executarea contractului cu dumneavoastră.",
+          "Contactarea dumneavoastră în legătură cu o cerere sau o comandă — executarea contractului și interesul legitim.",
+          "Păstrarea informațiilor despre livrări relevante pentru contabilitate — îndeplinirea unei obligații legale.",
+          "Numărarea scanărilor și observarea locului în care o vizionare nu reușește, ca să știm ce „însuflețiri” sunt căutate și dacă funcționează — interes legitim. Aceste înregistrări nu conțin nume sau date de contact, iar amprenta dispozitivului nu poate fi transformată înapoi în adresă IP.",
+          "Numărarea vizitelor site-ului, ca să știm câți oameni îl folosesc — interes legitim. Contorul nu conține nume, adrese IP sau amprentele înseși.",
+          "Pe acest site nu există reclamă, creare de profiluri și nici decizii automate cu privire la dumneavoastră, iar în pagini nu sunt rețele publicitare."
+        ]
+      },
+      {
+        "id": "cookies",
+        "title": "Cookie-uri și stocare locală",
+        "text": "Pe site nu există analitică terță sau rețele publicitare: nu plasăm niciun cookie al unei terțe părți, iar vizitele sunt numărate de serverul nostru, fără cookie-uri, așa cum este descris mai sus. Tot ce se păstrează în browserul dumneavoastră îi este necesar site-ului și poate fi șters oricând din browser — acesta va uita pur și simplu limba, tema și coșul:",
+        "items": [
+          "session și session_bind — autentificarea în cont. Nu sunt accesibile scripturilor din pagină; sunt valabile șapte zile de la ultima activitate, dar nu mai mult de 30 de zile de la autentificare; se șterg la ieșire.",
+          "device — o etichetă a browserului pe baza căreia, la următoarea autentificare, sesiunii i se redă denumirea pe care ați dat-o („De acasă”). Se pune la autentificare, nu este accesibilă scripturilor din pagină, se păstrează până la 400 de zile de la ultima autentificare și nu se șterge la ieșire; noi păstrăm doar hash-ul ei.",
+          "sd_auth — un indiciu pentru pagină că sunteți autentificat (ca partener sau ca angajat), pentru ca antetul să afișeze imediat butoanele potrivite. Nu conține parolă sau jeton, durează până la 30 de zile și se șterge la ieșire.",
+          "locale — limba site-ului: cea aleasă din meniu sau limba paginii pe care ați deschis-o printr-o adresă care conține limba (de exemplu, /en/) ori din rezultatele căutării. Se păstrează un an și nu se șterge la ieșire.",
+          "theme — tema aleasă; se păstrează în browser fără termen.",
+          "cart-storage și cart-owner — coșul: ce ați pus deoparte pentru comandă și al cui este, ca un alt partener care se autentifică pe același dispozitiv să nu-l vadă. Rămâne în browserul dumneavoastră și ajunge la noi doar când plasați comanda; se șterge la ieșire.",
+          "cookieConsent — însemnarea că ați citit notificarea din partea de jos a ecranului, ca să nu fie afișată din nou; se păstrează fără termen.",
+          "sd-logged-out și sd-chunk-reload — însemnări de serviciu în memoria filei (sessionStorage): prima afișează mesajul despre ieșire după reîncărcarea paginii, a doua împiedică reîncărcarea paginii în buclă după o actualizare a site-ului. Dispar când închideți fila.",
+          "sd-staff-device — doar pe dispozitivele angajaților noștri: o însemnare ca vizitele lor să nu intre în contorul de vizite. Tot acolo browserul păstrează setările panoului de administrare — filtrele, notificările citite, aspectul listelor, setările de imprimare a etichetelor. Vizitatorilor nu li se pune nimic din toate acestea."
+        ]
+      },
+      {
+        "id": "sharing",
+        "title": "Cui transmitem datele",
+        "text": "Nu vindem date și nu le transmitem pentru reclama nimănui. Ele sunt văzute doar de furnizorii fără de care site-ul nu funcționează, fiecare în partea lui:",
+        "items": [
+          "găzduirea site-ului (Vercel Inc., SUA) — procesează cererile și ține jurnalele tehnice;",
+          "baza de date (Neon Inc., servere la Frankfurt, UE) — păstrează conturile, comenzile și cererile;",
+          "stocarea de obiecte și rețeaua de livrare Cloudflare R2 — imaginile produselor, fișierele de realitate augmentată și copiile de rezervă;",
+          "serverul de e-mail al domeniului nostru — mesajele cu coduri de confirmare, de autentificare și de recuperare a parolei, înștiințarea despre aprobarea cererii, notificările despre schimbarea statusului comenzii, iar angajaților noștri — înștiințările despre modificările făcute de partener într-o comandă;",
+          "Telegram (Telegram FZ-LLC) — în chaturile noastre de lucru ajung înștiințarea despre fiecare cerere nouă, cu telefonul, adresa, numele de utilizator și mesajul solicitantului; un mesaj și un fișier pentru fiecare comandă, cu denumirea, telefonul și adresa partenerului, adresa de livrare, comentariul, pozițiile și sumele; alertele de serviciu și rapoartele despre erorile site-ului — de exemplu, numele de utilizator pentru care cineva încearcă să ghicească parola;",
+          "Upstash — păstrează pentru scurt timp contoare de frecvență a cererilor legate de adresa IP, de numele de utilizator sau de adresa de e-mail, pentru a limita ghicirea parolelor, trimiterea în masă a codurilor, ghicirea adreselor „însuflețirilor” și umflarea contoarelor, și păstrează contoarele de vizite ale site-ului — pe zile până la 400 de zile, contorul total fără termen; din ele nu se pot extrage nici adrese IP, nici amprente;",
+          "în plus, datele pot fi divulgate la cererea întemeiată a unei autorități publice."
+        ]
+      },
+      {
+        "id": "transfers",
+        "title": "Transferuri în afara țării",
+        "text": "O parte dintre acești furnizori se află în afara Republicii Moldova și a Spațiului Economic European, în primul rând în SUA. Transferul are loc în temeiul clauzelor contractuale standard ale acestor furnizori și este necesar pentru funcționarea site-ului: nu avem servere proprii. Dacă doriți să știți exact ce furnizori sunt implicați astăzi, scrieți-ne — lista de mai sus este ținută la zi."
+      },
+      {
+        "id": "retention",
+        "title": "Cât timp păstrăm datele",
+        "text": "Datele trăiesc exact atât cât sunt necesare:",
+        "items": [
+          "contul de partener și conținutul lui — cât durează colaborarea și până când cereți ștergerea;",
+          "comenzile — atât cât cer regulile contabile; o comandă ștearsă stă șapte zile în coșul de gunoi, apoi este ștearsă definitiv;",
+          "cererile de colaborare — cererea neexaminată se păstrează până la decizie; cea aprobată rămâne împreună cu contul partenerului; cea respinsă se șterge la 6 luni după refuz. Adresa IP a expeditorului se șterge după două zile, iar hash-ul parolei păstrat odată cu cererea — imediat ce s-a luat o decizie asupra ei;",
+          "sesiunile de autentificare — șapte zile de la ultima activitate, dar nu mai mult de 30 de zile de la autentificare, apoi se șterg; o sesiune încheiată manual încetează imediat să funcționeze și se șterge după o zi;",
+          "etichetele dispozitivelor de autentificare (device) — până la 400 de zile de la ultima autentificare;",
+          "codurile de unică folosință — sunt valabile 10 minute; un cod folosit se șterge imediat, unul nefolosit — la o zi după expirare;",
+          "evenimentele vizualizatorului de realitate augmentată — 180 de zile, apoi sunt comasate în totaluri zilnice, fără identificatorii vizionărilor; amprentele dispozitivelor pentru contorul de scanări unice — 400 de zile;",
+          "jurnalul de acțiuni din panoul de administrare — doi ani; erorile site-ului și alertele de securitate din el — șase luni;",
+          "contoarele de vizite ale site-ului — pe zile, până la 400 de zile; contorul total al vizitatorilor unici se păstrează fără termen, dar este doar un număr total: din el nu se pot extrage nici adrese, nici amprente;",
+          "copiile de rezervă ale bazei de date — se fac în fiecare noapte; se păstrează copiile din ultimele 7 zile, câte una pentru fiecare dintre ultimele 5 săptămâni și pentru fiecare dintre ultimele 12 luni, iar cele mai vechi se șterg automat. O copie pe care verificarea de noapte o consideră suspectă se păstrează separat pentru analiză și se șterge, de asemenea, automat după 12 luni. Datele șterse la cererea dumneavoastră dispar din copii pe măsură ce acestea se rotesc, cel târziu după 12 luni."
+        ]
+      },
+      {
+        "id": "security",
+        "title": "Cum protejăm datele",
+        "text": "Site-ul funcționează numai prin HTTPS. Parolele sunt păstrate ca hash bcrypt, iar jetoanele de autentificare ca hash SHA-256; cookie-urile de autentificare nu pot fi citite de scripturile din pagină și nu sunt trimise către alte site-uri. Accesul în panoul de administrare este împărțit pe roluri: un manager de comenzi nu vede setările, iar un partener obișnuit vede doar prețurile și comenzile sale. Frecvența încercărilor de autentificare, a trimiterii codurilor și a depunerii cererilor este limitată. Niciun sistem nu oferă garanție deplină, așa că depinde mult și de dumneavoastră: folosiți o parolă pe care nu o mai folosiți nicăieri și încheiați sesiunile de care nu mai aveți nevoie din setările profilului."
+      },
+      {
+        "id": "rights",
+        "title": "Drepturile dumneavoastră",
+        "text": "Puteți exercita oricând drepturile de mai jos. Trimiteți cererea la info@suvenar.com — răspundem în 30 de zile și putem cere confirmarea că sunteți titularul contului, ca să nu transmitem datele unei persoane străine:",
+        "items": [
+          "să aflați ce date deținem despre dumneavoastră și să primiți o copie a lor;",
+          "să corectați inexactitățile — o parte din date se pot modifica direct în setările profilului;",
+          "să cereți ștergerea datelor, dacă nu mai sunt necesare pentru contract și legea nu ne obligă să le păstrăm;",
+          "să restricționați prelucrarea sau să vă opuneți acesteia, atunci când se întemeiază pe interesul nostru legitim;",
+          "să primiți datele într-un format prelucrabil automat;",
+          "să depuneți o plângere la autoritatea de supraveghere — în Moldova, Centrul Național pentru Protecția Datelor cu Caracter Personal (datepersonale.md), iar în UE, autoritatea din țara dumneavoastră."
+        ]
+      },
+      {
+        "id": "children",
+        "title": "Copiii",
+        "text": "Site-ul se adresează adulților: catalogul cu prețuri angro și contul sunt destinate companiilor și întreprinzătorilor, iar conturi nu deschidem persoanelor sub 18 ani. Vizualizatorul de realitate augmentată este deschis tuturor și nu cere nici înregistrare, nici vreo informație despre persoană. Dacă bănuiți că un copil ne-a lăsat datele sale, scrieți-ne și le vom șterge."
+      },
+      {
+        "id": "changes",
+        "title": "Modificarea politicii",
+        "text": "Politica se actualizează atunci când se schimbă site-ul însuși — de exemplu, dacă apare un furnizor nou sau un formular nou. Noua redacție se publică aici, cu data modificării. Dacă modificarea este importantă și îi privește pe parteneri, o vom anunța și în cont sau la datele de contact indicate."
+      }
+    ]
+  },
+  "Terms": {
+    "meta": {
+      "description": "Condițiile de utilizare a site-ului Suvenar: catalogul de suveniruri, contul de partener și vizualizatorul de realitate augmentată."
+    },
+    "title": "Condiții de utilizare",
+    "introduction": "Regulile după care funcționează site-ul Suvenar: vitrina de suveniruri, contul partenerului angro și vizualizatorul de realitate augmentată. Deschizând și folosind site-ul, acceptați aceste condiții.",
+    "lastUpdated": "Ultima actualizare",
+    "lastUpdatedDate": "19 noiembrie 2026",
+    "contact": "Întrebări despre condiții: info@suvenar.com, +373 680 33 007",
+    "sections": [
+      {
+        "id": "about",
+        "title": "Despre site și despre aceste condiții",
+        "text": "Site-ul suvenar.com și vizualizatorul de realitate augmentată de la ar3d.io sunt administrate de S.R.L. Starion Digital (Republica Moldova), titularul mărcii Suvenar — în continuare „noi”. Aici prezentăm suvenirurile pe care le producem, primim cereri de colaborare angro, ținem contul de partener și găzduim paginile de „însuflețire” a suvenirurilor. Aceste condiții se aplică tuturor secțiunilor și sunt completate de Politica de confidențialitate. Dacă nu sunteți de acord cu ele, vă rugăm să nu folosiți site-ul."
+      },
+      {
+        "id": "catalog",
+        "title": "Catalog și prețuri",
+        "text": "Catalogul are caracter informativ și nu constituie o ofertă publică. Produsul real poate diferi de fotografie și de previzualizarea 3D: suvenirurile sunt lucrate manual, iar loturile diferă ca nuanță și textură. Gama, caracteristicile și disponibilitatea se schimbă fără preaviz. Vânzare cu amănuntul prin site nu există: prețurile se văd doar după autentificare, sunt individuale pentru fiecare partener și reprezintă informație comercială — vă rugăm să nu le transmiteți terților."
+      },
+      {
+        "id": "partnerAccount",
+        "title": "Accesul partenerilor",
+        "text": "Contul se deschide pe bază de cerere: indicați un număr de telefon, alegeți un nume de utilizator și o parolă, iar opțional adăugați un e-mail și o adresă. Examinăm cererile manual și putem refuza fără a motiva. Datele de acces sunt ale dumneavoastră: păstrați-le confidențiale, nu folosiți un singur cont pentru mai mulți angajați și răspundeți pentru tot ce se face din contul dumneavoastră. O autentificare este valabilă șapte zile de la ultima activitate, dar nu mai mult de 30 de zile, după care este nevoie de una nouă; sesiunile active se văd în setările profilului și oricare dintre ele poate fi încheiată. Dacă indicați un e-mail, acesta este confirmat printr-un cod de unică folosință, iar recuperarea parolei se face tot prin el. La încălcarea acestor condiții, accesul poate fi suspendat sau închis."
+      },
+      {
+        "id": "orders",
+        "title": "Comenzi",
+        "text": "O comandă plasată în cont este oferta dumneavoastră de a cumpăra, nu un contract încheiat. Ea primește starea „nouă” și așteaptă confirmarea noastră; până atunci, produsele, cantitățile și termenele pot fi ajustate, iar comanda poate fi anulată de oricare dintre părți. Suma finală se calculează după prețurile dumneavoastră din momentul confirmării, iar TVA se adaugă acolo unde se aplică. Site-ul nu încasează plăți: plata, livrarea, recepția și returul se convin direct — la telefon, pe e-mail sau pe Telegram."
+      },
+      {
+        "id": "ar",
+        "title": "Realitatea augmentată",
+        "text": "Un suvenir cu cod QR deschide pagina de „însuflețire”: browserul cere acces la cameră, îndreptați camera spre suvenirul propriu-zis, iar deasupra lui apare un videoclip sau un model 3D. Imaginea de la cameră este prelucrată în întregime pe dispozitivul dumneavoastră — noi nu o primim, nu o înregistrăm și nu o păstrăm. Aveți nevoie de un browser modern, de conexiune la internet și de lumină suficientă; pe unele dispozitive și în browserele integrate — de exemplu, în mesagerii — realitatea augmentată poate să nu pornească. Nu garantăm funcționarea neîntreruptă a vizualizatorului și putem modifica, dezactiva sau muta anumite „însuflețiri”, inclusiv la cererea clientului pentru care au fost create."
+      },
+      {
+        "id": "content",
+        "title": "Drepturile asupra materialelor",
+        "text": "Textele, fotografiile, designul, sigla, modelele 3D și scenele AR de pe site ne aparțin sau sunt folosite de noi în mod legal. Ele nu pot fi copiate, publicate, prelucrate sau folosite comercial fără acordul nostru scris; puteți însă face liber trimiteri către paginile site-ului. Dacă ne transmiteți materiale pentru realizarea unui suvenir sau a unei „însuflețiri” — fotografii, video, sigle, muzică, modele —, confirmați că aveți dreptul să o faceți și ne permiteți să le stocăm, să le prelucrăm și să le afișăm în măsura necesară executării comenzii."
+      },
+      {
+        "id": "prohibited",
+        "title": "Ce nu este permis",
+        "text": "Folosind site-ul, vă angajați să nu:",
+        "items": [
+          "perturbați funcționarea site-ului: să îl supraîncărcați cu cereri, să căutați ori să exploatați vulnerabilități, să ocoliți restricțiile de acces;",
+          "ghiciți parolele altora, să folosiți contul altcuiva sau să vă dați drept altă persoană ori companie;",
+          "extrageți automat catalogul, prețurile și imaginile și să le folosiți în propriile servicii;",
+          "încărcați materiale asupra cărora nu aveți drepturi, precum și conținut ilegal;",
+          "folosiți site-ul pentru expedieri în masă, reclamă sau orice scop ilegal."
+        ]
+      },
+      {
+        "id": "liability",
+        "title": "Disponibilitate și răspundere",
+        "text": "Site-ul este pus la dispoziție „ca atare”. Ne străduim să funcționeze permanent și fără erori, dar nu promitem acest lucru: sunt posibile întreruperi pentru actualizări și defecțiuni la găzduire ori la serviciile externe. Nu răspundem pentru beneficiul nerealizat și pentru prejudiciile indirecte cauzate de indisponibilitatea site-ului, de erori în descrieri sau de imposibilitatea de a porni realitatea augmentată pe un anumit dispozitiv și nu răspundem pentru conținutul site-urilor terțe către care ducem prin linkuri. Aceasta nu limitează răspunderea acolo unde legea nu permite limitarea ei — în special în caz de intenție și de culpă gravă."
+      },
+      {
+        "id": "changes",
+        "title": "Modificarea condițiilor",
+        "text": "Putem actualiza aceste condiții — de exemplu, atunci când pe site apar secțiuni noi. Noua redacție se publică pe această pagină, cu data modificării, și produce efecte din momentul publicării. Modificările importante care îi privesc pe parteneri vor fi anunțate suplimentar în cont sau la datele de contact indicate. Continuând să folosiți site-ul după actualizare, acceptați noua redacție."
+      },
+      {
+        "id": "law",
+        "title": "Legea aplicabilă și litigiile",
+        "text": "Acestor condiții li se aplică legislația Republicii Moldova. Preferăm să rezolvăm litigiile pe cale amiabilă: scrieți-ne și vă vom răspunde într-un termen rezonabil. Dacă nu se ajunge la o înțelegere, litigiul se judecă de instanța de la sediul S.R.L. Starion Digital. Dacă o prevedere a acestor condiții se dovedește nulă, celelalte rămân în vigoare."
+      }
+    ]
+  },
+  "CookieBanner": {
+    "label": "Notificare despre cookie-uri",
+    "message": "Site-ul păstrează în browser doar ceea ce îi este necesar: autentificarea, limba aleasă, tema și coșul. Nu există analitică și nici cookie-uri publicitare.",
+    "more": "Detalii",
+    "ok": "Am înțeles"
+  },
+  "NotFound": {
+    "title": "Pagină negăsită",
+    "description": "Poate linkul este vechi sau adresa are o greșeală. Suvenirurile sunt în catalog, iar magazinele — pe pagina „Unde cumpărați”.",
+    "home_button": "Pagina principală"
+  },
+  "Cart": {
+    "cart": "Coș",
+    "empty": "Coșul este gol.",
+    "qty": "buc.",
+    "comment_placeholder": "Comentariu comandă (opțional)",
+    "address_label": "Adresă de livrare (opțional)",
+    "address_placeholder": "Oraș, stradă, casă",
+    "sending": "Se trimite...",
+    "close": "Închide",
+    "positions": "Total poziții",
+    "toast_error": "Eroare la adăugare",
+    "success": "Comanda a fost plasată cu succes",
+    "remove": "Șterge",
+    "total_price": "Suma totală",
+    "submit": "Plasează comanda",
+    "comment_label": "Comentariu la comandă",
+    "order_failed": "Comanda nu a putut fi plasată. Încercați din nou.",
+    "in_progress": "Comanda se trimite deja — așteptați câteva secunde.",
+    "error_unavailable": "Momentan indisponibile: {list}. Eliminați aceste poziții din coș.",
+    "error_no_price": "Nu aveți un preț stabilit pentru: {list}. Scrieți-ne sau eliminați aceste poziții.",
+    "item_unavailable": "Momentan indisponibil",
+    "item_no_price": "Preț nestabilit",
+    "qty_decrease": "Cu unul mai puțin",
+    "qty_increase": "Cu unul mai mult",
+    "prices_updated": "Prețurile din coș au fost actualizate după lista curentă",
+    "session_expired": "Sesiunea s-a încheiat — autentificați-vă din nou și repetați acțiunea"
+  },
+  "Partnership": {
+    "meta": {
+      "title": "Parteneriat",
+      "description": "Deveniți partener Suvenar: prețuri en-gros pentru suveniruri cu realitate augmentată și cont personal pentru comenzi."
+    },
+    "title": "Cerere de parteneriat",
+    "description": "Doriți să vindeți suvenirurile noastre? Trimiteți cererea, iar noi vă contactăm pentru a discuta sortimentul și prețurile en-gros.",
+    "phone_label": "Număr de telefon",
+    "phone_placeholder": "+XXX XXX XXX XX",
+    "email_label": "Email (opțional)",
+    "email_placeholder": "you@example.com",
+    "address_label": "Adresă (opțional)",
+    "address_placeholder": "Oraș, stradă, casă",
+    "login_label": "Login dorit",
+    "login_placeholder": "mycompany",
+    "password_label": "Parolă dorită",
+    "password_placeholder": "Minimum 8 caractere",
+    "password_hint": "Vom crea un cont pentru dvs. cu aceste date",
+    "message_label": "Informații suplimentare (opțional)",
+    "message_placeholder": "Spuneți-ne despre compania dvs., volumele de comenzi planificate etc.",
+    "submit_button": "Trimite cererea",
+    "sending": "Se pregătește...",
+    "required_fields": "* Câmpuri obligatorii",
+    "back": "Înapoi",
+    "success_title": "Cerere trimisă!",
+    "success_message": "Cererea dvs. a fost trimisă cu succes. O vom examina în curând și vă vom contacta.",
+    "back_to_home": "Înapoi la pagina principală",
+    "error_submit": "Eroare la trimiterea cererii",
+    "error_network": "Eroare la trimitere. Încercați mai târziu.",
+    "email_not_verified": "Confirmați email-ul cu codul primit",
+    "code_sent": "Codul de confirmare a fost trimis pe email",
+    "code_description": "Am trimis un cod de confirmare pe {email}. Introduceți-l pentru a trimite cererea."
+  },
+  "WhereToBuy": {
+    "meta": {
+      "title": "Unde cumpărați suvenirurile Suvenar",
+      "description": "Magneții, farfuriile și felicitările AR Suvenar se vând în {shops, plural, one {# magazin} few {# magazine} other {# de magazine}} din {cities, plural, one {# localitate} few {# localități} other {# de localități}} din Moldova: Chișinău, Bălți, Comrat, Soroca și altele. Adrese și linkuri pe hartă."
+    },
+    "badge": "Unde cumpărați",
+    "title": "Unde găsiți",
+    "title_accent": "suvenirurile noastre",
+    "subtitle": "Magneții, farfuriile și felicitările care prind viață în camera telefonului se vând în magazinele de suveniruri de lângă obiectivele turistice, în centre comerciale și în librăriile Librarius din toată Moldova.",
+    "stat_cities": "{count, plural, one {# localitate} few {# localități} other {# de localități}}",
+    "stat_shops": "{count, plural, one {# magazin partener} few {# magazine partenere} other {# de magazine partenere}}",
+    "stat_librarius": "{count, plural, one {# librărie Librarius} few {# librării Librarius} other {# de librării Librarius}}",
+    "cities_label": "Localități",
+    "kiosks": "Le găsiți și la chioșcurile Moldpresa din toată țara.",
+    "assortment": "Fiecare magazin are propriul sortiment: dacă căutați un anumit model, întrebați în magazin.",
+    "city_count": "{count, plural, one {# magazin} few {# magazine} other {# de magazine}}",
+    "home_title": "{shops, plural, one {# magazin} few {# magazine} other {# de magazine}} în {cities, plural, one {# localitate} few {# localități} other {# de localități}} din Moldova",
+    "home_text": "Magazine de suveniruri la cetățile Soroca și Tighina, librăriile Librarius, aeroportul Chișinău — găsiți un magazin aproape de dumneavoastră.",
+    "home_cta": "Găsiți un magazin",
+    "on_map": "Pe hartă",
+    "route": "Traseu",
+    "bookshop": "Librărie",
+    "nearest_title": "Cele mai apropiate",
+    "nearest_text": "Vă arătăm cele trei magazine cele mai apropiate de dumneavoastră. Locația rămâne pe dispozitiv și nu este trimisă nicăieri.",
+    "nearest_button": "Caută în apropiere",
+    "nearest_again": "Actualizați",
+    "nearest_locating": "Se determină locația…",
+    "nearest_denied": "Accesul la locație a fost blocat. Permiteți-l în setările site-ului din browser sau alegeți o localitate mai jos.",
+    "nearest_unavailable": "Locația nu a putut fi determinată. Încercați din nou sau alegeți o localitate mai jos.",
+    "nearest_unsupported": "Acest browser nu poate determina locația — alegeți o localitate mai jos.",
+    "nearest_far": "Se pare că nu sunteți în Moldova: cel mai apropiat magazin este la {distance}.",
+    "librarius_title": "Librăriile Librarius",
+    "librarius_hours": "Programul pe librarius.md",
+    "invite_title": "Vreți să vindeți suvenirurile noastre?",
+    "invite_text": "Magazinele primesc prețuri en-gros și un cont personal pentru comenzi. Trimiteți o cerere, iar magazinul dumneavoastră va apărea în această listă.",
+    "invite_cta": "Deveniți partener"
+  },
+  "ProductPage": {
+    "home": "Acasă",
+    "breadcrumbs": "Navigare",
+    "kind_magnet": "Magnet",
+    "kind_plate": "Farfurie",
+    "kind_card": "Felicitare",
+    "kind_keychain": "Breloc",
+    "kind_statue": "Statuetă",
+    "meta_title": "{article} {name} — {kind}",
+    "meta_title_short": "{article} — {kind}",
+    "meta_description": "{kind} „{name}” ({article}) cu realitate augmentată: îndreptați camera telefonului spre suvenir și imaginea prinde viață. Se vinde în magazine de suveniruri și librării din Moldova.",
+    "collection": "colecția „{name}”",
+    "alive": "Prinde viață în camera telefonului — fără aplicație.",
+    "buy_cta": "Unde cumpărați",
+    "catalog_cta": "Deschideți în catalog",
+    "partner_title": "Vindeți suveniruri?",
+    "partner_text": "Prețuri en-gros și cont personal pentru magazinele partenere.",
+    "partner_cta": "Deveniți partener",
+    "related": "Mai multe din colecția „{name}”",
+    "related_plain": "Mai multe din această secțiune",
+    "all_link": "Toată secțiunea „{category}”"
+  },
+  "ARViewer": {
+    "meta": {
+      "description": "Îndreaptă camera spre o suvenir Suvenar și privește-o cum prinde viață — video, 3D și animație direct peste ea.",
+      "descriptionNeutral": "Îndreaptă camera spre suvenir și privește-l cum prinde viață — video, 3D și animație direct peste el."
+    },
+    "close": "Închide",
+    "intro": {
+      "subtitle": "Îndreaptă camera spre suvenirul propriu-zis și privește-l cum prinde viață.",
+      "start": "Deschide camera",
+      "hint": "Este necesar accesul la cameră",
+      "subtitleGroup": "Îndreaptă camera spre oricare suvenir din set și privește-l cum prinde viață."
+    },
+    "loading": {
+      "camera": "Se solicită accesul la cameră…",
+      "assets": "Se încarcă… {progress}%"
+    },
+    "scanning": {
+      "target": "Îndreaptă camera spre imaginea suvenirului, nu spre codul QR",
+      "targetGroup": "Îndreaptă camera spre imaginea oricărui suvenir din set, nu spre codul QR",
+      "switching": "Am găsit alt suvenir — îl deschidem…"
+    },
+    "qr": {
+      "open": "Scanează QR",
+      "hint": "Încadrează codul QR al suvenirului. E neclar? Îndepărtează puțin telefonul",
+      "notOurs": "Acest cod QR nu duce la o experiență AR",
+      "cameraError": "Camera nu a putut fi pornită"
+    },
+    "sound": {
+      "on": "Activează sunetul",
+      "off": "Dezactivează sunetul"
+    },
+    "audio": {
+      "language": "Limba coloanei sonore"
+    },
+    "socials": {
+      "toggle": "Rețele sociale și contacte"
+    },
+    "error": {
+      "title": "Ceva nu a mers",
+      "insecure": "AR funcționează doar printr-o conexiune securizată (https). Redeschide linkul.",
+      "unsupported": "Acest browser nu poate folosi camera pentru AR. Deschide linkul în Safari sau Chrome.",
+      "permission": "Accesul la cameră a fost refuzat. Permite-l în setările browserului și reîncarcă pagina.",
+      "noCamera": "Nicio cameră găsită. Asigură-te că dispozitivul are o cameră funcțională.",
+      "cameraBusy": "Camera este folosită de altă aplicație. Închide-o și încearcă din nou.",
+      "cameraStall": "Camera nu a pornit. Încearcă din nou; dacă nu ajută, închide alte aplicații care folosesc camera.",
+      "webgl": "Acest dispozitiv nu acceptă grafică 3D în browser (WebGL).",
+      "asset": "Nu s-a putut încărca conținutul AR. Verifică conexiunea și încearcă din nou.",
+      "unknown": "Ceva nu a mers. Încearcă să reîncarci pagina.",
+      "retry": "Încearcă din nou",
+      "staleTarget": "Experiența AR a fost actualizată. Reîncarcă pagina pentru a continua.",
+      "reload": "Reîncarcă pagina",
+      "engine": "Nu am putut încărca motorul AR sau ținta. Verificați conexiunea și încercați din nou."
+    },
+    "cta": {
+      "catalog": "Catalog Suvenar",
+      "website": "Site"
+    },
+    "poweredBy": "AR de la Suvenar",
+    "unavailable": {
+      "title": "Experiența AR nu este disponibilă",
+      "text": "Acest link nu mai este activ sau nu există.",
+      "home": "Acasă",
+      "website": "Mergi pe site"
+    },
+    "language": {
+      "label": "Limba interfeței"
+    },
+    "hint": {
+      "title": "Căutăm acest suvenir",
+      "titleGroup": "Căutăm unul dintre aceste suveniruri",
+      "whole": "Tot suvenirul în cadru",
+      "distance": "Telefonul mai aproape: 20–40 cm",
+      "light": "Mai multă lumină, fără reflexii",
+      "close": "Ascunde sfatul",
+      "more": "Încă {count}",
+      "less": "Arată mai puțin"
+    },
+    "end": {
+      "replay": "Încă o dată"
+    },
+    "desktop": {
+      "title": "Deschide pe telefon",
+      "text": "Îndreaptă camera telefonului spre acest cod QR: suvenirul prinde viață în camera telefonului.",
+      "webcam": "Încearcă cu camera web"
+    },
+    "inapp": {
+      "title": "Camera s-ar putea să nu se deschidă în {app}",
+      "text": "Deschide linkul în browser: meniul „⋯” → „Deschide în browser”.",
+      "chrome": "Deschide în Chrome",
+      "copy": "Copiază linkul",
+      "copied": "Link copiat"
+    },
+    "preview": {
+      "button": "Vezi fără cameră",
+      "rotate": "Rotește ca să-l vezi din toate părțile",
+      "camera": "Folosește camera",
+      "private": "Verificare privată — cumpărătorii nu văd asta încă"
+    },
+    "capture": {
+      "photo": "Fă o fotografie",
+      "video": "Filmează un video",
+      "stop": "Oprește înregistrarea",
+      "share": "Distribuie",
+      "save": "Salvează",
+      "close": "Închide",
+      "failed": "Cadrul nu a putut fi salvat"
+    },
+    "legal": {
+      "privacy": "Confidențialitate"
+    }
+  },
+  "Site": {
+    "soon": "în curând",
+    "nav": {
+      "about": "Despre noi",
+      "list": "Listă",
+      "request": "Lista mea"
+    },
+    "disclaimer": "Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.",
+    "meta": {
+      "home": {
+        "title": "Suveniruri cu realitate augmentată | Suvenar",
+        "description": "Magneți, farfurii, felicitări și brelocuri din Moldova care prind viață în camera telefonului. Fără aplicație.",
+        "keywords": "suveniruri Moldova, realitate augmentată, magneți, farfurii suvenir, felicitări AR, brelocuri, Suvenar"
+      },
+      "catalog": {
+        "title": "Catalog de suveniruri | Suvenar",
+        "description": "Toate modelele Suvenar: magneți din marmură, lemn și metal, farfurii, felicitări, brelocuri și statuete cu imagini din Moldova.",
+        "keywords": "catalog suveniruri, magneți Moldova, farfurii suvenir, felicitări, brelocuri, statuete, Chișinău"
+      },
+      "product": {
+        "title": "Suvenir | Suvenar",
+        "description": "Suvenir din Moldova cu realitate augmentată: fotografie, colecție și magazinele în care îl găsiți.",
+        "keywords": "suvenir Moldova, magnet cu realitate augmentată, cadou din Moldova, Suvenar"
+      },
+      "shops": {
+        "title": "Unde cumpărați suvenirurile | Suvenar",
+        "description": "Harta magazinelor din Moldova unde găsiți suvenirurile Suvenar: Chișinău, Bălți, Comrat, Soroca și alte localități.",
+        "keywords": "magazine de suveniruri, unde cumpăr suveniruri Moldova, Librarius, Chișinău, Soroca, Bălți"
+      },
+      "about": {
+        "title": "Despre noi | Suvenar",
+        "description": "Suvenar face suveniruri din Moldova care prind viață în camera telefonului. Aflați cum se naște un suvenir și de ce se mișcă.",
+        "keywords": "despre Suvenar, Starion Digital, producător de suveniruri, realitate augmentată Moldova"
+      },
+      "contacts": {
+        "title": "Contacte | Suvenar",
+        "description": "Telefon, email, Telegram și Instagram Suvenar. Scrieți-ne pentru colaborări, consultanță AR/VR și suveniruri la comandă.",
+        "keywords": "contact Suvenar, telefon, email, Telegram, Instagram, adresă, Moldova"
+      },
+      "partnership": {
+        "title": "Parteneriat pentru magazine | Suvenar",
+        "description": "Vindeți suveniruri? Trimiteți o cerere și vă contactăm pentru a discuta sortimentul și prețurile en-gros.",
+        "keywords": "parteneriat, suveniruri en-gros, magazin de suveniruri, Suvenar, Moldova"
+      },
+      "request": {
+        "title": "Lista mea de suveniruri | Suvenar",
+        "description": "Suvenirurile alese și cererea către Suvenar: un manager vă contactează și vă spune prețul.",
+        "keywords": "cerere suveniruri, comandă magneți Moldova, listă de suveniruri, Suvenar"
+      },
+      "ar": {
+        "title": "Însuflețește suvenirul | Suvenar",
+        "description": "Deschideți camera, îndreptați-o spre unul dintre cele zece suveniruri și priviți cum prinde viață. Direct în browser.",
+        "keywords": "realitate augmentată, WebAR, suvenir animat, magnet AR, Suvenar"
+      },
+      "privacy": {
+        "title": "Politica de confidențialitate | Suvenar",
+        "description": "Ce date păstrează site-ul în browser, unde ajunge cererea trimisă și cum funcționează camera și localizarea.",
+        "keywords": "confidențialitate, date personale, cookie, Suvenar"
+      },
+      "terms": {
+        "title": "Condiții de utilizare | Suvenar",
+        "description": "Regulile site-ului de concurs Suvenar: catalogul, cererile, realitatea augmentată și drepturile de autor.",
+        "keywords": "condiții de utilizare, drepturi de autor, Suvenar"
+      },
+      "lost": {
+        "title": "Pagină negăsită | Suvenar",
+        "description": "Această pagină nu există. Mergeți la pagina principală sau în catalogul de suveniruri.",
+        "keywords": "Suvenar, pagină negăsită"
+      }
+    },
+    "lost_catalog": "Deschide catalogul"
   }
- },
- "PartnerBenefits": {
-  "title_1": "Prețuri en-gros",
-  "text_1": "Prețurile dumneavoastră apar direct în catalog după autentificare.",
-  "title_2": "Cont personal",
-  "text_2": "Comenzile și istoricul lor într-un singur loc.",
-  "title_3": "Realitate augmentată",
-  "text_3": "Clientul îndreaptă camera telefonului, iar suvenirul prinde viață. Fără aplicație."
- },
- "Header": {
-  "skip_to_content": "Salt la conținut",
-  "logo": "Suvenar",
-  "open_menu": "Deschide Meniu",
-  "menu": "Meniu",
-  "home": "Acasă",
-  "categories": "Suveniruri",
-  "contacts": "Contacte",
-  "contact_call": "Sunați-ne",
-  "contact_telegram": "Scrieți-ne pe Telegram",
-  "contact_email": "Scrieți-ne pe e-mail",
-  "language": "Limbă",
-  "soon": "În curând",
-  "my_account": "Contul meu",
-  "email_recommended": "Recomandăm să asociați un email în setările contului",
-  "partners": "Parteneri",
-  "where_to_buy": "Unde cumpărați",
-  "models_count": "{count, plural, one {# model} few {# modele} other {# de modele}}",
-  "menu_how": "Cum funcționează",
-  "tab_home": "Acasă",
-  "tab_where": "Magazine",
-  "tab_orders": "Comenzi",
-  "tab_admin": "Admin",
-  "bottom_nav": "Secțiunile site-ului",
-  "picker_title": "Ce suveniruri vă interesează?",
-  "picker_hint": "Alegeți tipul — vă arătăm toate modelele",
-  "order_cta": "Plasează o comandă",
-  "order_title": "Cu ce începem?",
-  "order_hint": "Alegeți tipul de suvenir și se deschide catalogul cu prețuri"
- },
- "Categories": {
-  "magnet": {
-   "name": "Magnete",
-   "description": "Magnete interactive cu realitate augmentată."
-  },
-  "plate": {
-   "name": "Farfurii",
-   "description": "Farfurii suvenir frumoase cu realitate augmentată."
-  },
-  "card": {
-   "name": "Felicitări",
-   "description": "Felicitări cu realitate augmentată (AR)."
-  },
-  "keychain": {
-   "name": "Brelocuri",
-   "description": "Brelocuri cu realitate augmentată și personalizare expresivă."
-  },
-  "statue": {
-   "name": "Statuete",
-   "description": "Figurine ale diverselor personalități și locuri."
-  },
-  "ball": {
-   "name": "Globuri de sticlă",
-   "description": "Globuri de sticlă cu diverse scene."
-  }
- },
- "Catalog": {
-  "meta": {
-   "description": "Magneți din marmură, lemn și metal cu imagini din Moldova: îndreptați camera telefonului spre unul și imaginea prinde viață.",
-   "description_plates": "Farfurii suvenir cu imagini din Moldova care prind viață în camera telefonului.",
-   "description_cards": "Explorați colecția noastră de felicitări cu realitate augmentată, unde fiecare design prinde viață cu AR.",
-   "description_keychains": "Explorați colecția noastră de brelocuri cu realitate augmentată și personalizare expresivă.",
-   "description_statues": "Descoperiți statuetele noastre suvenir — figurine ale unor personalități și locuri celebre."
-  },
-  "magnets_title": "Catalog Magnete",
-  "plates_title": "Catalog Farfurii",
-  "cards_title": "Catalog Felicitări",
-  "keychains_title": "Catalog Brelocuri",
-  "statues_title": "Catalog Statuete",
-  "prev_category": "Înapoi la: {name}",
-  "next_category": "Mergi la: {name}",
-  "search_placeholder": "Căutare după articol sau denumire...",
-  "article": "Articol",
-  "add_to_order": "Adaugă în comandă",
-  "product_page": "Pagina produsului",
-  "buy_title": "Vreți să cumpărați?",
-  "buy_text": "Se vând în magazine de suveniruri și librării din toată Moldova.",
-  "buy_cta": "Unde cumpărați",
-  "retail_link": "Unde le găsiți în magazine",
-  "partner_cta_short": "Vindeți suveniruri?",
-  "partner_cta_description": "Înregistrați-vă ca partener pentru a vedea prețurile și a plasa comenzi direct",
-  "partner_cta_button": "Trimiteți cerere de parteneriat",
-  "in_cart_qty": "În comandă: {qty} buc.",
-  "add_more": "Adaugă încă",
-  "remove_from_cart": "Elimină din comandă",
-  "items_count": "{count} în catalog",
-  "flip_side": "Arată cealaltă parte",
-  "side_front": "Față",
-  "side_back": "Verso",
-  "price_on_request": "Preț la cerere",
-  "no_price_hint": "Pentru acest produs încă nu v-a fost stabilit un preț. Scrieți-ne și îl adăugăm, ca să-l puteți comanda.",
-  "qty_label": "Cantitate",
-  "qty_decrease": "Cu unul mai puțin",
-  "qty_increase": "Cu unul mai mult"
- },
- "ExampleBlock": {
-  "model_failed": "Modelul 3D nu s-a încărcat. Verificați conexiunea și reîncărcați pagina.",
-  "try_product": "Vizualizare 3D",
-  "try_hint": "Chiar suvenirul — privește-l din toate părțile",
-  "drag_hint": "Trageți pentru a roti · rotița sau două degete pentru zoom",
-  "ar_note": "În realitate prinde viață: scanați codul QR și îndreptați camera spre suvenir"
- },
- "Scene": {
-  "loading": "Încărcare {progress}%"
- },
- "Footer": {
-  "contents": "Cuprins",
-  "tagline": "Suveniruri cu realitate augmentată: magneți, farfurii și felicitări care prind viață în camera telefonului.",
-  "channel": "Canalul nostru de YouTube",
-  "channel_text": "Filme scurte despre suvenirurile noastre și despre lumile care se deschid în spatele codurilor QR.",
-  "channel_subscribe": "Abonează-te",
-  "channel_watch": "Vezi „{title}” pe YouTube",
-  "channel_play": "Redă videoclipul",
-  "channel_pause": "Pune videoclipul pe pauză",
-  "catalog": "Catalog",
-  "how": "Cum funcționează",
-  "where_to_buy": "Unde cumpărați",
-  "partnership": "Deveniți partener",
-  "contact": "Contact",
-  "back_to_top": "Sus",
-  "company": "Companie",
-  "contacts": "Contacte",
-  "copyright": "© 2026 suvenar.com. Toate drepturile rezervate.",
-  "terms": "Condiții de utilizare",
-  "privacy": "Politica de confidențialitate"
- },
- "ThemeToggle": {
-  "toggle": "Schimbă Tema",
-  "light": "Luminos",
-  "dark": "Întunecat",
-  "mono": "Monocrom",
-  "system": "Sistem"
- },
- "PrivacyPolicy": {
-  "meta": {
-   "description": "Ce date colectează site-ul Suvenar, în ce scop, cui le transmite și cum le puteți controla."
-  },
-  "title": "Politica de confidențialitate",
-  "introduction": "Ce colectăm pe acest site, în ce scop, cui transmitem datele și cum le puteți controla. Fără vorbe generale: mai jos este descris ceea ce se întâmplă în realitate.",
-  "lastUpdated": "Ultima actualizare",
-  "lastUpdatedDate": "19 noiembrie 2026",
-  "contact": "Întrebări despre date: info@suvenar.com",
-  "sections": [
-   {
-    "id": "controller",
-    "title": "Cine răspunde de datele dumneavoastră",
-    "text": "Operatorul de date este S.R.L. Starion Digital (Republica Moldova), proprietarul site-ului suvenar.com și al vizualizatorului de realitate augmentată de la ar3d.io. Pentru orice chestiune legată de date, inclusiv cereri de acces sau de ștergere, scrieți la info@suvenar.com ori sunați la +373 680 33 007; răspundem în termen de 30 de zile. Nu avem un responsabil separat cu protecția datelor — cererile sunt tratate de conducerea companiei."
-   },
-   {
-    "id": "dataCollection",
-    "title": "Ce date colectăm",
-    "text": "Colectăm exact ceea ce este necesar pentru funcționarea site-ului și nimic în plus:",
-    "items": [
-     "Vizitatorii catalogului: date tehnice ale cererii — adresa IP, tipul browserului și al dispozitivului, adresa paginii. Acestea ajung automat la furnizorul de găzduire și sunt necesare pentru funcționarea și protecția site-ului.",
-     "Contorul de vizite ale site-ului: câți vizitatori diferiți și câte vizualizări de pagini au fost într-o zi. Serverul recunoaște vizitatorul după o amprentă ireversibilă calculată din adresa IP și șirul browserului cu o cheie secretă, iar amprenta ajunge imediat într-un contor probabilistic (HyperLogLog), care poate doar să numere valorile distincte: nu se păstrează nici amprenta, nici adresa IP. Pentru aceasta nu se folosesc cookie-uri sau stocarea browserului; zona de administrare și paginile „însuflețirilor” nu sunt numărate. Contorul numără separat și țara din care vin vizitatorii: țara este determinată de furnizorul de găzduire (Vercel) după adresa IP, iar în contor ajunge doar codul țării — adresa în sine nu se păstrează.",
-     "Cererea de colaborare: numărul de telefon, numele de utilizator și parola alese de dumneavoastră, opțional e-mailul, adresa și un mesaj. Se păstrează și adresa IP a expeditorului: de la o singură adresă se acceptă cel mult două cereri pe zi, de aceea adresa este păstrată două zile, apoi este ștearsă.",
-     "Contul de partener: numele, numele de utilizator, telefonul, e-mailul și adresa, prețurile dumneavoastră și rolul în sistem. Parola este păstrată doar sub formă de hash ireversibil — nu o putem citi nici noi, nici cineva care ar obține acces la baza de date.",
-     "Comenzile: produsele și cantitățile, sumele, observațiile și adresa de livrare, data, precum și cine a plasat efectiv comanda — dumneavoastră sau un manager în numele dumneavoastră. Se păstrează și istoricul modificărilor comenzii.",
-     "Autentificările: pentru fiecare sesiune activă — identificatorul browserului (User-Agent), data creării și a ultimei utilizări, precum și denumirea pe care ați dat-o sesiunii, dacă ați dat una. Jetoanele propriu-zise se păstrează sub formă de hash. Pentru fiecare browser din care v-ați autentificat păstrăm hash-ul etichetei device și data ultimei autentificări: pe baza lor, o sesiune nouă primește înapoi denumirea anterioară.",
-     "Confirmarea e-mailului și recuperarea parolei: adresa, hash-ul codului de unică folosință, numărul de încercări și termenul de valabilitate.",
-     "Vizualizatorul de realitate augmentată: contorul de scanări; etapele unei vizionări (pagina deschisă, camera permisă, suvenirul găsit) cu limba, țara determinată după adresa IP, tipul dispozitivului și al browserului; detalii tehnice despre erori. Pentru ca o vizionare repetată de pe același telefon să nu fie numărată ca una nouă, serverul calculează din adresa IP și șirul browserului o amprentă ireversibilă, cu o cheie secretă. Pentru aceasta nu se păstrează nimic în browser, iar adresa IP în sine nu se păstrează în aceste înregistrări."
-    ]
-   },
-   {
-    "id": "camera",
-    "title": "Camera în realitatea augmentată",
-    "text": "Pagina de „însuflețire” cere acces la cameră — fără el suvenirul nu poate fi recunoscut. Imaginea de la cameră este prelucrată integral pe dispozitivul dumneavoastră, de către browser: nu ajunge pe serverele noastre, nu este înregistrată și nu este stocată. Nu primim nici cadre, nici fotografii, nici ceea ce s-a nimerit în cadru lângă suvenir. Permisiunea este acordată de browser și o puteți retrage oricând din setările lui."
-   },
-   {
-    "id": "purposes",
-    "title": "În ce scop și în ce temei",
-    "text": "Fiecare categorie de date are un scop concret:",
-    "items": [
-     "Afișarea site-ului și protejarea lui împotriva supraîncărcării și a ghicirii parolelor — interesul nostru legitim.",
-     "Examinarea cererii de colaborare și crearea contului — demersuri făcute la cererea dumneavoastră înainte de încheierea contractului.",
-     "Ținerea contului, primirea și executarea comenzilor, evidența decontărilor — executarea contractului cu dumneavoastră.",
-     "Contactarea dumneavoastră în legătură cu o cerere sau o comandă — executarea contractului și interesul legitim.",
-     "Păstrarea informațiilor despre livrări relevante pentru contabilitate — îndeplinirea unei obligații legale.",
-     "Numărarea scanărilor și observarea locului în care o vizionare nu reușește, ca să știm ce „însuflețiri” sunt căutate și dacă funcționează — interes legitim. Aceste înregistrări nu conțin nume sau date de contact, iar amprenta dispozitivului nu poate fi transformată înapoi în adresă IP.",
-     "Numărarea vizitelor site-ului, ca să știm câți oameni îl folosesc — interes legitim. Contorul nu conține nume, adrese IP sau amprentele înseși.",
-     "Pe acest site nu există reclamă, creare de profiluri și nici decizii automate cu privire la dumneavoastră, iar în pagini nu sunt rețele publicitare."
-    ]
-   },
-   {
-    "id": "cookies",
-    "title": "Cookie-uri și stocare locală",
-    "text": "Pe site nu există analitică terță sau rețele publicitare: nu plasăm niciun cookie al unei terțe părți, iar vizitele sunt numărate de serverul nostru, fără cookie-uri, așa cum este descris mai sus. Tot ce se păstrează în browserul dumneavoastră îi este necesar site-ului și poate fi șters oricând din browser — acesta va uita pur și simplu limba, tema și coșul:",
-    "items": [
-     "session și session_bind — autentificarea în cont. Nu sunt accesibile scripturilor din pagină; sunt valabile șapte zile de la ultima activitate, dar nu mai mult de 30 de zile de la autentificare; se șterg la ieșire.",
-     "device — o etichetă a browserului pe baza căreia, la următoarea autentificare, sesiunii i se redă denumirea pe care ați dat-o („De acasă”). Se pune la autentificare, nu este accesibilă scripturilor din pagină, se păstrează până la 400 de zile de la ultima autentificare și nu se șterge la ieșire; noi păstrăm doar hash-ul ei.",
-     "sd_auth — un indiciu pentru pagină că sunteți autentificat (ca partener sau ca angajat), pentru ca antetul să afișeze imediat butoanele potrivite. Nu conține parolă sau jeton, durează până la 30 de zile și se șterge la ieșire.",
-     "locale — limba site-ului: cea aleasă din meniu sau limba paginii pe care ați deschis-o printr-o adresă care conține limba (de exemplu, /en/) ori din rezultatele căutării. Se păstrează un an și nu se șterge la ieșire.",
-     "theme — tema aleasă; se păstrează în browser fără termen.",
-     "cart-storage și cart-owner — coșul: ce ați pus deoparte pentru comandă și al cui este, ca un alt partener care se autentifică pe același dispozitiv să nu-l vadă. Rămâne în browserul dumneavoastră și ajunge la noi doar când plasați comanda; se șterge la ieșire.",
-     "cookieConsent — însemnarea că ați citit notificarea din partea de jos a ecranului, ca să nu fie afișată din nou; se păstrează fără termen.",
-     "sd-logged-out și sd-chunk-reload — însemnări de serviciu în memoria filei (sessionStorage): prima afișează mesajul despre ieșire după reîncărcarea paginii, a doua împiedică reîncărcarea paginii în buclă după o actualizare a site-ului. Dispar când închideți fila.",
-     "sd-staff-device — doar pe dispozitivele angajaților noștri: o însemnare ca vizitele lor să nu intre în contorul de vizite. Tot acolo browserul păstrează setările panoului de administrare — filtrele, notificările citite, aspectul listelor, setările de imprimare a etichetelor. Vizitatorilor nu li se pune nimic din toate acestea."
-    ]
-   },
-   {
-    "id": "sharing",
-    "title": "Cui transmitem datele",
-    "text": "Nu vindem date și nu le transmitem pentru reclama nimănui. Ele sunt văzute doar de furnizorii fără de care site-ul nu funcționează, fiecare în partea lui:",
-    "items": [
-     "găzduirea site-ului (Vercel Inc., SUA) — procesează cererile și ține jurnalele tehnice;",
-     "baza de date (Neon Inc., servere la Frankfurt, UE) — păstrează conturile, comenzile și cererile;",
-     "stocarea de obiecte și rețeaua de livrare Cloudflare R2 — imaginile produselor, fișierele de realitate augmentată și copiile de rezervă;",
-     "serverul de e-mail al domeniului nostru — mesajele cu coduri de confirmare, de autentificare și de recuperare a parolei, înștiințarea despre aprobarea cererii, notificările despre schimbarea statusului comenzii, iar angajaților noștri — înștiințările despre modificările făcute de partener într-o comandă;",
-     "Telegram (Telegram FZ-LLC) — în chaturile noastre de lucru ajung înștiințarea despre fiecare cerere nouă, cu telefonul, adresa, numele de utilizator și mesajul solicitantului; un mesaj și un fișier pentru fiecare comandă, cu denumirea, telefonul și adresa partenerului, adresa de livrare, comentariul, pozițiile și sumele; alertele de serviciu și rapoartele despre erorile site-ului — de exemplu, numele de utilizator pentru care cineva încearcă să ghicească parola;",
-     "Upstash — păstrează pentru scurt timp contoare de frecvență a cererilor legate de adresa IP, de numele de utilizator sau de adresa de e-mail, pentru a limita ghicirea parolelor, trimiterea în masă a codurilor, ghicirea adreselor „însuflețirilor” și umflarea contoarelor, și păstrează contoarele de vizite ale site-ului — pe zile până la 400 de zile, contorul total fără termen; din ele nu se pot extrage nici adrese IP, nici amprente;",
-     "în plus, datele pot fi divulgate la cererea întemeiată a unei autorități publice."
-    ]
-   },
-   {
-    "id": "transfers",
-    "title": "Transferuri în afara țării",
-    "text": "O parte dintre acești furnizori se află în afara Republicii Moldova și a Spațiului Economic European, în primul rând în SUA. Transferul are loc în temeiul clauzelor contractuale standard ale acestor furnizori și este necesar pentru funcționarea site-ului: nu avem servere proprii. Dacă doriți să știți exact ce furnizori sunt implicați astăzi, scrieți-ne — lista de mai sus este ținută la zi."
-   },
-   {
-    "id": "retention",
-    "title": "Cât timp păstrăm datele",
-    "text": "Datele trăiesc exact atât cât sunt necesare:",
-    "items": [
-     "contul de partener și conținutul lui — cât durează colaborarea și până când cereți ștergerea;",
-     "comenzile — atât cât cer regulile contabile; o comandă ștearsă stă șapte zile în coșul de gunoi, apoi este ștearsă definitiv;",
-     "cererile de colaborare — cererea neexaminată se păstrează până la decizie; cea aprobată rămâne împreună cu contul partenerului; cea respinsă se șterge la 6 luni după refuz. Adresa IP a expeditorului se șterge după două zile, iar hash-ul parolei păstrat odată cu cererea — imediat ce s-a luat o decizie asupra ei;",
-     "sesiunile de autentificare — șapte zile de la ultima activitate, dar nu mai mult de 30 de zile de la autentificare, apoi se șterg; o sesiune încheiată manual încetează imediat să funcționeze și se șterge după o zi;",
-     "etichetele dispozitivelor de autentificare (device) — până la 400 de zile de la ultima autentificare;",
-     "codurile de unică folosință — sunt valabile 10 minute; un cod folosit se șterge imediat, unul nefolosit — la o zi după expirare;",
-     "evenimentele vizualizatorului de realitate augmentată — 180 de zile, apoi sunt comasate în totaluri zilnice, fără identificatorii vizionărilor; amprentele dispozitivelor pentru contorul de scanări unice — 400 de zile;",
-     "jurnalul de acțiuni din panoul de administrare — doi ani; erorile site-ului și alertele de securitate din el — șase luni;",
-     "contoarele de vizite ale site-ului — pe zile, până la 400 de zile; contorul total al vizitatorilor unici se păstrează fără termen, dar este doar un număr total: din el nu se pot extrage nici adrese, nici amprente;",
-     "copiile de rezervă ale bazei de date — se fac în fiecare noapte; se păstrează copiile din ultimele 7 zile, câte una pentru fiecare dintre ultimele 5 săptămâni și pentru fiecare dintre ultimele 12 luni, iar cele mai vechi se șterg automat. O copie pe care verificarea de noapte o consideră suspectă se păstrează separat pentru analiză și se șterge, de asemenea, automat după 12 luni. Datele șterse la cererea dumneavoastră dispar din copii pe măsură ce acestea se rotesc, cel târziu după 12 luni."
-    ]
-   },
-   {
-    "id": "security",
-    "title": "Cum protejăm datele",
-    "text": "Site-ul funcționează numai prin HTTPS. Parolele sunt păstrate ca hash bcrypt, iar jetoanele de autentificare ca hash SHA-256; cookie-urile de autentificare nu pot fi citite de scripturile din pagină și nu sunt trimise către alte site-uri. Accesul în panoul de administrare este împărțit pe roluri: un manager de comenzi nu vede setările, iar un partener obișnuit vede doar prețurile și comenzile sale. Frecvența încercărilor de autentificare, a trimiterii codurilor și a depunerii cererilor este limitată. Niciun sistem nu oferă garanție deplină, așa că depinde mult și de dumneavoastră: folosiți o parolă pe care nu o mai folosiți nicăieri și încheiați sesiunile de care nu mai aveți nevoie din setările profilului."
-   },
-   {
-    "id": "rights",
-    "title": "Drepturile dumneavoastră",
-    "text": "Puteți exercita oricând drepturile de mai jos. Trimiteți cererea la info@suvenar.com — răspundem în 30 de zile și putem cere confirmarea că sunteți titularul contului, ca să nu transmitem datele unei persoane străine:",
-    "items": [
-     "să aflați ce date deținem despre dumneavoastră și să primiți o copie a lor;",
-     "să corectați inexactitățile — o parte din date se pot modifica direct în setările profilului;",
-     "să cereți ștergerea datelor, dacă nu mai sunt necesare pentru contract și legea nu ne obligă să le păstrăm;",
-     "să restricționați prelucrarea sau să vă opuneți acesteia, atunci când se întemeiază pe interesul nostru legitim;",
-     "să primiți datele într-un format prelucrabil automat;",
-     "să depuneți o plângere la autoritatea de supraveghere — în Moldova, Centrul Național pentru Protecția Datelor cu Caracter Personal (datepersonale.md), iar în UE, autoritatea din țara dumneavoastră."
-    ]
-   },
-   {
-    "id": "children",
-    "title": "Copiii",
-    "text": "Site-ul se adresează adulților: catalogul cu prețuri angro și contul sunt destinate companiilor și întreprinzătorilor, iar conturi nu deschidem persoanelor sub 18 ani. Vizualizatorul de realitate augmentată este deschis tuturor și nu cere nici înregistrare, nici vreo informație despre persoană. Dacă bănuiți că un copil ne-a lăsat datele sale, scrieți-ne și le vom șterge."
-   },
-   {
-    "id": "changes",
-    "title": "Modificarea politicii",
-    "text": "Politica se actualizează atunci când se schimbă site-ul însuși — de exemplu, dacă apare un furnizor nou sau un formular nou. Noua redacție se publică aici, cu data modificării. Dacă modificarea este importantă și îi privește pe parteneri, o vom anunța și în cont sau la datele de contact indicate."
-   }
-  ]
- },
- "Terms": {
-  "meta": {
-   "description": "Condițiile de utilizare a site-ului Suvenar: catalogul de suveniruri, contul de partener și vizualizatorul de realitate augmentată."
-  },
-  "title": "Condiții de utilizare",
-  "introduction": "Regulile după care funcționează site-ul Suvenar: vitrina de suveniruri, contul partenerului angro și vizualizatorul de realitate augmentată. Deschizând și folosind site-ul, acceptați aceste condiții.",
-  "lastUpdated": "Ultima actualizare",
-  "lastUpdatedDate": "19 noiembrie 2026",
-  "contact": "Întrebări despre condiții: info@suvenar.com, +373 680 33 007",
-  "sections": [
-   {
-    "id": "about",
-    "title": "Despre site și despre aceste condiții",
-    "text": "Site-ul suvenar.com și vizualizatorul de realitate augmentată de la ar3d.io sunt administrate de S.R.L. Starion Digital (Republica Moldova), titularul mărcii Suvenar — în continuare „noi”. Aici prezentăm suvenirurile pe care le producem, primim cereri de colaborare angro, ținem contul de partener și găzduim paginile de „însuflețire” a suvenirurilor. Aceste condiții se aplică tuturor secțiunilor și sunt completate de Politica de confidențialitate. Dacă nu sunteți de acord cu ele, vă rugăm să nu folosiți site-ul."
-   },
-   {
-    "id": "catalog",
-    "title": "Catalog și prețuri",
-    "text": "Catalogul are caracter informativ și nu constituie o ofertă publică. Produsul real poate diferi de fotografie și de previzualizarea 3D: suvenirurile sunt lucrate manual, iar loturile diferă ca nuanță și textură. Gama, caracteristicile și disponibilitatea se schimbă fără preaviz. Vânzare cu amănuntul prin site nu există: prețurile se văd doar după autentificare, sunt individuale pentru fiecare partener și reprezintă informație comercială — vă rugăm să nu le transmiteți terților."
-   },
-   {
-    "id": "partnerAccount",
-    "title": "Accesul partenerilor",
-    "text": "Contul se deschide pe bază de cerere: indicați un număr de telefon, alegeți un nume de utilizator și o parolă, iar opțional adăugați un e-mail și o adresă. Examinăm cererile manual și putem refuza fără a motiva. Datele de acces sunt ale dumneavoastră: păstrați-le confidențiale, nu folosiți un singur cont pentru mai mulți angajați și răspundeți pentru tot ce se face din contul dumneavoastră. O autentificare este valabilă șapte zile de la ultima activitate, dar nu mai mult de 30 de zile, după care este nevoie de una nouă; sesiunile active se văd în setările profilului și oricare dintre ele poate fi încheiată. Dacă indicați un e-mail, acesta este confirmat printr-un cod de unică folosință, iar recuperarea parolei se face tot prin el. La încălcarea acestor condiții, accesul poate fi suspendat sau închis."
-   },
-   {
-    "id": "orders",
-    "title": "Comenzi",
-    "text": "O comandă plasată în cont este oferta dumneavoastră de a cumpăra, nu un contract încheiat. Ea primește starea „nouă” și așteaptă confirmarea noastră; până atunci, produsele, cantitățile și termenele pot fi ajustate, iar comanda poate fi anulată de oricare dintre părți. Suma finală se calculează după prețurile dumneavoastră din momentul confirmării, iar TVA se adaugă acolo unde se aplică. Site-ul nu încasează plăți: plata, livrarea, recepția și returul se convin direct — la telefon, pe e-mail sau pe Telegram."
-   },
-   {
-    "id": "ar",
-    "title": "Realitatea augmentată",
-    "text": "Un suvenir cu cod QR deschide pagina de „însuflețire”: browserul cere acces la cameră, îndreptați camera spre suvenirul propriu-zis, iar deasupra lui apare un videoclip sau un model 3D. Imaginea de la cameră este prelucrată în întregime pe dispozitivul dumneavoastră — noi nu o primim, nu o înregistrăm și nu o păstrăm. Aveți nevoie de un browser modern, de conexiune la internet și de lumină suficientă; pe unele dispozitive și în browserele integrate — de exemplu, în mesagerii — realitatea augmentată poate să nu pornească. Nu garantăm funcționarea neîntreruptă a vizualizatorului și putem modifica, dezactiva sau muta anumite „însuflețiri”, inclusiv la cererea clientului pentru care au fost create."
-   },
-   {
-    "id": "content",
-    "title": "Drepturile asupra materialelor",
-    "text": "Textele, fotografiile, designul, sigla, modelele 3D și scenele AR de pe site ne aparțin sau sunt folosite de noi în mod legal. Ele nu pot fi copiate, publicate, prelucrate sau folosite comercial fără acordul nostru scris; puteți însă face liber trimiteri către paginile site-ului. Dacă ne transmiteți materiale pentru realizarea unui suvenir sau a unei „însuflețiri” — fotografii, video, sigle, muzică, modele —, confirmați că aveți dreptul să o faceți și ne permiteți să le stocăm, să le prelucrăm și să le afișăm în măsura necesară executării comenzii."
-   },
-   {
-    "id": "prohibited",
-    "title": "Ce nu este permis",
-    "text": "Folosind site-ul, vă angajați să nu:",
-    "items": [
-     "perturbați funcționarea site-ului: să îl supraîncărcați cu cereri, să căutați ori să exploatați vulnerabilități, să ocoliți restricțiile de acces;",
-     "ghiciți parolele altora, să folosiți contul altcuiva sau să vă dați drept altă persoană ori companie;",
-     "extrageți automat catalogul, prețurile și imaginile și să le folosiți în propriile servicii;",
-     "încărcați materiale asupra cărora nu aveți drepturi, precum și conținut ilegal;",
-     "folosiți site-ul pentru expedieri în masă, reclamă sau orice scop ilegal."
-    ]
-   },
-   {
-    "id": "liability",
-    "title": "Disponibilitate și răspundere",
-    "text": "Site-ul este pus la dispoziție „ca atare”. Ne străduim să funcționeze permanent și fără erori, dar nu promitem acest lucru: sunt posibile întreruperi pentru actualizări și defecțiuni la găzduire ori la serviciile externe. Nu răspundem pentru beneficiul nerealizat și pentru prejudiciile indirecte cauzate de indisponibilitatea site-ului, de erori în descrieri sau de imposibilitatea de a porni realitatea augmentată pe un anumit dispozitiv și nu răspundem pentru conținutul site-urilor terțe către care ducem prin linkuri. Aceasta nu limitează răspunderea acolo unde legea nu permite limitarea ei — în special în caz de intenție și de culpă gravă."
-   },
-   {
-    "id": "changes",
-    "title": "Modificarea condițiilor",
-    "text": "Putem actualiza aceste condiții — de exemplu, atunci când pe site apar secțiuni noi. Noua redacție se publică pe această pagină, cu data modificării, și produce efecte din momentul publicării. Modificările importante care îi privesc pe parteneri vor fi anunțate suplimentar în cont sau la datele de contact indicate. Continuând să folosiți site-ul după actualizare, acceptați noua redacție."
-   },
-   {
-    "id": "law",
-    "title": "Legea aplicabilă și litigiile",
-    "text": "Acestor condiții li se aplică legislația Republicii Moldova. Preferăm să rezolvăm litigiile pe cale amiabilă: scrieți-ne și vă vom răspunde într-un termen rezonabil. Dacă nu se ajunge la o înțelegere, litigiul se judecă de instanța de la sediul S.R.L. Starion Digital. Dacă o prevedere a acestor condiții se dovedește nulă, celelalte rămân în vigoare."
-   }
-  ]
- },
- "CookieBanner": {
-  "label": "Notificare despre cookie-uri",
-  "message": "Site-ul păstrează în browser doar ceea ce îi este necesar: autentificarea, limba aleasă, tema și coșul. Nu există analitică și nici cookie-uri publicitare.",
-  "more": "Detalii",
-  "ok": "Am înțeles"
- },
- "NotFound": {
-  "title": "Pagină negăsită",
-  "description": "Poate linkul este vechi sau adresa are o greșeală. Suvenirurile sunt în catalog, iar magazinele — pe pagina „Unde cumpărați”.",
-  "home_button": "Pagina principală"
- },
- "Cart": {
-  "cart": "Coș",
-  "empty": "Coșul este gol.",
-  "qty": "buc.",
-  "comment_placeholder": "Comentariu comandă (opțional)",
-  "address_label": "Adresă de livrare (opțional)",
-  "address_placeholder": "Oraș, stradă, casă",
-  "sending": "Se trimite...",
-  "close": "Închide",
-  "positions": "Total poziții",
-  "toast_error": "Eroare la adăugare",
-  "success": "Comanda a fost plasată cu succes",
-  "remove": "Șterge",
-  "total_price": "Suma totală",
-  "submit": "Plasează comanda",
-  "comment_label": "Comentariu la comandă",
-  "order_failed": "Comanda nu a putut fi plasată. Încercați din nou.",
-  "in_progress": "Comanda se trimite deja — așteptați câteva secunde.",
-  "error_unavailable": "Momentan indisponibile: {list}. Eliminați aceste poziții din coș.",
-  "error_no_price": "Nu aveți un preț stabilit pentru: {list}. Scrieți-ne sau eliminați aceste poziții.",
-  "item_unavailable": "Momentan indisponibil",
-  "item_no_price": "Preț nestabilit",
-  "qty_decrease": "Cu unul mai puțin",
-  "qty_increase": "Cu unul mai mult",
-  "prices_updated": "Prețurile din coș au fost actualizate după lista curentă",
-  "session_expired": "Sesiunea s-a încheiat — autentificați-vă din nou și repetați acțiunea"
- },
- "Partnership": {
-  "meta": {
-   "title": "Parteneriat",
-   "description": "Deveniți partener Suvenar: prețuri en-gros pentru suveniruri cu realitate augmentată și cont personal pentru comenzi."
-  },
-  "title": "Cerere de parteneriat",
-  "description": "Doriți să vindeți suvenirurile noastre? Trimiteți cererea, iar noi vă contactăm pentru a discuta sortimentul și prețurile en-gros.",
-  "phone_label": "Număr de telefon",
-  "phone_placeholder": "+XXX XXX XXX XX",
-  "email_label": "Email (opțional)",
-  "email_placeholder": "you@example.com",
-  "address_label": "Adresă (opțional)",
-  "address_placeholder": "Oraș, stradă, casă",
-  "login_label": "Login dorit",
-  "login_placeholder": "mycompany",
-  "password_label": "Parolă dorită",
-  "password_placeholder": "Minimum 8 caractere",
-  "password_hint": "Vom crea un cont pentru dvs. cu aceste date",
-  "message_label": "Informații suplimentare (opțional)",
-  "message_placeholder": "Spuneți-ne despre compania dvs., volumele de comenzi planificate etc.",
-  "submit_button": "Trimite cererea",
-  "sending": "Se pregătește...",
-  "required_fields": "* Câmpuri obligatorii",
-  "back": "Înapoi",
-  "success_title": "Cerere trimisă!",
-  "success_message": "Cererea dvs. a fost trimisă cu succes. O vom examina în curând și vă vom contacta.",
-  "back_to_home": "Înapoi la pagina principală",
-  "error_submit": "Eroare la trimiterea cererii",
-  "error_network": "Eroare la trimitere. Încercați mai târziu.",
-  "email_not_verified": "Confirmați email-ul cu codul primit",
-  "code_sent": "Codul de confirmare a fost trimis pe email",
-  "code_description": "Am trimis un cod de confirmare pe {email}. Introduceți-l pentru a trimite cererea."
- },
- "WhereToBuy": {
-  "meta": {
-   "title": "Unde cumpărați suvenirurile Suvenar",
-   "description": "Magneții, farfuriile și felicitările AR Suvenar se vând în {shops, plural, one {# magazin} few {# magazine} other {# de magazine}} din {cities, plural, one {# localitate} few {# localități} other {# de localități}} din Moldova: Chișinău, Bălți, Comrat, Soroca și altele. Adrese și linkuri pe hartă."
-  },
-  "badge": "Unde cumpărați",
-  "title": "Unde găsiți",
-  "title_accent": "suvenirurile noastre",
-  "subtitle": "Magneții, farfuriile și felicitările care prind viață în camera telefonului se vând în magazinele de suveniruri de lângă obiectivele turistice, în centre comerciale și în librăriile Librarius din toată Moldova.",
-  "stat_cities": "{count, plural, one {# localitate} few {# localități} other {# de localități}}",
-  "stat_shops": "{count, plural, one {# magazin partener} few {# magazine partenere} other {# de magazine partenere}}",
-  "stat_librarius": "{count, plural, one {# librărie Librarius} few {# librării Librarius} other {# de librării Librarius}}",
-  "cities_label": "Localități",
-  "kiosks": "Le găsiți și la chioșcurile Moldpresa din toată țara.",
-  "assortment": "Fiecare magazin are propriul sortiment: dacă căutați un anumit model, întrebați în magazin.",
-  "city_count": "{count, plural, one {# magazin} few {# magazine} other {# de magazine}}",
-  "home_title": "{shops, plural, one {# magazin} few {# magazine} other {# de magazine}} în {cities, plural, one {# localitate} few {# localități} other {# de localități}} din Moldova",
-  "home_text": "Magazine de suveniruri la cetățile Soroca și Tighina, librăriile Librarius, aeroportul Chișinău — găsiți un magazin aproape de dumneavoastră.",
-  "home_cta": "Găsiți un magazin",
-  "on_map": "Pe hartă",
-  "route": "Traseu",
-  "bookshop": "Librărie",
-  "nearest_title": "Cele mai apropiate",
-  "nearest_text": "Vă arătăm cele trei magazine cele mai apropiate de dumneavoastră. Locația rămâne pe dispozitiv și nu este trimisă nicăieri.",
-  "nearest_button": "Caută în apropiere",
-  "nearest_again": "Actualizați",
-  "nearest_locating": "Se determină locația…",
-  "nearest_denied": "Accesul la locație a fost blocat. Permiteți-l în setările site-ului din browser sau alegeți o localitate mai jos.",
-  "nearest_unavailable": "Locația nu a putut fi determinată. Încercați din nou sau alegeți o localitate mai jos.",
-  "nearest_unsupported": "Acest browser nu poate determina locația — alegeți o localitate mai jos.",
-  "nearest_far": "Se pare că nu sunteți în Moldova: cel mai apropiat magazin este la {distance}.",
-  "librarius_title": "Librăriile Librarius",
-  "librarius_hours": "Programul pe librarius.md",
-  "invite_title": "Vreți să vindeți suvenirurile noastre?",
-  "invite_text": "Magazinele primesc prețuri en-gros și un cont personal pentru comenzi. Trimiteți o cerere, iar magazinul dumneavoastră va apărea în această listă.",
-  "invite_cta": "Deveniți partener"
- },
- "ProductPage": {
-  "home": "Acasă",
-  "breadcrumbs": "Navigare",
-  "kind_magnet": "Magnet",
-  "kind_plate": "Farfurie",
-  "kind_card": "Felicitare",
-  "kind_keychain": "Breloc",
-  "kind_statue": "Statuetă",
-  "meta_title": "{article} {name} — {kind}",
-  "meta_title_short": "{article} — {kind}",
-  "meta_description": "{kind} „{name}” ({article}) cu realitate augmentată: îndreptați camera telefonului spre suvenir și imaginea prinde viață. Se vinde în magazine de suveniruri și librării din Moldova.",
-  "collection": "colecția „{name}”",
-  "alive": "Prinde viață în camera telefonului — fără aplicație.",
-  "buy_cta": "Unde cumpărați",
-  "catalog_cta": "Deschideți în catalog",
-  "partner_title": "Vindeți suveniruri?",
-  "partner_text": "Prețuri en-gros și cont personal pentru magazinele partenere.",
-  "partner_cta": "Deveniți partener",
-  "related": "Mai multe din colecția „{name}”",
-  "related_plain": "Mai multe din această secțiune",
-  "all_link": "Toată secțiunea „{category}”"
- },
- "ARViewer": {
-  "meta": {
-   "description": "Îndreaptă camera spre o suvenir Suvenar și privește-o cum prinde viață — video, 3D și animație direct peste ea.",
-   "descriptionNeutral": "Îndreaptă camera spre suvenir și privește-l cum prinde viață — video, 3D și animație direct peste el."
-  },
-  "close": "Închide",
-  "intro": {
-   "subtitle": "Îndreaptă camera spre suvenirul propriu-zis și privește-l cum prinde viață.",
-   "start": "Deschide camera",
-   "hint": "Este necesar accesul la cameră",
-   "subtitleGroup": "Îndreaptă camera spre oricare suvenir din set și privește-l cum prinde viață."
-  },
-  "loading": {
-   "camera": "Se solicită accesul la cameră…",
-   "assets": "Se încarcă… {progress}%"
-  },
-  "scanning": {
-   "target": "Îndreaptă camera spre imaginea suvenirului, nu spre codul QR",
-   "targetGroup": "Îndreaptă camera spre imaginea oricărui suvenir din set, nu spre codul QR",
-   "switching": "Am găsit alt suvenir — îl deschidem…"
-  },
-  "qr": {
-   "open": "Scanează QR",
-   "hint": "Încadrează codul QR al suvenirului. E neclar? Îndepărtează puțin telefonul",
-   "notOurs": "Acest cod QR nu duce la o experiență AR",
-   "cameraError": "Camera nu a putut fi pornită"
-  },
-  "sound": {
-   "on": "Activează sunetul",
-   "off": "Dezactivează sunetul"
-  },
-  "audio": {
-   "language": "Limba coloanei sonore"
-  },
-  "socials": {
-   "toggle": "Rețele sociale și contacte"
-  },
-  "error": {
-   "title": "Ceva nu a mers",
-   "insecure": "AR funcționează doar printr-o conexiune securizată (https). Redeschide linkul.",
-   "unsupported": "Acest browser nu poate folosi camera pentru AR. Deschide linkul în Safari sau Chrome.",
-   "permission": "Accesul la cameră a fost refuzat. Permite-l în setările browserului și reîncarcă pagina.",
-   "noCamera": "Nicio cameră găsită. Asigură-te că dispozitivul are o cameră funcțională.",
-   "cameraBusy": "Camera este folosită de altă aplicație. Închide-o și încearcă din nou.",
-   "cameraStall": "Camera nu a pornit. Încearcă din nou; dacă nu ajută, închide alte aplicații care folosesc camera.",
-   "webgl": "Acest dispozitiv nu acceptă grafică 3D în browser (WebGL).",
-   "asset": "Nu s-a putut încărca conținutul AR. Verifică conexiunea și încearcă din nou.",
-   "unknown": "Ceva nu a mers. Încearcă să reîncarci pagina.",
-   "retry": "Încearcă din nou",
-   "staleTarget": "Experiența AR a fost actualizată. Reîncarcă pagina pentru a continua.",
-   "reload": "Reîncarcă pagina",
-   "engine": "Nu am putut încărca motorul AR sau ținta. Verificați conexiunea și încercați din nou."
-  },
-  "cta": {
-   "catalog": "Catalog Suvenar",
-   "website": "Site"
-  },
-  "poweredBy": "AR de la Suvenar",
-  "unavailable": {
-   "title": "Experiența AR nu este disponibilă",
-   "text": "Acest link nu mai este activ sau nu există.",
-   "home": "Acasă",
-   "website": "Mergi pe site"
-  },
-  "language": {
-   "label": "Limba interfeței"
-  },
-  "hint": {
-   "title": "Căutăm acest suvenir",
-   "titleGroup": "Căutăm unul dintre aceste suveniruri",
-   "whole": "Tot suvenirul în cadru",
-   "distance": "Telefonul mai aproape: 20–40 cm",
-   "light": "Mai multă lumină, fără reflexii",
-   "close": "Ascunde sfatul",
-   "more": "Încă {count}",
-   "less": "Arată mai puțin"
-  },
-  "end": {
-   "replay": "Încă o dată"
-  },
-  "desktop": {
-   "title": "Deschide pe telefon",
-   "text": "Îndreaptă camera telefonului spre acest cod QR: suvenirul prinde viață în camera telefonului.",
-   "webcam": "Încearcă cu camera web"
-  },
-  "inapp": {
-   "title": "Camera s-ar putea să nu se deschidă în {app}",
-   "text": "Deschide linkul în browser: meniul „⋯” → „Deschide în browser”.",
-   "chrome": "Deschide în Chrome",
-   "copy": "Copiază linkul",
-   "copied": "Link copiat"
-  },
-  "preview": {
-   "button": "Vezi fără cameră",
-   "rotate": "Rotește ca să-l vezi din toate părțile",
-   "camera": "Folosește camera",
-   "private": "Verificare privată — cumpărătorii nu văd asta încă"
-  },
-  "capture": {
-   "photo": "Fă o fotografie",
-   "video": "Filmează un video",
-   "stop": "Oprește înregistrarea",
-   "share": "Distribuie",
-   "save": "Salvează",
-   "close": "Închide",
-   "failed": "Cadrul nu a putut fi salvat"
-  },
-  "legal": {
-   "privacy": "Confidențialitate"
-  }
- }
 }

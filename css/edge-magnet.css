@@ -1,0 +1,49 @@
+/* Магнит, который выглядывает из-за правого края экрана. --show — видимая доля его ширины. */
+.edge-section {
+  position: relative;
+  overflow-x: clip;
+}
+
+.edge-magnet {
+  position: absolute;
+  left: 100%;
+  width: auto;
+  max-width: none;
+  height: var(--edge-height);
+  transform: translateX(calc(-1 * var(--show)));
+  pointer-events: none;
+}
+
+.edge-magnet--storks {
+  --show: 73.5%;
+}
+
+.edge-magnet--horse {
+  --show: 75.7%;
+}
+
+@keyframes edge-lift {
+  to {
+    transform: translate(calc(-1 * var(--show)), -16%) rotate(-8deg);
+  }
+}
+
+@keyframes edge-enter {
+  from {
+    transform: translateX(-12%) rotate(9deg);
+  }
+}
+
+@supports (animation-timeline: view()) {
+  .edge-magnet--lift {
+    animation: edge-lift linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 80svh;
+  }
+
+  .edge-magnet--enter {
+    animation: edge-enter linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 48%;
+  }
+}

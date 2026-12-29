@@ -1,0 +1,95 @@
+/* Цвета и общие размеры. Тему задаёт класс на <html>: light, dark или mono. */
+
+:root {
+  --gutter: 1rem;
+  --page: 90rem;
+  --col: calc(min(100vw, var(--page)) - 2 * var(--gutter));
+  --radius: 0.5rem;
+  --header-height: 0px;
+  --bottom-nav-height: calc(3.5rem + env(safe-area-inset-bottom, 0px));
+
+  --font-text: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-poster: 'Sofia Sans Extra Condensed', 'Arial Narrow', 'Roboto Condensed', sans-serif;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-panel: 0 1.5rem 3rem rgb(0 0 0 / 0.35);
+}
+
+@media (min-width: 640px) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --gutter: 2rem;
+    --header-height: 61px;
+    --bottom-nav-height: 0px;
+  }
+}
+
+:root,
+.light {
+  color-scheme: light;
+  --background: oklch(0.973 0.0133 286.1503);
+  --foreground: oklch(0.3015 0.0572 282.4176);
+  --card: oklch(1 0 0);
+  --primary: oklch(0.5417 0.179 288.0332);
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.9174 0.0435 292.6901);
+  --muted: oklch(0.958 0.0133 286.1454);
+  --muted-foreground: oklch(0.5426 0.0465 284.7435);
+  --accent: oklch(0.9221 0.0373 262.141);
+  --danger: oklch(0.52 0.2 20);
+  --border: oklch(0.9115 0.0216 285.9625);
+  --glow-2: oklch(0.5679 0.2113 276.7065);
+  --logo-mark: #501070;
+  --logo-star: #cd9866;
+  --logo-text: #501070;
+  --aurora-a: 22%;
+  --aurora-b: 18%;
+  --tile-tint: 6%;
+}
+
+/* .stage — тёмная сцена в любой теме: первый экран главной. */
+.dark,
+:root:not(.mono) .stage {
+  color-scheme: dark;
+  --background: oklch(0.1743 0.0227 283.7998);
+  --foreground: oklch(0.9185 0.0257 285.8834);
+  --card: oklch(0.2284 0.0384 282.9324);
+  --primary: oklch(0.7162 0.1597 290.3962);
+  --primary-foreground: oklch(0.1743 0.0227 283.7998);
+  --secondary: oklch(0.3139 0.0736 283.4591);
+  --muted: oklch(0.271 0.0621 281.4377);
+  --muted-foreground: oklch(0.7166 0.0462 285.1741);
+  --accent: oklch(0.3354 0.0828 280.9705);
+  --danger: oklch(0.74 0.17 15);
+  --border: oklch(0.3261 0.0597 282.5832);
+  --glow-2: oklch(0.7482 0.1235 244.7492);
+  --logo-mark: #fff;
+  --logo-text: #fff;
+  --aurora-a: 30%;
+  --aurora-b: 20%;
+}
+
+.mono {
+  color-scheme: dark;
+  --background: oklch(0 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.145 0 0);
+  --secondary: oklch(0.235 0 0);
+  --muted: oklch(0.205 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.235 0 0);
+  --danger: oklch(0.704 0.191 22.216);
+  --border: oklch(0.269 0 0);
+  --glow-2: oklch(0.708 0 0);
+  --logo-mark: #fafafa;
+  --logo-star: #a3a3a3;
+  --logo-text: #fafafa;
+  --tile-tint: 16%;
+}

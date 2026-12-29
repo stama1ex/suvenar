@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="Site.meta.home.title">Suveniruri cu realitate augmentată | Suvenar</title>
+  <meta name="description" content="Magneți, farfurii, felicitări și brelocuri din Moldova care prind viață în camera telefonului. Fără aplicație." data-i18n-attr="content:Site.meta.home.description">
+  <meta name="keywords" content="suveniruri Moldova, realitate augmentată, magneți, farfurii suvenir, felicitări AR, brelocuri, Suvenar" data-i18n-attr="content:Site.meta.home.keywords">
+  <link rel="canonical" href="https://www.suvenar.com/ro">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Suvenar">
+  <meta property="og:title" content="Suveniruri cu realitate augmentată | Suvenar" data-i18n-attr="content:Site.meta.home.title">
+  <meta property="og:description" content="Magneți, farfurii, felicitări și brelocuri din Moldova care prind viață în camera telefonului. Fără aplicație." data-i18n-attr="content:Site.meta.home.description">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta name="theme-color" content="#0f0f1a">
+  <link rel="icon" href="img/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/icons/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="img/icons/apple-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/menus.css">
+  <link rel="stylesheet" href="css/souvenir-tiles.css">
+  <link rel="stylesheet" href="css/channel.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/hero-details.css">
+  <link rel="stylesheet" href="css/make.css">
+  <link rel="stylesheet" href="css/make-phone.css">
+  <link rel="stylesheet" href="css/scene.css">
+  <link rel="stylesheet" href="css/lens.css">
+  <link rel="stylesheet" href="css/shops.css">
+  <link rel="stylesheet" href="css/home.css">
+  <script src="js/boot.js"></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Suvenar",
+      "url": "https://www.suvenar.com",
+      "sameAs": [
+        "https://www.instagram.com/starion_digital",
+        "https://www.youtube.com/@suvenar_com",
+        "https://t.me/Starion_digital"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+373 680 33 007",
+        "email": "info@suvenar.com"
+      }
+    }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="Header.skip_to_content">Salt la conținut</a>
+
+  <!-- Простая навигация для браузера без JavaScript. Полную шапку строит js/layout/header.js. -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" aria-hidden="true"><use href="img/icons.svg#brand-mark"></use></svg>
+        <svg class="brand__word" role="img" aria-label="Suvenar"><use href="img/icons.svg#brand-word"></use></svg>
+      </a>
+      <noscript>
+        <nav class="plain-nav">
+          <a href="catalog.html">Suveniruri</a>
+          <a href="where-to-buy.html">Unde cumpărați</a>
+          <a href="about.html">Despre noi</a>
+          <a href="partnership.html">Parteneri</a>
+          <a href="contacts.html">Contacte</a>
+        </nav>
+      </noscript>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero stage" aria-labelledby="hero-title">
+      <div class="backdrop" aria-hidden="true"></div>
+      <canvas class="hero__glow" width="96" height="80" aria-hidden="true"></canvas>
+      <div class="hero__line" aria-hidden="true"><svg class="icon"><use href="img/icons.svg#star"></use></svg></div>
+      <div class="hero__frame" aria-hidden="true">
+        <div class="hero__picture">
+          <div class="hero__film">
+            <picture>
+              <source media="(max-width: 767.98px)" srcset="img/hero/hero-poster-portrait.webp">
+              <img src="img/hero/hero-poster.webp" alt="" width="1440" height="1200" fetchpriority="high">
+            </picture>
+            <video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1"></video>
+          </div>
+        </div>
+      </div>
+      <div class="container hero__body">
+        <h1 class="headline hero__title" id="hero-title" style="--word-em: 4.3">
+          <span data-i18n="HomePage.hero_title">Un suvenir care</span>
+          <span><span class="finder"><span data-i18n="HomePage.hero_title_accent">prinde viață</span><i></i><i></i><i></i><i></i></span></span>
+        </h1>
+        <p class="hero__lead" data-i18n="HomePage.hero_subtitle">Scanați codul QR de pe suvenir. Imaginea prinde viață în 3D direct în browserul telefonului, fără aplicație.</p>
+      </div>
+      <ol class="hero__steps" aria-hidden="true">
+        <li class="hero__step" data-i18n="HomePage.hero_video_step_point">Îndreaptă</li>
+        <li class="hero__step" data-i18n="HomePage.hero_video_step_scan">Scanează</li>
+        <li class="hero__step" data-i18n="HomePage.hero_video_step_alive">Însuflețește</li>
+      </ol>
+    </section>
+
+    <section class="make" id="categories">
+      <div class="container">
+        <h2 class="headline section-title" data-i18n="HomePage.categories_title" data-fit="word" style="--word-em: 1.9">Ce facem</h2>
+        <div class="make__intro">
+          <p class="make__live"></p>
+          <dl class="stats"></dl>
+        </div>
+        <div class="make__core"></div>
+      </div>
+    </section>
+
+    <section class="shops-band">
+      <div class="container">
+        <div class="shops-band__copy">
+          <h2 class="headline section-title" style="--word-em: 3.7" data-i18n="WhereToBuy.title">Unde găsiți</h2>
+          <p class="page-text" data-i18n="WhereToBuy.home_text">Magazine de suveniruri la cetățile Soroca și Tighina, librăriile Librarius, aeroportul Chișinău — găsiți un magazin aproape de dumneavoastră.</p>
+          <a class="button" href="where-to-buy.html" data-i18n="WhereToBuy.home_cta">Găsiți un magazin</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="partner-band">
+      <div class="container">
+        <h2 class="headline partner-band__title" data-i18n="HomePage.partner_title" data-fit="word" style="--line-em: 7.1; --word-em: 4">Vindeți suveniruri?</h2>
+        <div class="partner-band__grid">
+          <div class="partner-band__copy">
+            <p data-i18n="Site.home.partner">Partenerii primesc prețuri en-gros pentru suveniruri cu realitate augmentată. Trimiteți o cerere și vă scriem noi.</p>
+            <a class="button" href="partnership.html" data-i18n="HomePage.partner_cta">Trimite cererea</a>
+          </div>
+          <ul class="benefits">
+            <li><h3 class="headline" data-i18n="PartnerBenefits.title_1">Prețuri en-gros</h3><p data-i18n="Site.benefits.prices">Le discutăm personal după cererea dumneavoastră.</p></li>
+            <li><h3 class="headline" data-i18n="Site.benefits.list_title">Lista din catalog</h3><p data-i18n="Site.benefits.list">Alegeți suvenirurile în catalog și trimiteți-le cu o singură cerere. Fără înregistrare.</p></li>
+            <li><h3 class="headline" data-i18n="PartnerBenefits.title_3">Realitate augmentată</h3><p data-i18n="PartnerBenefits.text_3">Clientul îndreaptă camera telefonului, iar suvenirul prinde viață. Fără aplicație.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" hidden></section>
+  </main>
+
+  <!-- Простой подвал для браузера без JavaScript. Полный строит js/layout/footer.js. -->
+  <footer class="site-footer">
+    <div class="container plain-footer">
+      <p>
+        <a href="tel:+37368033007">+373 680 33 007</a>
+        <a href="mailto:info@suvenar.com">info@suvenar.com</a>
+        <a href="https://www.instagram.com/starion_digital" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </p>
+      <p>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">Despre noi</a>
+        <a href="contacts.html">Contacte</a>
+        <a href="terms.html">Condiții de utilizare</a>
+        <a href="privacy.html">Politica de confidențialitate</a>
+      </p>
+      <p>Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

@@ -756,6 +756,10 @@
       }
     },
     "lost_catalog": "Kataloğu aç",
+    "home": {
+      "partner": "İş ortakları artırılmış gerçeklikli hediyelik eşyalar için toptan fiyat alır. Talep gönderin, size yazalım.",
+      "install": "Siteyi ana ekrana ekleyin: katalog tek dokunuşla, tam ekran ve adres çubuğu olmadan açılır. Uygulama mağazası gerekmez."
+    },
     "catalog": {
       "groups": "Koleksiyonlar",
       "loading": "Hediyelikler yükleniyor…",

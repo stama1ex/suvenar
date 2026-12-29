@@ -1,0 +1,147 @@
+/* Телефон-линза над сценой. */
+.lens {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  width: calc(var(--s) * 1.08);
+  padding: calc(var(--s) * 0.04);
+  border-radius: calc(var(--s) * 0.2);
+  background: #0b090f;
+  box-shadow:
+    inset 0 0 0 1px #2b2734,
+    0 0 0 calc(var(--s) * 0.012) #8d8799,
+    0 0 0 calc(var(--s) * 0.017) #37333f,
+    0 1.2rem 2rem -0.6rem rgb(0 0 0 / 0.5),
+    0 3.5rem 5rem -1.5rem rgb(0 0 0 / 0.6);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  will-change: transform;
+  transition: opacity 260ms ease;
+}
+
+.lens.is-off {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Боковые кнопки телефона. */
+.lens::before,
+.lens::after {
+  content: '';
+  position: absolute;
+  width: calc(var(--s) * 0.014);
+  border-radius: 2px;
+  background: #6d6879;
+}
+
+.lens::before {
+  top: 21%;
+  left: calc(var(--s) * -0.026);
+  height: 13%;
+  box-shadow: 0 calc(var(--s) * -0.16) 0 #6d6879;
+}
+
+.lens::after {
+  top: 25%;
+  right: calc(var(--s) * -0.026);
+  height: 11%;
+}
+
+.lens__screen {
+  position: relative;
+  aspect-ratio: 1 / 2;
+  border-radius: calc(var(--s) * 0.16);
+  overflow: hidden;
+  background:
+    radial-gradient(circle calc(var(--s) * 0.95) at 50% 40%, rgb(255 240 205 / 0.55), transparent) no-repeat,
+    linear-gradient(#f8dca8, #f2b184 42%, #df7f6b 74%, #b9505c);
+}
+
+/* Вырез камеры. */
+.lens__screen::after {
+  content: '';
+  position: absolute;
+  top: 2.2%;
+  left: 50%;
+  width: 27%;
+  aspect-ratio: 3.4;
+  border-radius: 999px;
+  background: #0b090f;
+  translate: -50% 0;
+  pointer-events: none;
+}
+
+.lens__world {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100cqw;
+  height: 100cqh;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+.lens__clips > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 240ms ease;
+}
+
+.lens.is-alive .is-shown {
+  opacity: 1;
+  transition-duration: 90ms;
+}
+
+.lens__marks {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 64%;
+  height: 32%;
+  translate: -50% -50%;
+  transition: width 300ms var(--ease), height 300ms var(--ease), opacity 300ms ease, scale 300ms var(--ease);
+}
+
+.lens.is-alive .lens__marks {
+  opacity: 0;
+  scale: 1.08;
+}
+
+.lens__marks i {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(var(--s) * 0.12);
+  height: calc(var(--s) * 0.12);
+  border: solid #fff;
+  border-width: 2.5px 0 0 2.5px;
+  border-top-left-radius: 0.6rem;
+}
+
+.lens__marks i:nth-child(even) {
+  right: 0;
+  left: auto;
+  scale: -1 1;
+}
+
+.lens__marks i:nth-child(n + 3) {
+  top: auto;
+  bottom: 0;
+  scale: 1 -1;
+}
+
+.lens__marks i:nth-child(4) {
+  scale: -1 -1;
+}
+
+.lens__link {
+  position: absolute;
+  inset: 0;
+}

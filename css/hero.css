@@ -1,0 +1,235 @@
+/* Первый экран: заголовок слева, ролик растворяется краями справа. */
+.hero {
+  --line: 2.5rem;
+  --line-color: color-mix(in oklch, var(--primary) 26%, var(--border));
+  --film-height: min(83.3vw, 66svh);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 5.25rem;
+  color: var(--foreground);
+  background: var(--background);
+}
+
+/* Линия со звездой внизу экрана. */
+.hero__line {
+  position: absolute;
+  inset: auto 0 var(--line);
+  display: grid;
+  grid-template-columns: 1fr 2.4rem 1fr;
+  align-items: center;
+  height: 0;
+  color: var(--primary);
+}
+
+.hero__line::before,
+.hero__line::after {
+  content: '';
+  height: 1px;
+  background: var(--line-color);
+}
+
+.hero__line .icon {
+  justify-self: center;
+  width: 1.4rem;
+  height: 1.4rem;
+}
+
+.hero__glow {
+  display: none;
+}
+
+.hero__frame {
+  position: relative;
+  flex: none;
+  height: var(--film-height);
+  overflow: hidden;
+  container-type: size;
+}
+
+/* Кадр закрывает рамку целиком, как object-fit: cover. Подписи стоят в процентах от него. */
+.hero__film {
+  --ratio: 1.2;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: max(100cqw, 100cqh * var(--ratio));
+  aspect-ratio: var(--ratio);
+  translate: -50% -50%;
+}
+
+.hero__film img,
+.hero__film video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero__picture {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 50%, rgb(0 0 0 / 0.5) 72%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 50%, rgb(0 0 0 / 0.5) 72%, transparent 98%);
+}
+
+.hero__body {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: calc(var(--film-height) * -0.46);
+}
+
+.hero__title {
+  max-width: calc(var(--word-em) * 1em);
+  font-size: clamp(3rem, min(calc(var(--col) / var(--word-em)), 12svh), 13rem);
+}
+
+.hero__title > span {
+  display: block;
+}
+
+.hero__title > span + span {
+  margin-top: 0.08em;
+}
+
+.hero__title:lang(ro) > span + span {
+  margin-top: 0.16em;
+}
+
+.hero__lead {
+  max-width: 36rem;
+  margin-top: 1.25rem;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.hero__steps {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.875rem;
+  margin: 2rem 1rem 0;
+}
+
+.hero__step {
+  --done: 0;
+  display: grid;
+  gap: 0.4rem;
+  overflow: hidden;
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  opacity: 0.6;
+  transition: opacity 0.5s ease;
+}
+
+.hero__step.is-active {
+  opacity: 1;
+}
+
+.hero__step::after {
+  content: '';
+  height: 2px;
+  background: linear-gradient(var(--primary), var(--primary)) 0 0 / calc(var(--done) * 100%) 100% no-repeat var(--border);
+}
+
+.hero__toggle {
+  position: absolute;
+  z-index: 2;
+  top: 1rem;
+  right: 1rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  background: color-mix(in oklch, var(--background) 72%, transparent);
+}
+
+.hero__toggle .icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .hero {
+    --film-height: min(125vw, 66svh);
+  }
+
+  .hero__film {
+    --ratio: 0.8;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    min-height: clamp(34rem, calc(100svh - 4rem), 70rem);
+    padding-bottom: 0;
+  }
+
+  .hero__frame {
+    position: absolute;
+    inset: 0 0 0 auto;
+    width: 66%;
+    height: auto;
+  }
+
+  .hero__picture {
+    -webkit-mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 15%, #000 36%),
+      linear-gradient(to bottom, transparent, #000 9%, #000 62%, rgb(0 0 0 / 0.5) 78%, transparent 93%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 15%, #000 36%),
+      linear-gradient(to bottom, transparent, #000 9%, #000 62%, rgb(0 0 0 / 0.5) 78%, transparent 93%);
+    mask-composite: intersect;
+  }
+
+  .hero__glow {
+    position: absolute;
+    top: -14%;
+    right: -12%;
+    display: block;
+    width: 100%;
+    height: 128%;
+    opacity: 0.5;
+    -webkit-mask-image: radial-gradient(closest-side, #000, rgb(0 0 0 / 0.55) 45%, transparent);
+    mask-image: radial-gradient(closest-side, #000, rgb(0 0 0 / 0.55) 45%, transparent);
+  }
+
+  .mono .hero__glow {
+    display: none;
+  }
+
+  .hero__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 0;
+    padding-block: 1.5rem calc(var(--line) + 2.25rem);
+  }
+
+  .hero__title {
+    font-size: clamp(4.25rem, min(calc(min(52vw, 72rem) / var(--word-em)), calc((100svh - 19rem) / 2.85)), 20rem);
+  }
+
+  .hero__lead {
+    max-width: min(29rem, 35vw);
+    margin-top: 1.75rem;
+    font-size: clamp(1.0625rem, 1.24vw, 1.375rem);
+  }
+
+  .hero__steps {
+    position: absolute;
+    right: 2rem;
+    bottom: calc(var(--line) - 1px);
+    left: calc(50% + 2.5rem);
+    gap: 1.75rem;
+    margin: 0;
+  }
+}

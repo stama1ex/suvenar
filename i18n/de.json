@@ -756,6 +756,10 @@
       }
     },
     "lost_catalog": "Katalog öffnen",
+    "home": {
+      "partner": "Partner erhalten Großhandelspreise für Souvenirs mit Augmented Reality. Senden Sie eine Anfrage, wir melden uns.",
+      "install": "Legen Sie die Seite auf den Startbildschirm: Der Katalog öffnet sich mit einem Tippen, im Vollbild und ohne Adressleiste. Kein App-Store nötig."
+    },
     "catalog": {
       "groups": "Kollektionen",
       "loading": "Souvenirs werden geladen…",

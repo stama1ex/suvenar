@@ -754,6 +754,10 @@
       }
     },
     "lost_catalog": "Open the catalogue",
+    "home": {
+      "partner": "Partners get wholesale prices on souvenirs with augmented reality. Send a request and we will write to you.",
+      "install": "Add the site to your home screen: the catalogue opens with one tap, full screen and without the address bar. No app store needed."
+    },
     "catalog": {
       "groups": "Collections",
       "loading": "Loading souvenirs…",

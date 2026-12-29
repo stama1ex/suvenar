@@ -233,6 +233,7 @@
 
 .benefits li {
   display: grid;
+  align-content: start;
   gap: 0.6rem;
   padding-top: 1.1rem;
   border-top: 1px solid color-mix(in oklch, currentcolor 16%, transparent);

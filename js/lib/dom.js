@@ -14,7 +14,7 @@ function setProperty(element, name, value) {
   if (name.startsWith('on')) {
     element.addEventListener(name.slice(2).toLowerCase(), value);
   } else if (name === 'style') {
-    for (const [key, item] of Object.entries(value)) element.style.setProperty(key, item);
+    for (const [key, item] of Object.entries(value)) element.style.setProperty(key, item ?? '');
   } else if (name === 'dataset') {
     Object.assign(element.dataset, value);
   } else {

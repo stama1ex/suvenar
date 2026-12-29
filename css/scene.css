@@ -1,0 +1,116 @@
+/* Сцена раздела: сувениры, брелоки слоями и статуэтка. --s — ширина экрана телефона-линзы. */
+.make__stage {
+  --screen: 40;
+  --s: calc(var(--screen) * 1cqw);
+  position: relative;
+  aspect-ratio: 0.76;
+  max-width: 34rem;
+  margin-inline: auto;
+  container-type: size;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+  animation: scene-in 0.42s var(--ease) both;
+}
+
+.thing {
+  position: absolute;
+  top: calc(var(--phone-y, var(--y)) * 1%);
+  left: calc(var(--phone-x, var(--x)) * 1%);
+  width: calc(var(--fit-phone) * var(--screen) * 1cqw);
+  aspect-ratio: var(--ratio);
+  translate: -50% -50%;
+}
+
+.thing a {
+  display: block;
+  height: 100%;
+}
+
+.thing img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.thing--dim {
+  opacity: 0.24;
+  filter: grayscale(0.7);
+}
+
+/* Брелоки и статуэтка: слои одной картинки, у каждого своя глубина. */
+.layers {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.layers > div {
+  position: relative;
+  width: min(100cqw, 100cqh * var(--ratio));
+  aspect-ratio: var(--ratio);
+}
+
+.layer {
+  position: absolute;
+  transform: translate(calc(var(--mouse-x, 0) * var(--depth) * -1px), calc(var(--mouse-y, 0) * var(--depth) * -1px));
+  transition: transform 0.4s ease-out;
+}
+
+.layer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: scale 320ms var(--ease);
+}
+
+.layer:hover img {
+  scale: 1.06;
+}
+
+/* Статуэтка: цельный кадр во всю сцену. */
+.layers--photo > div {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.layers--photo .layer {
+  border-radius: 1.5rem;
+  overflow: hidden;
+}
+
+.layers--photo .layer img {
+  object-fit: cover;
+  scale: none;
+}
+
+@media (max-width: 1023.98px) {
+  .thing--wide-only {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) {
+  .make__stage {
+    --screen: 27;
+    aspect-ratio: 1.15;
+    max-width: none;
+  }
+
+  .thing {
+    top: calc(var(--y) * 1%);
+    left: calc(var(--x) * 1%);
+    width: calc(var(--fit) * var(--screen) * 1cqw);
+  }
+}
+
+@keyframes scene-in {
+  from {
+    opacity: 0;
+    transform: translateY(1.75rem);
+  }
+}

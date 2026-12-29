@@ -754,6 +754,10 @@
       }
     },
     "lost_catalog": "Deschideți catalogul",
+    "home": {
+      "partner": "Partenerii primesc prețuri en-gros pentru suveniruri cu realitate augmentată. Trimiteți o cerere și vă scriem noi.",
+      "install": "Adăugați site-ul pe ecranul principal: catalogul se deschide dintr-o atingere, pe tot ecranul și fără bara de adrese. Nu e nevoie de magazinul de aplicații."
+    },
     "catalog": {
       "groups": "Colecții",
       "loading": "Se încarcă suvenirurile…",

@@ -51,7 +51,7 @@ function render(done) {
 function phoneScreen(done) {
   const tiles = Array.from({ length: TILES }, (_, index) => (index === OUR_TILE
     ? h('span', { class: `install__app${done ? ' is-done' : ''}` },
-      h('img', { src: 'img/icons/apple-icon.png', alt: '', width: 180, height: 180, loading: 'lazy' }), 'Suvenar')
+      h('img', { src: 'img/icons/app.webp', alt: '', width: 180, height: 180, loading: 'lazy' }), 'Suvenar')
     : h('span', { class: 'install__tile' })));
   return h('div', { class: 'install__screen', 'aria-hidden': 'true' }, tiles);
 }

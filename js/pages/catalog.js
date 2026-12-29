@@ -32,6 +32,7 @@ function renderHead() {
   title.firstElementChild.textContent = name;
   title.style.setProperty('--word-em', emValue(lineEm(name)));
   document.querySelector('.catalog-head__text').textContent = description;
+  document.querySelector('.catalog-head').classList.toggle('has-example', Boolean(section.example));
   if (section.example) renderExample(section.example);
   setPageInfo({ title: t(`Catalog.${section.type}_title`), description, canonical: `${section.type}/catalog` });
 }
@@ -40,7 +41,6 @@ function renderHead() {
 function renderExample(example) {
   const picture = h('img', { class: 'catalog-example__picture', src: example.picture, alt: '', width: 600, height: 600 });
   const grid = document.querySelector('.catalog-head__grid');
-  document.querySelector('.catalog-head').classList.add('has-example');
   if (!MODELS_ENABLED) {
     grid.append(h('div', { class: 'catalog-example' }, picture));
     return;

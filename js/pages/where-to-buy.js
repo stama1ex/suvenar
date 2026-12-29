@@ -12,7 +12,7 @@ try {
   renderStats(cities);
   renderIndex(cities);
   document.querySelector('.shops').append(...cities.map(citySection));
-  document.querySelector('.page-head').append(await shopMap());
+  document.querySelector('.shop-map').replaceWith(await shopMap());
   prepareNearest(document.querySelector('.nearest'), cities);
   // Городов ещё не было, когда браузер искал якорь из адреса.
   if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();

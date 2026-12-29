@@ -6,7 +6,7 @@ import { requestLetter, sendRequest } from './send.js';
 
 const MIN_TIME = 3000; // человек не заполнит форму быстрее, а программа для спама — да
 
-// Те же правила стоят в базе данных, см. supabase.sql.
+// Те же правила стоят в базе данных, см. docs/supabase.sql.
 const RULES = {
   name: ({ value }) => value.trim().length >= 2,
   phone: ({ value }) => /^[0-9+() -]{6,30}$/.test(value.trim()),

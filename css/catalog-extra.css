@@ -4,6 +4,11 @@
   scroll-margin-top: calc(var(--header-height) + 3.75rem);
 }
 
+/* Пока товары в пути, место под них занято: иначе подвал прыгает. */
+.catalog-results:not(:has(.product-grid, button)) {
+  min-height: 100svh;
+}
+
 .catalog-message {
   display: flex;
   flex-direction: column;

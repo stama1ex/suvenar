@@ -1,9 +1,5 @@
 {
   "HomePage": {
-    "meta": {
-      "title": "Augmented reality souvenirs",
-      "description": "Magnets, plates, postcards and keychains that come alive in your phone camera: point it at the picture and it turns into a 3D scene. No app needed. Wholesale prices for shops."
-    },
     "ar_demo_title": "Try it right now",
     "ar_demo_subtitle": "Scan the code with your phone and point the camera at the magnet right on this screen — the picture comes alive. Or spin the souvenir in 3D.",
     "ar_demo_tab_ar": "AR marker",
@@ -63,12 +59,9 @@
     "how_step_3_text": "Point the camera at the picture and it turns into a 3D scene right on your screen.",
     "how_preview_title": "See the magnet come alive",
     "how_preview_description": "This is what you will see when you point your camera at the souvenir in real life. Here you can preview it without a camera.",
-    "how_preview_unavailable": "The demo is currently unavailable. Please try again later.",
     "partner_title": "Selling souvenirs?",
-    "partner_text": "Partners get wholesale prices on augmented reality souvenirs and a personal dashboard with order history.",
     "partner_cta": "Send a request",
     "install_title": "Suvenar on your home screen",
-    "install_text": "Add the site to your home screen: the catalogue, orders and partner account open with one tap, full screen and without the address bar. No app store needed.",
     "install_cta": "Install",
     "install_cta_note": "The icon will appear next to your other apps.",
     "install_ios_1": "Tap “Share” — in Safari it may be in the “•••” menu",
@@ -81,19 +74,10 @@
     "install_done_text": "Open the site from the home screen icon: it starts right away, full screen."
   },
   "ContactsPage": {
-    "meta": {
-      "title": "Suvenar Contacts",
-      "description": "Contact Yuri Stamat, founder of Suvenar, for collaboration, AR/VR consultations, and souvenir orders."
-    },
     "title": "Yuri Stamat",
     "description": "Founder and leader of Suvenar. Contact me for collaboration, consultations, and services.",
     "contact_title": "Get in Touch",
     "services_title": "Services",
-    "phone": "Phone: +373 680 33 007",
-    "email": "Email: info@suvenar.com",
-    "telegram": "Telegram: @Starion_digital",
-    "instagram": "Instagram: @starion_digital",
-    "youtube": "YouTube: @suvenar_com",
     "services": {
       "ar_souvenirs": "Custom AR souvenirs",
       "ar_vr_consulting": "AR/VR consultations",
@@ -102,66 +86,46 @@
   },
   "PartnerBenefits": {
     "title_1": "Wholesale prices",
-    "text_1": "Your prices show right in the catalog once you sign in.",
-    "title_2": "Partner dashboard",
-    "text_2": "Your orders and their history in one place.",
     "title_3": "Augmented reality",
     "text_3": "The customer points a phone camera and the souvenir comes alive. No app needed."
   },
   "Header": {
     "skip_to_content": "Skip to content",
     "logo": "Suvenar",
-    "open_menu": "Open Menu",
     "menu": "Menu",
-    "home": "Home",
     "categories": "Souvenirs",
     "contacts": "Contacts",
     "contact_call": "Call us",
     "contact_telegram": "Message us on Telegram",
     "contact_email": "Email us",
     "language": "Language",
-    "soon": "Coming Soon",
-    "my_account": "My Account",
-    "email_recommended": "We recommend linking an email in account settings",
     "partners": "For partners",
     "where_to_buy": "Where to buy",
     "models_count": "{count, plural, one {# design} other {# designs}}",
     "menu_how": "How it works",
     "tab_home": "Home",
     "tab_where": "Stores",
-    "tab_orders": "Orders",
-    "tab_admin": "Admin",
     "bottom_nav": "Site sections",
-    "picker_title": "Which souvenirs are you looking for?",
-    "picker_hint": "Pick a kind and we’ll show every model",
-    "order_cta": "Place an order",
-    "order_title": "Where shall we start?",
-    "order_hint": "Choose a kind of souvenir to open its catalog with prices"
+    "picker_title": "Which souvenirs are you looking for?"
   },
   "Categories": {
     "magnet": {
-      "name": "Magnets",
-      "description": "Interactive magnets with augmented reality."
+      "name": "Magnets"
     },
     "plate": {
-      "name": "Plates",
-      "description": "Beautiful souvenir plates with augmented reality."
+      "name": "Plates"
     },
     "card": {
-      "name": "Postcards",
-      "description": "Postcards with augmented reality (AR)."
+      "name": "Postcards"
     },
     "keychain": {
-      "name": "Keychains",
-      "description": "Augmented reality keychains with bold personalization."
+      "name": "Keychains"
     },
     "statue": {
-      "name": "Statuettes",
-      "description": "Figurines of various personalities and places."
+      "name": "Statuettes"
     },
     "ball": {
-      "name": "Glass Balls",
-      "description": "Glass balls featuring different scenes."
+      "name": "Glass Balls"
     }
   },
   "Catalog": {
@@ -181,24 +145,14 @@
     "next_category": "Go to: {name}",
     "search_placeholder": "Search by article or name...",
     "article": "Article",
-    "add_to_order": "Add to order",
     "product_page": "Product page",
     "buy_title": "Want to buy one?",
     "buy_text": "They are sold in souvenir shops and bookshops all over Moldova.",
     "buy_cta": "Where to buy",
     "retail_link": "Where to buy in shops",
-    "partner_cta_short": "Selling souvenirs?",
-    "partner_cta_description": "Register as a partner to see prices and place orders directly",
-    "partner_cta_button": "Apply for partnership",
-    "in_cart_qty": "In order: {qty} pcs",
-    "add_more": "Add more",
-    "remove_from_cart": "Remove from order",
-    "items_count": "{count} in stock",
     "flip_side": "Show the other side",
     "side_front": "Front",
     "side_back": "Back",
-    "price_on_request": "Price on request",
-    "no_price_hint": "No price has been set for you on this item yet. Message us and we'll add it so you can order it.",
     "qty_label": "Quantity",
     "qty_decrease": "One less",
     "qty_increase": "One more"
@@ -209,9 +163,6 @@
     "try_hint": "The very souvenir — look at it from every side",
     "drag_hint": "Drag to rotate · scroll or pinch to zoom",
     "ar_note": "In real life it comes alive: scan the QR code and point your camera at the souvenir"
-  },
-  "Scene": {
-    "loading": "Loading {progress}%"
   },
   "Footer": {
     "contents": "Contents",
@@ -224,12 +175,9 @@
     "channel_pause": "Pause the video",
     "catalog": "Catalog",
     "how": "How it works",
-    "where_to_buy": "Where to buy",
-    "partnership": "Become a partner",
     "contact": "Get in touch",
     "back_to_top": "Back to top",
     "company": "Company",
-    "contacts": "Contacts",
     "copyright": "© 2026 suvenar.com. All rights reserved.",
     "terms": "Terms of Use",
     "privacy": "Privacy Policy"
@@ -242,249 +190,17 @@
     "system": "System"
   },
   "PrivacyPolicy": {
-    "meta": {
-      "description": "What data the Suvenar website collects, why, who it is shared with and how you can control it."
-    },
-    "title": "Privacy Policy",
-    "introduction": "What we collect on this site, why, who we share it with and how you can control it. No filler: everything below describes what actually happens.",
-    "lastUpdated": "Last updated",
-    "lastUpdatedDate": "19 November 2026",
-    "contact": "Questions about your data: info@suvenar.com",
-    "sections": [
-      {
-        "id": "controller",
-        "title": "Who is responsible for your data",
-        "text": "The data controller is S.R.L. Starion Digital (Republic of Moldova), the owner of suvenar.com and of the augmented reality viewer at ar3d.io. For anything to do with your data, including access and deletion requests, write to info@suvenar.com or call +373 680 33 007; we reply within 30 days. We have no separate data protection officer — requests are handled by the company’s director."
-      },
-      {
-        "id": "dataCollection",
-        "title": "What we collect",
-        "text": "We collect exactly what the site needs to work, and nothing beyond it:",
-        "items": [
-          "Catalogue visitors: technical request data — IP address, browser and device type, the page address. The hosting provider receives it automatically; it is needed to serve and protect the site.",
-          "Site visit counter: how many different visitors and page views there were each day. The server recognises a visitor by an irreversible fingerprint derived from the IP address and the browser string using a secret key, and the fingerprint goes straight into a probabilistic counter (HyperLogLog) that can only count distinct values: neither the fingerprint nor the IP address is stored. No cookies or browser storage are used for this; the admin area and the experience pages are not counted. The counter also tallies visitors by country: the hosting provider (Vercel) determines the country from the IP address, and only the country code reaches the counter — the address itself is not stored.",
-          "Partnership application: phone number, the login and password you choose, and optionally an email address, a postal address and a message. The sender’s IP address is stored as well: no more than two applications a day are accepted from one address, so the address is kept for two days and then erased.",
-          "Partner account: name, login, phone, email and address, your prices and your role in the system. The password is stored only as an irreversible hash — neither we nor anyone who gained access to the database could read it.",
-          "Orders: items and quantities, amounts, notes and delivery address, the date, and who actually placed the order — you or a manager on your behalf. The history of changes to an order is kept.",
-          "Sign-ins: for each active session, the browser string (User-Agent), the dates it was created and last used, and the name you gave the session, if you gave one. The tokens themselves are stored as hashes. For each browser you have signed in from, we keep a hash of its device tag and the date of the last sign-in, so that a new session gets its earlier name back.",
-          "Email confirmation and password recovery: the address, a hash of the one-time code, the number of attempts and the expiry time.",
-          "Augmented reality viewer: a scan counter; the stages of a viewing (page opened, camera allowed, souvenir found) with the language, the country derived from the IP address, the device and browser type; technical details of errors. So that a repeat viewing from the same phone is not counted as a new one, the server derives an irreversible fingerprint from the IP address and the browser string using a secret key. Nothing is stored in your browser for this, and the IP address itself is not kept in these records."
-        ]
-      },
-      {
-        "id": "camera",
-        "title": "The camera in augmented reality",
-        "text": "A “come-to-life” page asks for camera access — without it the souvenir cannot be recognised. The camera image is processed entirely on your device, by the browser: it is not sent to our servers, not recorded and not stored. We receive no frames, no photographs and nothing that happened to be in shot next to the souvenir. The permission is granted by your browser, and you can withdraw it at any time in its settings."
-      },
-      {
-        "id": "purposes",
-        "title": "Why we do it and on what legal basis",
-        "text": "Every kind of data has a specific purpose:",
-        "items": [
-          "Serving the site and protecting it from overload and password guessing — our legitimate interest.",
-          "Reviewing a partnership application and creating an account — steps taken at your request before entering into a contract.",
-          "Running the account area, accepting and fulfilling orders, keeping accounts — performance of our contract with you.",
-          "Contacting you about an application or an order — performance of the contract and our legitimate interest.",
-          "Keeping records of deliveries that matter for bookkeeping — compliance with a legal obligation.",
-          "Counting scans and seeing where a viewing breaks, to know which experiences are in demand and whether they work — our legitimate interest. These records contain no names or contact details, and the device fingerprint cannot be turned back into an IP address.",
-          "Counting site visits, to know how many people use the site — our legitimate interest. The counter holds no names, no IP addresses and no fingerprints.",
-          "There is no advertising, no profiling and no automated decision-making about you on this site, and no ad networks on its pages."
-        ]
-      },
-      {
-        "id": "cookies",
-        "title": "Cookies and local storage",
-        "text": "There is no third-party analytics and no advertising network on this site: we set no third-party cookie at all, and visits are counted by our own server without cookies, as described above. Everything stored in your browser is needed by the site itself, and all of it can be cleared in your browser — it will simply forget your language, theme and basket:",
-        "items": [
-          "session and session_bind — your sign-in. Not readable by page scripts; valid for seven days after your last activity and never longer than 30 days after sign-in; deleted when you sign out.",
-          "device — a browser tag that lets your next sign-in give the session back the name you chose (“From home”). Set when you sign in, not readable by page scripts, kept for up to 400 days after the last sign-in and not removed when you sign out; we store only its hash.",
-          "sd_auth — a hint telling the page that you are signed in (as a partner or as staff), so that the header shows the right buttons at once. Contains no password or token, lasts up to 30 days, deleted when you sign out.",
-          "locale — the site language: the one chosen in the menu, or the language of a page you opened through an address that contains a language (for example /en/) or from search results. Kept for one year, not removed when you sign out.",
-          "theme — the appearance you chose; kept in the browser with no expiry.",
-          "cart-storage and cart-owner — your basket: what you have set aside to order, and whose it is, so that another partner signing in on the same device does not see it. It stays in your browser and reaches us only when you place the order; deleted when you sign out.",
-          "cookieConsent — a note that you have read the notice at the bottom of the screen, so that it is not shown again; kept with no expiry.",
-          "sd-logged-out and sd-chunk-reload — service marks in the tab’s storage (sessionStorage): the first shows the message that you have signed out after the page reloads, the second keeps the page from reloading in a loop after a site update. They disappear when the tab is closed.",
-          "sd-staff-device — only on our staff members’ devices: a mark that keeps their visits out of the visit counter. The browser also keeps the admin panel settings there — filters, read notifications, list layout, label printing settings. None of this is ever set for visitors."
-        ]
-      },
-      {
-        "id": "sharing",
-        "title": "Who we share data with",
-        "text": "We do not sell data and do not hand it over for anyone’s advertising. It is seen only by the contractors the site cannot run without, each within its own part:",
-        "items": [
-          "site hosting (Vercel Inc., USA) — serves requests and keeps technical logs;",
-          "the database (Neon Inc., servers in Frankfurt, EU) — stores accounts, orders and applications;",
-          "Cloudflare R2 object storage and delivery network — product images, augmented reality files and backups;",
-          "the mail server of our domain — messages with confirmation, sign-in and password recovery codes, the notice that an application has been approved, order status notifications and, to our staff, notices of changes a partner has made to an order;",
-          "Telegram (Telegram FZ-LLC) — our work chats receive a notice about every new application with the applicant’s phone number, address, login and message; a message and a file for every order with the partner’s name, phone number and address, the delivery address, the comment, the items and the amounts; and service alerts and site error reports — for example, a login whose password someone is trying to guess;",
-          "Upstash — briefly stores request-rate counters keyed to an IP address, a login or an email address, to limit password guessing, mass sending of codes, guessing of experience addresses and inflating of counters, and also keeps the site visit counters — per day for up to 400 days, the all-time counter with no time limit; neither IP addresses nor fingerprints can be extracted from them;",
-          "in addition, data may be disclosed on a lawful request from a public authority."
-        ]
-      },
-      {
-        "id": "transfers",
-        "title": "Transfers outside the country",
-        "text": "Some of these contractors are located outside the Republic of Moldova and the European Economic Area, chiefly in the USA. The transfer relies on those providers’ standard contractual clauses and is necessary for the site to work: we run no servers of our own. If you need to know exactly which providers are involved today, write to us — we keep the list above up to date."
-      },
-      {
-        "id": "retention",
-        "title": "How long we keep data",
-        "text": "Data lives exactly as long as it is needed:",
-        "items": [
-          "a partner account and its contents — while the partnership lasts and until you ask us to delete it;",
-          "orders — for as long as bookkeeping rules require; a deleted order sits in the bin for seven days and is then erased for good;",
-          "partnership applications — a pending application is kept until it is decided; an approved one stays with the partner’s account; a rejected one is deleted 6 months after the decision. The sender’s IP address is erased after two days, and the password hash stored with an application as soon as the application is decided;",
-          "sign-in sessions — seven days after the last activity and never longer than 30 days after sign-in, then deleted; a session you end yourself stops working at once and is deleted a day later;",
-          "sign-in device tags (device) — up to 400 days after the last sign-in;",
-          "one-time confirmation codes — valid for 10 minutes; a used code is deleted at once, an unused one a day after it expires;",
-          "augmented reality viewer events — 180 days, then folded into daily totals without viewing identifiers; device fingerprints for the unique-scan counter — 400 days;",
-          "the admin activity log — two years; site errors and security alerts in it — six months;",
-          "site visit counters — per day, for up to 400 days; the all-time unique-visitor counter has no time limit, but it is only a total: neither addresses nor fingerprints can be extracted from it;",
-          "database backups — made every night; we keep the copies of the last 7 days, one for each of the last 5 weeks and one for each of the last 12 months, and older copies are deleted automatically. A copy that the nightly check flags as suspicious is kept separately for review and is also deleted automatically after 12 months. Data erased at your request disappears from the backups as they rotate, at the latest after 12 months."
-        ]
-      },
-      {
-        "id": "security",
-        "title": "How we protect data",
-        "text": "The site works over HTTPS only. Passwords are stored as bcrypt hashes and sign-in tokens as SHA-256 hashes; the sign-in cookies cannot be read by page scripts and are not sent to other sites. Access to the admin area is split by role: an order manager does not see the settings, and an ordinary partner sees only their own prices and their own orders. The rate of sign-in attempts, code requests and applications is limited. No system is completely safe, so much depends on you too: use a password you use nowhere else, and end sessions you no longer need in your profile settings."
-      },
-      {
-        "id": "rights",
-        "title": "Your rights",
-        "text": "You may exercise the rights below at any time. Send your request to info@suvenar.com — we answer within 30 days, and we may ask you to confirm that the account is yours so that we do not hand data to a stranger:",
-        "items": [
-          "find out what data we hold about you and receive a copy of it;",
-          "correct inaccuracies — some of the data can be edited in your profile settings;",
-          "ask for your data to be deleted, where it is no longer needed for the contract and the law does not require us to keep it;",
-          "restrict the processing or object to it where it rests on our legitimate interest;",
-          "receive your data in a machine-readable form;",
-          "complain to a supervisory authority — in Moldova the National Centre for Personal Data Protection (datepersonale.md), in the EU the authority of your country."
-        ]
-      },
-      {
-        "id": "children",
-        "title": "Children",
-        "text": "This site is meant for adults: the wholesale catalogue and the account area are for companies and sole traders, and we do not open accounts for anyone under 18. The augmented reality viewer is open to everyone and asks for no registration and no information about the person using it. If you believe a child has given us their data, write to us and we will delete it."
-      },
-      {
-        "id": "changes",
-        "title": "Changes to this policy",
-        "text": "This policy is updated when the site itself changes — a new contractor, say, or a new form. The new version is published here with the date of the change. If a change is significant and affects partners, we will also announce it in the account area or through the contacts you gave us."
-      }
-    ]
+    "title": "Privacy Policy"
   },
   "Terms": {
-    "meta": {
-      "description": "The terms the Suvenar website runs on: the souvenir catalogue, the partner account area and the augmented reality viewer."
-    },
-    "title": "Terms of Use",
-    "introduction": "The rules the Suvenar website runs on: the souvenir showcase, the wholesale partner account and the augmented reality viewer. By opening and using the site you accept these terms.",
-    "lastUpdated": "Last updated",
-    "lastUpdatedDate": "19 November 2026",
-    "contact": "Questions about these terms: info@suvenar.com, +373 680 33 007",
-    "sections": [
-      {
-        "id": "about",
-        "title": "About this site and these terms",
-        "text": "suvenar.com and the augmented reality viewer at ar3d.io are operated by S.R.L. Starion Digital (Republic of Moldova), the company behind the Suvenar brand — “we”. Here we show the souvenirs we make, accept wholesale partnership applications, run the partner account area and host the souvenir “come-to-life” pages. These terms apply to every part of the site and are complemented by the Privacy Policy. If you do not agree with them, please do not use the site."
-      },
-      {
-        "id": "catalog",
-        "title": "Catalogue and prices",
-        "text": "The catalogue is for information only and is not a public offer. A real item may differ from its photograph and from the 3D preview: the souvenirs are made by hand, and batches vary in shade and texture. The range, the specifications and availability change without notice. There is no retail checkout here: prices are visible only after you sign in, they are individual for each partner and they are commercial information — please do not pass them on to third parties."
-      },
-      {
-        "id": "partnerAccount",
-        "title": "Partner access",
-        "text": "The account area is opened on application: you give a phone number, choose a login and a password, and optionally add an email address and a postal address. We review applications by hand and may decline one without giving a reason. The login and the password are yours: keep them private, do not share a single account across staff, and take responsibility for everything done under it. A sign-in lasts seven days after your last activity, but never longer than 30 days, after which you sign in again; active sessions are listed in your profile settings and any of them can be ended. If you provide an email address, it is confirmed with a one-time code, and password recovery goes to it as well. If these terms are broken, access may be suspended or closed."
-      },
-      {
-        "id": "orders",
-        "title": "Orders",
-        "text": "An order placed in the account area is your offer to buy, not a concluded contract. It is created as “new” and waits for our confirmation; until then the items, quantities and dates may be adjusted and the order may be cancelled by either side. The final amount is calculated from your prices at the moment of confirmation, and VAT is added where it applies. The site takes no payments: payment, delivery, acceptance and returns are agreed directly — by phone, email or Telegram."
-      },
-      {
-        "id": "ar",
-        "title": "Augmented reality",
-        "text": "A souvenir with a QR code opens a “come-to-life” page: the browser asks for camera access, you point the camera at the souvenir itself, and a video or a 3D model appears on top of it. The camera image is processed entirely on your device — we never receive it, record it or store it. You need a modern browser, an internet connection and enough light; on some devices and in in-app browsers — inside messengers, for example — augmented reality may fail to start. We do not guarantee uninterrupted operation of the viewer and may change, disable or move individual experiences, including at the request of the customer they were made for."
-      },
-      {
-        "id": "content",
-        "title": "Rights to the material",
-        "text": "The texts, photographs, design, logo, 3D models and AR scenes on this site belong to us or are used by us lawfully. They may not be copied, published, adapted or used commercially without written permission; linking to pages of the site is free. If you send us material for a souvenir or a “come-to-life” experience — photographs, video, logos, music, models — you confirm that you are entitled to do so and allow us to store, process and display it as far as your order requires."
-      },
-      {
-        "id": "prohibited",
-        "title": "What you must not do",
-        "text": "While using the site, you agree not to:",
-        "items": [
-          "interfere with the site: flood it with requests, look for or exploit vulnerabilities, bypass access restrictions;",
-          "guess other people’s passwords, use someone else’s account, or impersonate another person or company;",
-          "harvest the catalogue, prices and images by automated means or reuse them in your own services;",
-          "upload material you hold no rights to, or any unlawful content;",
-          "use the site for bulk mailing, advertising or any unlawful purpose."
-        ]
-      },
-      {
-        "id": "liability",
-        "title": "Availability and liability",
-        "text": "The site is provided “as is”. We do our best to keep it running and error-free, but we do not promise it: there may be maintenance breaks and failures at our hosting and third-party services. We are not liable for lost profit or indirect damage caused by the site being unavailable, by errors in descriptions, or by augmented reality failing to run on a particular device, and we are not responsible for the content of third-party sites we link to. None of this limits liability where the law does not allow it to be limited — in particular for intent and gross negligence."
-      },
-      {
-        "id": "changes",
-        "title": "Changes to these terms",
-        "text": "We may update these terms — for example when new sections appear on the site. The new version is published on this page with the date of the change and takes effect when it is published. Significant changes that affect partners will also be announced in the account area or through the contacts you gave us. By continuing to use the site after an update you accept the new version."
-      },
-      {
-        "id": "law",
-        "title": "Governing law and disputes",
-        "text": "These terms are governed by the law of the Republic of Moldova. We would rather settle disputes by talking: write to us and we will reply within a reasonable time. If no agreement is reached, the dispute is heard by the court at the location of S.R.L. Starion Digital. If any provision of these terms turns out to be invalid, the rest remain in force."
-      }
-    ]
-  },
-  "CookieBanner": {
-    "label": "Cookie notice",
-    "message": "This site keeps in your browser only what it needs itself: your sign-in, the language you chose, the theme and your basket. There is no analytics and there are no advertising cookies here.",
-    "more": "Details",
-    "ok": "Got it"
+    "title": "Terms of Use"
   },
   "NotFound": {
     "title": "Page Not Found",
     "description": "The link may be outdated, or the address has a typo. Souvenirs are in the catalog, shops are on the Where to buy page.",
     "home_button": "Back to home"
   },
-  "Cart": {
-    "cart": "Cart",
-    "empty": "Your cart is empty.",
-    "qty": "pcs",
-    "comment_placeholder": "Order comment (optional)",
-    "address_label": "Delivery address (optional)",
-    "address_placeholder": "City, street, house",
-    "sending": "Sending...",
-    "close": "Close",
-    "positions": "Total items",
-    "toast_error": "Error while adding",
-    "success": "Order placed successfully",
-    "remove": "Remove",
-    "total_price": "Total amount",
-    "submit": "Place order",
-    "comment_label": "Order comment",
-    "order_failed": "Could not place the order. Please try again.",
-    "in_progress": "The order is already being sent — please wait a few seconds.",
-    "error_unavailable": "Currently unavailable: {list}. Remove these items from the cart.",
-    "error_no_price": "No price is set for you: {list}. Message us or remove these items.",
-    "item_unavailable": "Currently unavailable",
-    "item_no_price": "No price set",
-    "qty_decrease": "One less",
-    "qty_increase": "One more",
-    "prices_updated": "Cart prices were updated to your current price list",
-    "session_expired": "Your session has ended — sign in again and repeat the action"
-  },
   "Partnership": {
-    "meta": {
-      "title": "Partnership",
-      "description": "Become a Suvenar partner: wholesale prices on augmented reality souvenirs and a personal account for your orders."
-    },
     "title": "Partnership Application",
     "description": "Want to stock our souvenirs? Send an application and we will contact you to discuss the range and wholesale prices.",
     "phone_label": "Phone Number",
@@ -493,32 +209,16 @@
     "email_placeholder": "you@example.com",
     "address_label": "Address (optional)",
     "address_placeholder": "City, street, house",
-    "login_label": "Desired Login",
-    "login_placeholder": "mycompany",
-    "password_label": "Desired Password",
-    "password_placeholder": "Minimum 8 characters",
-    "password_hint": "We will create an account for you with these credentials",
     "message_label": "Additional Information (optional)",
     "message_placeholder": "Tell us about your company, planned order volumes, etc.",
     "submit_button": "Submit Application",
-    "sending": "Preparing...",
     "required_fields": "* Required fields",
     "back": "Back",
     "success_title": "Application Sent!",
     "success_message": "Your application has been successfully submitted. We will review it soon and contact you.",
-    "back_to_home": "Return to Home",
-    "error_submit": "Error submitting application",
-    "error_network": "Error sending. Please try again later.",
-    "email_not_verified": "Please verify your email with the code",
-    "code_sent": "Verification code sent to your email",
-    "code_description": "We sent a verification code to {email}. Enter it to submit your application."
+    "back_to_home": "Return to Home"
   },
   "WhereToBuy": {
-    "meta": {
-      "title": "Where to buy Suvenar souvenirs",
-      "description": "Suvenar AR magnets, plates and postcards are sold in {shops, plural, one {# shop} other {# shops}} across {cities, plural, one {# town} other {# towns}} in Moldova, including Chișinău, Bălți, Comrat and Soroca. Addresses and map links."
-    },
-    "badge": "Where to buy",
     "title": "Where to buy",
     "title_accent": "our souvenirs",
     "subtitle": "Magnets, plates and postcards that come alive in your phone camera are sold at souvenir shops near landmarks, in shopping centres and in Librarius bookshops all over Moldova.",
@@ -547,7 +247,6 @@
     "librarius_title": "Librarius bookshops",
     "librarius_hours": "Opening hours on librarius.md",
     "invite_title": "Want to sell our souvenirs?",
-    "invite_text": "Shops get wholesale prices and a personal account for orders. Send a request, and your shop will appear on this list.",
     "invite_cta": "Become a partner"
   },
   "ProductPage": {
@@ -559,24 +258,17 @@
     "kind_keychain": "Keychain",
     "kind_statue": "Statuette",
     "meta_title": "{article} {name} — {kind}",
-    "meta_title_short": "{article} — {kind}",
     "meta_description": "{kind} “{name}” ({article}) with augmented reality: point your phone camera at it and the picture comes alive. Sold in souvenir shops and bookshops across Moldova.",
     "collection": "“{name}” collection",
     "alive": "Comes alive in your phone camera — no app needed.",
     "buy_cta": "Where to buy",
     "catalog_cta": "Open in catalog",
     "partner_title": "Selling souvenirs?",
-    "partner_text": "Wholesale prices and a personal account for partner shops.",
     "partner_cta": "Become a partner",
     "related": "More from the “{name}” collection",
-    "related_plain": "More from this section",
     "all_link": "All of “{category}”"
   },
   "ARViewer": {
-    "meta": {
-      "description": "Point your camera at a Suvenar souvenir and watch it come alive — video, 3D and animation right on top of it.",
-      "descriptionNeutral": "Point your camera at the souvenir and watch it come alive — video, 3D and animation right on top of it."
-    },
     "close": "Close",
     "intro": {
       "subtitle": "Point your camera at the souvenir itself and watch it come alive.",
@@ -585,19 +277,10 @@
       "subtitleGroup": "Point your camera at any souvenir in the set and watch it come alive."
     },
     "loading": {
-      "camera": "Requesting camera access…",
-      "assets": "Loading… {progress}%"
+      "camera": "Requesting camera access…"
     },
     "scanning": {
-      "target": "Point at the souvenir's picture, not at the QR code",
-      "targetGroup": "Point at the picture of any souvenir in the set, not at the QR code",
-      "switching": "Another souvenir found — opening…"
-    },
-    "qr": {
-      "open": "Scan QR",
-      "hint": "Fit the souvenir's QR code in the frame. Blurry? Move the phone a little further away",
-      "notOurs": "This QR code doesn't lead to an AR experience",
-      "cameraError": "Couldn't turn on the camera"
+      "targetGroup": "Point at the picture of any souvenir in the set, not at the QR code"
     },
     "sound": {
       "on": "Turn on sound",
@@ -605,9 +288,6 @@
     },
     "audio": {
       "language": "Audio language"
-    },
-    "socials": {
-      "toggle": "Social media and contacts"
     },
     "error": {
       "title": "Something went wrong",
@@ -621,23 +301,7 @@
       "asset": "Couldn't load the AR content. Check your connection and try again.",
       "unknown": "Something went wrong. Try reloading the page.",
       "retry": "Try again",
-      "staleTarget": "This AR experience has been updated. Reload the page to continue.",
-      "reload": "Reload page",
       "engine": "Could not load the AR engine or the target. Check your connection and try again."
-    },
-    "cta": {
-      "catalog": "Suvenar catalog",
-      "website": "Website"
-    },
-    "poweredBy": "AR by Suvenar",
-    "unavailable": {
-      "title": "AR experience unavailable",
-      "text": "This link is no longer active or doesn't exist.",
-      "home": "Go home",
-      "website": "Go to website"
-    },
-    "language": {
-      "label": "Interface language"
     },
     "hint": {
       "title": "Looking for this souvenir",
@@ -646,8 +310,7 @@
       "distance": "Hold the phone closer: 20–40 cm",
       "light": "More light, no glare",
       "close": "Hide tip",
-      "more": "{count} more",
-      "less": "Show less"
+      "more": "{count} more"
     },
     "end": {
       "replay": "Play again"
@@ -657,30 +320,16 @@
       "text": "Point your phone camera at this QR code — the souvenir comes alive in the phone camera.",
       "webcam": "Try with a webcam"
     },
-    "inapp": {
-      "title": "The camera may not open inside {app}",
-      "text": "Open the link in your browser: menu “⋯” → “Open in browser”.",
-      "chrome": "Open in Chrome",
-      "copy": "Copy link",
-      "copied": "Link copied"
-    },
     "preview": {
       "button": "View without camera",
       "rotate": "Drag to see it from every side",
-      "camera": "Use camera",
-      "private": "Private check — customers can't see this yet"
+      "camera": "Use camera"
     },
     "capture": {
       "photo": "Take a photo",
-      "video": "Record a video",
-      "stop": "Stop recording",
       "share": "Share",
       "save": "Save",
-      "close": "Close",
-      "failed": "Couldn’t save the frame"
-    },
-    "legal": {
-      "privacy": "Privacy"
+      "close": "Close"
     }
   },
   "Site": {

@@ -58,6 +58,15 @@
   opacity: 1;
 }
 
+/* Телефон боком: середина экрана остаётся сувениру. */
+@media (max-height: 480px) {
+  .ar-to-camera {
+    position: absolute;
+    bottom: 1.25rem;
+    left: 1.25rem;
+  }
+}
+
 @media (hover: hover) and (pointer: fine) {
   .ar-to-camera {
     display: none;

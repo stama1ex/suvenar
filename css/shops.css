@@ -7,6 +7,11 @@
   aspect-ratio: 660 / 800;
 }
 
+/* Числа появятся вместе с магазинами, место для них уже есть. */
+.page-head .stats:empty {
+  min-height: 4.875rem;
+}
+
 .shop-map__sky {
   width: 100%;
   height: 100%;

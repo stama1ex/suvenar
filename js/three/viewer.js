@@ -3,11 +3,12 @@ import { h, icon } from '../lib/dom.js';
 import { t } from '../lib/i18n.js';
 import { freeCanvas, hasWebGL } from '../lib/webgl.js';
 
-export function createViewer({ picture, model, scale, zoom = false, failed = t('HomePage.ar_demo_failed') }) {
+/** view — как модель стоит в кадре, см. createMagnetViewer. */
+export function createViewer({ picture, failed = t('HomePage.ar_demo_failed'), ...view }) {
   const element = h('div', { class: 'viewer' },
     h('img', { class: 'viewer__picture', src: picture, alt: '', width: 640, height: 580, loading: 'lazy' }),
     h('div', { class: 'viewer__loading', role: 'status' }, t('HomePage.ar_demo_loading'), h('i')),
-    h('p', { class: 'viewer__failed', role: 'status' }, icon('cube'), failed));
+    h('p', { class: 'viewer__failed', role: 'status' }, icon('turn-3d'), failed));
   let viewer = null;
   let canvas = null;
   let running = true;
@@ -35,7 +36,7 @@ export function createViewer({ picture, model, scale, zoom = false, failed = t('
       setState('loading');
       try {
         const { createMagnetViewer } = await import('./magnet-viewer.js');
-        const created = await createMagnetViewer(own, { model, scale, zoom });
+        const created = await createMagnetViewer(own, view);
         if (current !== attempt) {
           created.dispose();
           freeCanvas(own);

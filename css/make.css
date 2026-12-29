@@ -1,4 +1,4 @@
-/* «Что мы делаем»: выбранный раздел, плитки остальных и сцена. */
+/* «Что мы делаем»: заголовок, числа и подпись под сценой. Полосы разделов в make-list.css, сцена в scene.css. */
 .make {
   padding-top: clamp(3.5rem, 6vw, 7rem);
   scroll-margin-top: var(--header-height);
@@ -32,147 +32,13 @@
 
 .make__pick {
   display: grid;
-  align-content: center;
-  gap: clamp(1.125rem, 1.8vw, 1.75rem);
+  gap: 1.25rem;
   min-width: 0;
   container-type: inline-size;
 }
 
-.make__name {
-  margin-block: 0.08em clamp(1.125rem, 1.8vw, 1.75rem);
-  font-size: min(8.5rem, calc((100cqw - 1.25rem) / var(--word-em)));
-  line-height: 0.82;
-}
-
-.make__name .finder {
-  display: block;
-  width: fit-content;
-  padding: 0;
-  margin: 0;
-  animation: make-name 0.42s var(--ease) both;
-}
-
-.make__name .finder i {
-  top: -0.08em;
-  left: -0.08em;
-  border-width: max(2px, 0.026em) 0 0 max(2px, 0.026em);
-  animation: make-corner 0.42s var(--ease) 60ms both;
-}
-
-.make__name .finder i:nth-of-type(even) {
-  right: -0.08em;
-  left: auto;
-}
-
-.make__name .finder i:nth-of-type(n + 3) {
-  top: auto;
-  bottom: -0.08em;
-}
-
-.make__go {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1.125rem;
-  font-size: 1.0625rem;
-  color: var(--muted-foreground);
-}
-
-.make__go .button {
-  min-height: 3rem;
-  padding-inline: 1.25rem;
-  font-family: var(--font-text);
-  font-size: 1.0625rem;
-  font-weight: 600;
-  letter-spacing: 0;
-  text-transform: none;
-}
-
-.make__go .icon {
-  width: 1.125rem;
-  height: 1.125rem;
-}
-
-.make__tiles {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-auto-rows: clamp(5.25rem, 23cqw, 8.25rem);
-  gap: 0.75rem;
-  max-width: 40rem;
-}
-
-.make__tiles > li {
-  container-type: size;
-}
-
-.make-tile {
-  --w: 100cqh;
-  --x: 78%;
-  --y: 10cqh;
-  position: relative;
-  width: 100%;
-  height: 100%;
-  border-radius: 1rem;
-  overflow: hidden;
-  text-align: start;
-  background: color-mix(in oklab, var(--foreground) var(--tile-tint), var(--background));
-  transition: color 200ms ease, background-color 200ms ease, scale 200ms ease;
-}
-
-.make-tile:active {
-  scale: 0.97;
-}
-
-.make-tile__name {
-  --room: 40cqw;
-  position: absolute;
-  z-index: 1;
-  bottom: min(0.95rem, 7cqw);
-  left: min(1.1rem, 7cqw);
-  width: var(--room);
-  font-size: min(1.75rem, calc(var(--room) / var(--word-em)));
-  line-height: 1;
-}
-
-.make-tile img {
-  position: absolute;
-  top: var(--y);
-  left: var(--x);
-  width: var(--w);
-  max-width: none;
-  translate: -50% 0;
-  rotate: var(--turn, 0deg);
-  filter: drop-shadow(0 0.5rem 0.9rem rgb(0 0 0 / 0.3));
-  transition: translate 400ms var(--ease), scale 400ms var(--ease);
-}
-
-.make-tile--magnets {
-  --w: 118cqh;
-  --x: 76%;
-  --y: 12cqh;
-  --turn: -4deg;
-}
-
-.make-tile--plates {
-  --w: 122cqh;
-  --y: 12cqh;
-}
-
-.make-tile--cards {
-  --w: 124cqh;
-  --y: 22cqh;
-  --turn: -9deg;
-}
-
-.make-tile--keychains {
-  --x: 77%;
-  --y: 8cqh;
-}
-
-.make-tile--statues {
-  --w: 78cqh;
-  --x: 80%;
-  --y: 9cqh;
+.make__showcase {
+  min-width: 0;
 }
 
 .make__soon {
@@ -181,37 +47,69 @@
 }
 
 .make__foot {
+  position: relative;
+  z-index: 6; /* над тенью телефона */
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.5rem;
   min-height: 2.75rem;
   margin-top: 1rem;
-  visibility: hidden;
-}
-
-.has-lens .make__foot {
-  visibility: visible;
-}
-
-.make__caption {
-  margin-right: 1.25rem;
   color: var(--muted-foreground);
 }
 
+.make__showcase:not(.has-lens) .make__foot {
+  visibility: hidden;
+}
+
+.make__foot > p {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1.25rem;
+  min-width: 0;
+}
+
+.make__caption {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.make__caption:empty {
+  display: none;
+}
+
 .make__hint {
-  display: inline-block;
+  min-width: 0;
+  line-height: 1.25;
+  color: var(--foreground);
+}
+
+.make__pause {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin: -0.75rem -0.875rem;
+  border-radius: 999px;
+  transition: color 150ms ease;
+}
+
+.make__pause:focus-visible {
+  outline-offset: -4px;
+}
+
+.make__pause .icon {
+  width: 1rem;
+  height: 1rem;
 }
 
 @media (hover: hover) {
-  .make-tile:hover {
-    color: var(--primary-foreground);
-    background: var(--primary);
-  }
-
-  .make-tile:hover img {
-    translate: -50% -0.4rem;
-    scale: 1.04;
+  .make__pause:hover {
+    color: var(--foreground);
   }
 }
 
@@ -231,19 +129,5 @@
     align-items: center;
     gap: clamp(2.5rem, 4.5vw, 5rem);
     min-height: 0;
-  }
-}
-
-@keyframes make-name {
-  from {
-    opacity: 0;
-    translate: 0 0.12em;
-  }
-}
-
-@keyframes make-corner {
-  from {
-    opacity: 0;
-    transform: translate(-0.1em, -0.1em);
   }
 }

@@ -115,6 +115,11 @@
   transition: rotate 500ms var(--ease), scale 500ms var(--ease);
 }
 
+/* Статуэтка стоит, открытка снята лежащей: наклон их валил бы. */
+:is([data-section='statues'], [data-section='cards']) .catalog-example__picture {
+  rotate: 0deg;
+}
+
 .catalog-example .button {
   background: var(--background);
 }
@@ -149,20 +154,43 @@
   }
 
   .catalog-example .button {
-    min-height: 2.75rem;
+    min-height: 2.5rem;
     padding: 0 0.75rem;
     font-size: 1.125rem;
   }
 }
 
 @media (min-width: 1024px) {
-  .catalog-head__grid {
-    --example: 0rem;
-    padding-right: var(--example);
+  .catalog-head {
+    --example: 21rem;
   }
 
   .has-example .catalog-head__grid {
-    --example: clamp(21rem, 30vw, 27rem);
+    padding-right: var(--example);
+  }
+
+  .has-example .catalog-head__title {
+    font-size: calc((var(--col) - var(--example)) / (var(--word-em) + 0.36));
+  }
+
+  /* Сувенир свисает с нижнего края шапки на панель групп. */
+  .catalog-example {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 1.75rem;
+    width: 19rem;
+    gap: 0.5rem;
+  }
+
+  .catalog-example__picture {
+    width: 18rem;
+    margin-bottom: -1.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .catalog-head {
+    --example: 27rem;
   }
 
   .has-example .catalog-head__title {
@@ -170,15 +198,10 @@
   }
 
   .catalog-example {
-    position: absolute;
-    right: var(--gutter);
-    bottom: 1.75rem;
-    width: clamp(19rem, 28vw, 25rem);
-    gap: 0.5rem;
+    width: 25rem;
   }
 
   .catalog-example__picture {
-    width: 96%;
-    margin-bottom: -1.5rem;
+    width: 24rem;
   }
 }

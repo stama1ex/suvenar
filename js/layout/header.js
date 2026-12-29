@@ -60,7 +60,7 @@ function souvenirsMenu(header) {
     class: 'site-nav__link',
     'aria-expanded': 'false',
     'aria-controls': 'souvenirs-panel',
-    'aria-current': ['catalog', 'product'].includes(currentPage) && 'true',
+    'aria-current': currentPage === 'catalog' && 'true',
   }, t('Header.categories'), icon('chevron-down', 'icon site-nav__arrow'));
 
   const toggle = (open) => {

@@ -9,7 +9,7 @@ import { themeMenu } from './menus.js';
 
 /** Меню телефона: выезжает справа. */
 export function mobileMenu() {
-  const dialog = h('dialog', { class: 'drawer', 'aria-label': t('Header.menu') },
+  const dialog = h('dialog', { class: 'drawer', 'aria-label': t('Header.menu'), autofocus: true, tabindex: -1 },
     h('nav', { class: 'drawer__nav' },
       sectionLinks(),
       h('p', { class: 'drawer__soon' }, `${t('Categories.ball.name')} — ${t('Site.soon')}`),

@@ -1,0 +1,134 @@
+/* Соседи по коллекции лентой. Шаг и размер сувенира заданы здесь, холст с линзой берёт их отсюда же. */
+.ribbon {
+  overflow: hidden;
+}
+
+.ribbon__view {
+  position: relative;
+  height: clamp(17.5rem, min(42vw, 58svh), 38.75rem);
+  container-type: size;
+}
+
+.ribbon__prism {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Сувенир посередине крупнее в 1.24 раза и должен войти в шаг целиком. */
+.ribbon__track {
+  --size: min(66cqh, 40cqw);
+  --step: max(34.5cqw, var(--size) * 1.26);
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  padding-inline: calc((100% - var(--step)) / 2);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+}
+
+.ribbon__track::-webkit-scrollbar {
+  display: none;
+}
+
+.ribbon__track.is-dragged {
+  scroll-snap-type: none;
+  user-select: none;
+}
+
+.ribbon__track.is-dragged,
+.ribbon__track.is-dragged a {
+  cursor: grabbing;
+}
+
+.ribbon__track li {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: var(--step);
+  height: 100%;
+  scroll-snap-align: center;
+}
+
+.ribbon__track a {
+  border-radius: 0.75rem;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.ribbon__track a:focus-visible {
+  outline-offset: 0.5rem;
+}
+
+.ribbon__track img {
+  width: var(--size);
+  height: var(--size);
+  object-fit: contain;
+}
+
+/* Сувениры рисует холст, список под ним остаётся ради ссылок и прокрутки. */
+.ribbon.is-prism img {
+  opacity: 0;
+}
+
+/* Широкий экран: пять в ряд, три резких и два в линзе. */
+@container (min-width: 1700px) {
+  .ribbon__track {
+    --step: 18.5cqw;
+    --size: min(66cqh, 14.8cqw);
+  }
+}
+
+.ribbon__foot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.75rem, 3vw, 2.5rem);
+  padding-inline: var(--gutter);
+}
+
+.ribbon__foot p {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  width: min(24rem, 56vw);
+  min-height: 7rem;
+  text-align: center;
+  color: var(--muted-foreground);
+}
+
+.ribbon__foot .headline {
+  font-size: clamp(3rem, 6vw, 5.25rem);
+  line-height: 0.86;
+  white-space: nowrap;
+  color: var(--foreground);
+}
+
+.ribbon__arrow {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+
+.ribbon__arrow .icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+@media (hover: hover) {
+  .ribbon__arrow:hover {
+    border-color: var(--primary);
+    color: var(--primary-foreground);
+    background: var(--primary);
+  }
+}

@@ -16,12 +16,13 @@
   top: 0;
   left: 0;
   max-width: 16rem;
-  padding: 1rem 3rem 1rem 1rem;
+  padding: 1rem;
   pointer-events: none;
 }
 
 .model-window__title h2 {
   font-size: 1.875rem;
+  line-height: 1.2;
 }
 
 .model-window__title p {
@@ -37,6 +38,7 @@
   padding: 0.75rem 1rem max(0.75rem, env(safe-area-inset-bottom));
   border-top: 1px solid var(--border);
   font-size: 0.75rem;
+  line-height: 1.35;
 }
 
 .model-window__notes p {
@@ -52,12 +54,12 @@
 
 @media (min-width: 768px) {
   .model-window__title {
-    max-width: 20rem;
     padding: 1.5rem;
   }
 
   .model-window__title h2 {
     font-size: 2.25rem;
+    line-height: 1.11;
   }
 
   .model-window__title p {
@@ -74,5 +76,29 @@
 
   .model-window__notes .button {
     display: none;
+  }
+}
+
+.model-window__notes .button {
+  min-height: 2.25rem;
+  margin-top: 0.25rem;
+  border: 1px solid var(--border);
+  border-radius: 0.375rem;
+  font: 500 0.875rem/1 var(--font-text);
+  letter-spacing: 0;
+  text-transform: none;
+  color: inherit;
+  box-shadow: none;
+}
+
+/* На телефоне — во весь экран. */
+@media (max-width: 640px) {
+  .model-window {
+    width: 100%;
+    max-width: none;
+    height: 100dvh;
+    max-height: none;
+    border: 0;
+    border-radius: 0;
   }
 }

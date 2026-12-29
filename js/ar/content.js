@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { firstFrame } from '../lib/video.js';
 import { asset } from './engine.js';
 
 /** Свет для моделей. Один и тот же с камерой и без неё, чтобы сувенир выглядел одинаково. */
@@ -43,11 +44,10 @@ export async function buildContent(item, print, onProgress = () => {}) {
 async function buildVideo(item, print, group) {
   const video = document.createElement('video');
   Object.assign(video, { src: asset(item.video), loop: true, muted: true, playsInline: true, preload: 'auto' });
-  await new Promise((resolve, reject) => {
-    video.onloadeddata = resolve;
-    video.onerror = () => reject(new Error(`video ${item.id}`));
-    video.load();
-  });
+  if (!await firstFrame(video) && !video.videoWidth) { // запуск запретили, но размер кадра узнать надо
+    await new Promise((resolve) => { video.onloadedmetadata = resolve; });
+  }
+  video.currentTime = 0;
 
   const width = print.width * item.videoScale;
   const height = print.height * item.videoScale;

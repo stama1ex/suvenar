@@ -19,12 +19,20 @@
   -webkit-user-select: none;
   -webkit-touch-callout: none;
   will-change: transform;
-  transition: opacity 260ms ease;
+  transition: opacity 300ms ease, scale 560ms var(--ease);
 }
 
 .lens.is-off {
   opacity: 0;
+  scale: 0.8;
+  translate: 0 5%;
   pointer-events: none;
+  transition: opacity 260ms ease, scale 340ms cubic-bezier(0.4, 0, 1, 1), translate 340ms cubic-bezier(0.4, 0, 1, 1);
+}
+
+/* Телефон унесла призма вместе со сценой. */
+.lens.is-taken {
+  transition: none;
 }
 
 /* Боковые кнопки телефона. */
@@ -94,7 +102,7 @@
   transition: opacity 240ms ease;
 }
 
-.lens.is-alive .is-shown {
+.lens.is-alive :is(.is-shown, .lens__wave) {
   opacity: 1;
   transition-duration: 90ms;
 }
@@ -123,6 +131,7 @@
   border: solid #fff;
   border-width: 2.5px 0 0 2.5px;
   border-top-left-radius: 0.6rem;
+  filter: drop-shadow(0 1px 2px rgb(60 10 20 / 0.45));
 }
 
 .lens__marks i:nth-child(even) {

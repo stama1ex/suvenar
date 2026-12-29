@@ -266,6 +266,8 @@
     "partner_title": "Продаёте сувениры?",
     "partner_cta": "Стать партнёром",
     "related": "Ещё из коллекции «{name}»",
+    "related_prev": "Предыдущий товар",
+    "related_next": "Следующий товар",
     "all_link": "Весь раздел «{category}»"
   },
   "ARViewer": {

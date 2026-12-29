@@ -1,6 +1,8 @@
 // Камера для AR: проверки до запуска, понятные причины отказа и сторож зависшей камеры.
+import { h } from '../lib/dom.js';
 import { hasAnyWebGL } from '../lib/webgl.js';
 import { loadEngine } from './engine.js';
+import { sharpenCamera } from './sharp-camera.js';
 import { startStage } from './stage.js';
 
 const NUDGE_AFTER = 3000; // кадров нет — запускаем видео сами
@@ -41,9 +43,11 @@ export async function startCamera({ canvas, items, signal, onEvent }) {
     await loadEngine();
     if (signal.aborted) return;
     onEvent('progress', 0.7);
-    const works = await launch({ canvas, items, signal, onEvent, fail })
-      || await launch({ canvas, items, signal, onEvent, fail });
-    if (!works) fail('cameraStall');
+    const camera = sharpenCamera(signal);
+    focusOnTap(canvas, camera);
+    const options = { canvas, items, signal, camera, onEvent, fail };
+    const works = await launch(options) || await launch(options);
+    if (!works) fail(REASONS[camera.error?.name] ?? 'cameraStall', camera.error);
   } catch (error) {
     fail('engine', error);
   }
@@ -62,14 +66,16 @@ async function askPermission() {
 }
 
 /** Одна попытка запуска. Отвечает true, если камера пошла или запуск уже не нужен. */
-async function launch({ canvas, items, signal, onEvent, fail }) {
+async function launch({ canvas, items, signal, camera, onEvent, fail }) {
   let answer;
   const result = new Promise((resolve) => { answer = resolve; });
   const stop = await startStage({
     canvas,
     items,
+    signal,
     onEvent(name, detail, content) {
       if (signal.aborted) return;
+      if (name === 'lost' || (name === 'camera' && detail === 'hasVideo')) camera.focus();
       if (name === 'started') answer(true);
       if (name === 'camera' && detail === 'failed') answer(false);
       if (name === 'error') fail(detail.item ? 'asset' : 'unknown', detail.error);
@@ -96,6 +102,16 @@ async function launch({ canvas, items, signal, onEvent, fail }) {
     await new Promise((resolve) => { setTimeout(resolve, RESTART_PAUSE); });
   }
   return works;
+}
+
+/** Коснулись экрана — камера наводится ещё раз, посередине мелькает кольцо. */
+function focusOnTap(canvas, camera) {
+  canvas.addEventListener('click', () => {
+    if (!camera.canFocus('single-shot')) return;
+    camera.focus('single-shot');
+    canvas.parentElement.querySelector('.ar-focus')?.remove();
+    canvas.after(h('i', { class: 'ar-focus' }));
+  });
 }
 
 /** Поток есть, а кадров нет: браузер не начал видео сам. */

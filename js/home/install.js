@@ -40,7 +40,7 @@ function isInstalled() {
 
 function render(done) {
   const title = t(done ? 'HomePage.install_done_title' : 'HomePage.install_title');
-  section.replaceChildren(h('div', { class: 'container install' },
+  section.replaceChildren(h('div', { class: 'container install reveal' },
     h('div', { class: 'install__text' },
       h('h2', { class: 'headline install__title', style: { '--word-em': emValue(wordEm(title)) } }, title),
       h('p', { class: 'page-text' }, t(done ? 'HomePage.install_done_text' : 'Site.home.install'))),

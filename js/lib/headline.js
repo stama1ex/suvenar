@@ -7,6 +7,7 @@ const TRACKING = -0.01; // letter-spacing у .headline
 const LETTERS = { ro: 'AĂȘȚ', ru: 'AЯ', en: 'A' };
 
 const context = document.createElement('canvas').getContext('2d');
+context.fontKerning = 'none'; // пары букв стоят чуть теснее: без них у строки остаётся маленький запас
 
 export function loadHeadlineFont() {
   return document.fonts.load(FONT, LETTERS[lang]).catch(() => {});

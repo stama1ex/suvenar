@@ -23,22 +23,22 @@ export function sceneImage(product, alt = '') {
 export function sceneElement(type, name, scene, products) {
   const items = scene.layers ? layers(type, name, scene) : [
     ...(scene.dim ?? []).map((item) => thingElement(item, 'thing--dim', sceneImage(products.get(item.number)))),
-    ...scene.alive.map((item) => {
+    ...scene.alive.map((item, index) => {
       const product = products.get(item.number);
       return thingElement(item, 'thing--alive',
-        h('a', { href: productLink(product.number), draggable: 'false' }, sceneImage(product, productLabel(product))));
+        h('a', { href: productLink(product.number), draggable: 'false', style: { '--i': index } }, sceneImage(product, productLabel(product))));
     }),
   ];
-  return h('ul', { class: `scene scene--${type}`, 'aria-label': name, hidden: true }, items);
+  return h('ul', { class: `scene scene--${type}`, 'aria-label': name }, items);
 }
 
 function layers(type, name, { ratio, box = [0, 0, 100, 100], photo, layers: list }) {
   const place = ([x, y, width, height]) => ({ left: `${x}%`, top: `${y}%`, width: `${width}%`, height: `${height}%` });
-  const pictures = list.map((layer) => h('a', {
+  const pictures = list.map((layer, index) => h('a', {
     class: 'layer',
     href: catalogLink(type) + (layer.number ? `&item=${layer.number}` : ''),
     draggable: 'false',
-    style: { ...place(layer.box), '--depth': layer.depth },
+    style: { ...place(layer.box), '--depth': layer.depth, '--drift': layer.drift ?? 0, '--i': index },
   }, h('img', { src: layer.image, alt: `${name} ${layer.number ?? ''}`.trim(), loading: 'lazy', draggable: 'false' })));
   return [h('li', { class: `layers${photo ? ' layers--photo' : ''}`, style: place(box) }, h('div', { style: { '--ratio': ratio } }, pictures))];
 }

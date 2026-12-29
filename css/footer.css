@@ -39,6 +39,11 @@
   gap: 0.5rem;
 }
 
+.site-footer__socials .icon {
+  width: 18px;
+  height: 18px;
+}
+
 .site-footer__list li + li {
   margin-top: 0.7rem;
 }
@@ -134,10 +139,30 @@
   .site-footer__contacts {
     grid-column: auto;
   }
+
+  /* Уже 1280px подпись стоит своей строкой, а права и ссылки делят следующую. */
+  .site-footer__legal {
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    gap: 1rem 2.5rem;
+  }
+
+  .site-footer__tagline {
+    order: -1;
+    grid-column: 1 / -1;
+    max-width: none;
+  }
 }
 
 @media (min-width: 1280px) {
+  .site-footer__tagline {
+    order: 0;
+    grid-column: auto;
+    max-width: 34rem;
+  }
+
   .site-footer__legal {
+    justify-content: normal;
     grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: baseline;
     gap: 2.5rem;

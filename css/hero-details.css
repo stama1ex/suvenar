@@ -1,18 +1,53 @@
-/* Детали первого экрана: рамка видоискателя, подписи к ролику, движение. */
+/* Детали первого экрана: линия со звездой, рамка видоискателя, движение. */
+.hero__line {
+  position: absolute;
+  inset: auto 0 var(--line);
+  display: grid;
+  grid-template: 1px / 1fr 2.5rem 1fr;
+  align-items: center;
+  color: var(--primary);
+}
+
+/* Половины линии, по каждой к звезде пробегает огонёк. */
+.hero__line::before,
+.hero__line::after {
+  content: '';
+  height: 1px;
+  background: linear-gradient(to right, transparent 65%, var(--primary)) -50vw 0 / 100% 100% no-repeat var(--line-color);
+}
+
+.hero__line::after {
+  scale: -1 1;
+}
+
+.hero__line .icon {
+  justify-self: center;
+  width: 1.4rem;
+  height: 1.4rem;
+  stroke-width: 2;
+}
+
+/* Поле по бокам слова съедено отступом слева: само слово начинается ровно под верхней строкой. */
 .finder {
+  --top: 0.13em;
+  --bottom: 0.18em;
   position: relative;
   z-index: 0;
-  display: inline-block;
   padding-inline: 0.1em;
   margin-inline-start: -0.1em;
   white-space: nowrap;
 }
 
+/* Румынским Ț и Ă нужно больше места сверху и снизу. */
+.finder:lang(ro) {
+  --top: 0.01em;
+  --bottom: 0em;
+}
+
 .finder i {
-  --shift: 0.035em;
   position: absolute;
   z-index: -1;
-  top: 0.13em;
+  top: var(--top);
   left: 0;
   width: 0.2em;
   height: 0.2em;
@@ -21,138 +56,25 @@
 }
 
 /* Один уголок и три его отражения. */
-.finder i:nth-of-type(2) {
+.finder i:nth-of-type(even) {
   right: 0;
   left: auto;
   scale: -1 1;
 }
 
-.finder i:nth-of-type(3) {
+.finder i:nth-of-type(n + 3) {
   top: auto;
-  bottom: 0.18em;
+  bottom: var(--bottom);
   scale: 1 -1;
 }
 
 .finder i:nth-of-type(4) {
-  inset: auto 0 0.18em auto;
   scale: -1 -1;
-}
-
-/* Румынским Ț и Ă нужно больше места сверху и снизу. */
-.finder:lang(ro) i:nth-of-type(-n + 2) {
-  top: 0.01em;
-}
-
-.finder:lang(ro) i:nth-of-type(n + 3) {
-  bottom: 0;
-}
-
-.callout {
-  position: absolute;
-  top: calc(var(--y) * 1%);
-  left: calc(var(--x) * 1%);
-  display: flex;
-  align-items: center;
-  white-space: nowrap;
-  color: #f4f2ff;
-  translate: 0 -50%;
-}
-
-.callout__dot {
-  flex: none;
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: currentcolor;
-  opacity: 0;
-  scale: 0.4;
-  transition: opacity 0.45s ease, scale 0.6s var(--ease);
-}
-
-.callout__line {
-  flex: none;
-  width: clamp(18px, 3.5vw, 60px);
-  height: 1.5px;
-  margin: 0 14px;
-  background: currentcolor;
-  opacity: 0.6;
-  transform-origin: left;
-  scale: 0 1;
-  transition: scale 0.6s var(--ease) 0.1s;
-}
-
-.callout__label {
-  padding: 0.4rem 0.8rem 0.5rem;
-  border-radius: 0.5rem;
-  font-size: clamp(0.8125rem, 1.35vw, 1.5rem);
-  font-weight: 600;
-  line-height: 1.15;
-  background: rgb(12 11 26 / 0.74);
-  opacity: 0;
-  translate: 0 10px;
-  transition: opacity 0.45s ease 0.18s, translate 0.75s var(--ease) 0.18s;
-}
-
-.callout__label small {
-  display: block;
-  margin-bottom: 2px;
-  font-size: 0.75rem;
-  font-weight: 400;
-  color: rgb(244 242 255 / 0.72);
-}
-
-.callout--accent {
-  color: #c4b5fd;
-}
-
-.callout--above {
-  flex-direction: column-reverse;
-  text-align: center;
-  translate: -50% -100%;
-}
-
-.callout--above .callout__line {
-  width: 1.5px;
-  height: clamp(18px, 6vw, 110px);
-  margin: 8px 0;
-  transform-origin: bottom;
-  scale: 1 0;
-}
-
-.callout.is-visible .callout__dot,
-.callout.is-visible .callout__label {
-  opacity: 1;
-  translate: 0 0;
-  scale: 1;
-}
-
-.callout.is-visible .callout__line {
-  scale: 1 1;
-}
-
-.mono .callout {
-  color: #fafafa;
-}
-
-@media (max-width: 767.98px) {
-  .callout {
-    top: calc(var(--tall-y) * 1%);
-    left: calc(var(--tall-x) * 1%);
-  }
-
-  .callout--right .callout__line {
-    margin-inline: 8px;
-  }
-
-  .callout--right .callout__label {
-    max-width: calc(57cqw - 3.5rem);
-    white-space: normal;
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
   .hero__title > span {
-    animation: hero-rise 0.9s var(--ease) both;
+    animation: hero-rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
   }
 
   .hero__title > span + span {
@@ -160,10 +82,19 @@
   }
 
   .finder i {
-    animation: finder-lock 2.6s ease-in-out infinite;
+    animation: finder-lock 2.6s cubic-bezier(0.45, 0, 0.55, 1) infinite;
   }
 
-  .hero__line .icon {
+  .hero.is-away .finder i {
+    animation-play-state: paused;
+  }
+
+  .hero__line.is-lit::before,
+  .hero__line.is-lit::after {
+    animation: line-light 1.7s 350ms ease-in-out both;
+  }
+
+  .hero__line.is-lit .icon {
     animation: star-turn 1.2s 1.1s ease both;
   }
 
@@ -191,7 +122,13 @@
 /* Уголки чуть сходятся и расходятся, как у камеры, которая наводит резкость. */
 @keyframes finder-lock {
   50% {
-    transform: translate(var(--shift), var(--shift));
+    transform: translate(0.035em, 0.035em);
+  }
+}
+
+@keyframes line-light {
+  to {
+    background-position: 50vw 0;
   }
 }
 

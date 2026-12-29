@@ -1,0 +1,219 @@
+/* Гармошка разделов. Полосы всегда в одном порядке, выбранная раскрыта на своём месте.
+   Каждая полоса всегда высотой с раскрытую, у сжатой низ отрезан, а те, что ниже раскрытой, сдвинуты:
+   так браузер не пересчитывает высоту на каждом кадре.
+   --row и --open — высота сжатой и раскрытой, --art — место под снимок, --grow — во сколько раз растёт название. */
+.make__list {
+  --row: 4.5rem;
+  --open: 13.5rem;
+  --gap: 0.625rem;
+  --pad: 1.4rem;
+  --art: 14.5rem;
+  --grow: min(2.05, 11.5 / var(--word-em));
+  --cut: calc(var(--open) - var(--row));
+  --move: 460ms var(--ease);
+  --tint: 7%;
+  position: relative;
+  height: calc(var(--open) + (var(--rows) - 1) * (var(--row) + var(--gap)));
+  contain: layout;
+}
+
+.mono .make__list {
+  --tint: 16%;
+}
+
+.make__item {
+  position: absolute;
+  top: calc(var(--i) * (var(--row) + var(--gap)));
+  left: 0;
+  width: 100%;
+  height: var(--open);
+  pointer-events: none;
+  transition: translate var(--move);
+}
+
+.make__item.is-open ~ .make__item {
+  translate: 0 var(--cut);
+}
+
+.make__item h3 {
+  height: 100%;
+}
+
+.make__row {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100%;
+  text-align: start;
+  clip-path: inset(0 0 var(--cut) 0 round 1rem);
+  background: color-mix(in oklab, var(--foreground) var(--tint), var(--background));
+  transform-origin: 50% calc(var(--row) / 2);
+  pointer-events: auto;
+  outline: none;
+  transition: clip-path var(--move), background-color 260ms ease, scale 200ms ease;
+}
+
+.is-open .make__row {
+  clip-path: inset(0 0 0 0 round 1rem);
+  background: color-mix(in oklab, var(--primary) 26%, var(--background));
+  cursor: default;
+}
+
+.make__item:not(.is-open) .make__row:active {
+  scale: 0.98;
+}
+
+/* Обводка фокуса у самой полосы: у кнопки её срезал бы clip-path. */
+.make__item:has(.make__row:focus-visible)::after {
+  content: '';
+  position: absolute;
+  inset: 0 0 var(--cut);
+  border-radius: 1rem;
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.make__item.is-open:has(.make__row:focus-visible)::after {
+  bottom: 0;
+}
+
+.make__name {
+  position: absolute;
+  top: calc((var(--row) - 1em) / 2);
+  left: var(--pad);
+  font-size: min(1.75rem, (100cqw - var(--pad) - var(--art)) / (var(--word-em) * var(--grow)));
+  line-height: 1;
+  white-space: nowrap;
+  transform-origin: 0 0;
+  transition: scale var(--move);
+}
+
+.is-open .make__name {
+  scale: var(--grow);
+}
+
+/* Снимок срезан краями полосы. --w — ширина в раскрытой, --y и --y-small — сдвиг вниз в раскрытой и в сжатой. */
+.make__row img {
+  --small: 0.7;
+  position: absolute;
+  z-index: -1;
+  top: calc(var(--row) / 2);
+  left: calc(100% - var(--art) * 0.48);
+  width: calc(var(--art) * var(--w));
+  height: auto;
+  max-width: none;
+  translate: -50% calc(-50% + var(--y-small, 0%));
+  rotate: var(--turn, 0deg);
+  scale: var(--small);
+  filter: drop-shadow(0 0.5rem 0.9rem rgb(0 0 0 / 0.3));
+  transition: translate var(--move), scale var(--move);
+}
+
+.is-open .make__row img {
+  translate: -50% calc(-50% + var(--cut) / 2 + var(--y, 0%));
+  scale: 1;
+}
+
+[data-type='magnets'] {
+  --w: 0.87;
+}
+
+[data-type='plates'] {
+  --w: 0.85;
+}
+
+[data-type='cards'] {
+  --w: 0.86;
+  --turn: -7deg;
+}
+
+[data-type='keychains'] {
+  --w: 0.83;
+  --y-small: 9%;
+}
+
+[data-type='statues'] {
+  --w: 0.76;
+  --y: 20%;
+  --y-small: 11%;
+}
+
+/* Тёмная статуэтка на тёмной полосе терялась. */
+:is(.dark, .mono) [data-type='statues'] .make__row img {
+  filter: brightness(1.2) drop-shadow(0 0.5rem 0.9rem rgb(0 0 0 / 0.3));
+}
+
+.make__go {
+  position: absolute;
+  bottom: var(--pad);
+  left: var(--pad);
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 1.0625rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  visibility: hidden;
+  opacity: 0; /* без перехода: угасая, кнопка торчала бы из-под края полосы */
+}
+
+.is-open .make__go {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+  transition: opacity 260ms ease 180ms;
+}
+
+.make__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 3rem;
+  padding-inline: 1.25rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  color: var(--primary-foreground);
+  background: var(--primary);
+  transition: background-color 150ms ease;
+}
+
+.make__link .icon {
+  width: 1.125rem;
+  height: 1.125rem;
+  transition: translate 200ms ease;
+}
+
+/* Телефон. Число моделей заходило бы здесь на снимок, поэтому его только читают вслух. */
+@container (max-width: 30rem) {
+  .make__list {
+    --row: 3.5rem;
+    --open: 9.5rem;
+    --gap: 0.5rem;
+    --pad: 1rem;
+    --art: min(9.5rem, 40cqw);
+    --grow: min(1.7, 9.9 / var(--word-em));
+  }
+
+  .make__count {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+}
+
+@media (hover: hover) {
+  .make__item:not(.is-open) .make__row:hover {
+    background: color-mix(in oklab, var(--primary) 14%, color-mix(in oklab, var(--foreground) var(--tint), var(--background)));
+  }
+
+  .make__item:not(.is-open) .make__row:hover img {
+    scale: calc(var(--small) * 1.08);
+  }
+
+  .make__link:hover {
+    background: color-mix(in oklch, var(--primary) 86%, var(--foreground));
+  }
+
+  .make__link:hover .icon {
+    translate: 0.1875rem 0;
+  }
+}

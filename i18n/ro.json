@@ -266,6 +266,8 @@
     "partner_title": "Vindeți suveniruri?",
     "partner_cta": "Deveniți partener",
     "related": "Mai multe din colecția „{name}”",
+    "related_prev": "Produsul anterior",
+    "related_next": "Produsul următor",
     "all_link": "Toată secțiunea „{category}”"
   },
   "ARViewer": {

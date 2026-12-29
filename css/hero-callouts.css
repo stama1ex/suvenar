@@ -1,0 +1,189 @@
+/* Подписи к ролику: точка на предмете, линия и слова на плашке. Место задаёт js/home/hero-callouts.js. */
+.callout {
+  --fade: rgb(244 242 255 / 0.15);
+  position: absolute;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  color: #f4f2ff;
+  translate: 0 -50%;
+  pointer-events: none;
+}
+
+.callout--accent {
+  color: #a78bfa;
+}
+
+.callout__dot {
+  position: relative;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentcolor;
+  opacity: 0;
+  scale: 0.4;
+  transition: opacity 0.45s ease, scale 0.6s var(--ease);
+}
+
+/* Круг, который расходится от точки. */
+.callout__dot::after {
+  content: '';
+  position: absolute;
+  inset: -9px;
+  border: 1px solid;
+  border-radius: 50%;
+  opacity: 0;
+}
+
+.callout__line {
+  flex: none;
+  width: clamp(28px, 3.5vw, 60px);
+  height: 1.5px;
+  margin: 0 14px;
+  background: linear-gradient(to right, currentcolor, var(--fade));
+  transform-origin: left;
+  scale: 0 1;
+  transition: scale 0.6s var(--ease) 0.1s;
+}
+
+.callout__label {
+  padding: 8px 13px 9px;
+  border-radius: 8px;
+  font-size: clamp(15px, 1.35vw, 24px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: #f4f2ff;
+  background: rgb(12 11 26 / 0.74);
+  opacity: 0;
+  transform: translateY(10px) scale(0.96);
+  transition: opacity 0.45s cubic-bezier(0.32, 0.72, 0, 1) 0.18s, transform 0.75s cubic-bezier(0.32, 0.72, 0, 1) 0.18s;
+}
+
+.callout--accent .callout__label {
+  color: #c4b5fd;
+}
+
+.callout__label small {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: rgb(244 242 255 / 0.68);
+}
+
+.callout--left {
+  flex-direction: row-reverse;
+  text-align: right;
+  translate: -100% -50%;
+}
+
+.callout--left .callout__line {
+  background: linear-gradient(to left, currentcolor, var(--fade));
+  transform-origin: right;
+}
+
+.callout--above {
+  flex-direction: column-reverse;
+  text-align: center;
+  translate: -50% -100%;
+}
+
+.callout--below {
+  flex-direction: column;
+  text-align: center;
+  translate: -50% 0;
+}
+
+.callout:is(.callout--above, .callout--below) .callout__line {
+  width: 1.5px;
+  height: clamp(40px, 6vw, 110px);
+  margin: 12px 0;
+  background: linear-gradient(to top, currentcolor, var(--fade));
+  transform-origin: bottom;
+  scale: 1 0;
+}
+
+.callout--below .callout__line.callout__line {
+  background: linear-gradient(to bottom, currentcolor, var(--fade));
+  transform-origin: top;
+}
+
+.callout.is-visible .callout__dot,
+.callout.is-visible .callout__label {
+  opacity: 1;
+  scale: 1;
+  transform: none;
+}
+
+.callout.is-visible .callout__line.callout__line {
+  scale: 1 1;
+}
+
+.mono .callout,
+.mono .callout__label {
+  color: #fafafa;
+}
+
+.mono .callout--accent,
+.mono .callout--accent .callout__label {
+  color: #fff;
+}
+
+.mono .callout__label {
+  background: rgb(0 0 0 / 0.74);
+}
+
+.mono .callout__label small {
+  color: rgb(250 250 250 / 0.65);
+}
+
+/* Уже 1024px подписи мельче, а линии короче: иначе они закрывают полкадра. */
+@media (max-width: 1023.98px) {
+  .callout__dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .callout__line {
+    width: 18px;
+    margin: 0 8px;
+  }
+
+  .callout:is(.callout--above, .callout--below) .callout__line {
+    height: 18px;
+    margin: 6px 0;
+  }
+
+  .callout__label {
+    padding: 5px 9px 6px;
+    border-radius: 6px;
+    font-size: 13px;
+  }
+
+  .callout__label small {
+    margin-bottom: 1px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .callout.is-visible .callout__dot::after {
+    animation: callout-pulse 1.8s ease-out 0.3s infinite;
+  }
+}
+
+@keyframes callout-pulse {
+  from {
+    opacity: 0.8;
+    scale: 0.6;
+  }
+
+  to {
+    opacity: 0;
+    scale: 1.6;
+  }
+}

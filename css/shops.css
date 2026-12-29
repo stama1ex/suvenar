@@ -140,6 +140,7 @@
 .page-head .stats {
   width: 100%;
   max-width: 34rem;
+  margin-top: 0.5rem;
 }
 
 .nearest .button {

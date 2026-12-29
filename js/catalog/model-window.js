@@ -16,8 +16,8 @@ export function createModelWindow(example) {
         h('h2', { class: 'headline', id: 'model-title' }, t('ExampleBlock.try_product')),
         h('p', { class: 'muted' }, t('ExampleBlock.try_hint')))),
     h('div', { class: 'model-window__notes muted' },
-      note('cube', 'drag_hint'),
-      note('qr', 'ar_note'),
+      note('hand', 'drag_hint'),
+      example.still ? '' : note('qr', 'ar_note'), // без QR-кода сувенир не оживает
       h('button', { type: 'button', class: 'button button--ghost', onclick: () => closeDialog(dialog) }, t('ARViewer.close'))),
     closeButton(dialog),
   );

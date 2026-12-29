@@ -13,30 +13,6 @@
   background: var(--background);
 }
 
-/* Линия со звездой внизу экрана. */
-.hero__line {
-  position: absolute;
-  inset: auto 0 var(--line);
-  display: grid;
-  grid-template-columns: 1fr 2.4rem 1fr;
-  align-items: center;
-  height: 0;
-  color: var(--primary);
-}
-
-.hero__line::before,
-.hero__line::after {
-  content: '';
-  height: 1px;
-  background: var(--line-color);
-}
-
-.hero__line .icon {
-  justify-self: center;
-  width: 1.4rem;
-  height: 1.4rem;
-}
-
 .hero__glow {
   display: none;
 }
@@ -45,35 +21,25 @@
   position: relative;
   flex: none;
   height: var(--film-height);
-  overflow: hidden;
-  container-type: size;
 }
 
-/* Кадр закрывает рамку целиком, как object-fit: cover. Подписи стоят в процентах от него. */
-.hero__film {
-  --ratio: 1.2;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  width: max(100cqw, 100cqh * var(--ratio));
-  aspect-ratio: var(--ratio);
-  translate: -50% -50%;
-}
-
-.hero__film img,
-.hero__film video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
+/* Пока снимок грузится, вместо него он же в 32 точки шириной: размытое пятно тех же цветов. */
 .hero__picture {
   position: absolute;
   inset: 0;
   overflow: hidden;
+  background: url('data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBQCdASogABsAPt1irE8opaSiKAqpEBuJQBjeu4FwPLNqTvpki5YqPgGBZQOGugPgaoUXd6AAAP78/8nuR98em1JrGNmK4sX8dSlGfcSUQN4Q8aZnPQR189ZraZDBRx9FOTkpgYXiGoRADcj4v9La3VDkrab+7Kl9IkGa4CIWJze6gDVUlzAcWP0k7HQaKOKM1xyra/Ex/CbOJhv3SwL6hwLfZ40MsqQEeo+wLx++v6HnMEqWMroDX0e4NkY1iu282yJwZC1XhAqIP85ulgK9kymclgk9Wi7QXVYQ3N6y9m8k8HKuHCkt7xWk4wdLMAA=') center / cover no-repeat;
   -webkit-mask-image: linear-gradient(to bottom, #000 50%, rgb(0 0 0 / 0.5) 72%, transparent 98%);
   mask-image: linear-gradient(to bottom, #000 50%, rgb(0 0 0 / 0.5) 72%, transparent 98%);
+}
+
+.hero__picture img,
+.hero__picture video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .hero__body {
@@ -120,19 +86,23 @@
   --done: 0;
   display: grid;
   gap: 0.4rem;
+  opacity: 0.5;
+  transition: opacity 0.5s ease;
+}
+
+.hero__step span {
   overflow: hidden;
   font-size: 0.875rem;
   font-weight: 500;
   white-space: nowrap;
   text-overflow: ellipsis;
-  opacity: 0.6;
-  transition: opacity 0.5s ease;
 }
 
 .hero__step.is-active {
   opacity: 1;
 }
 
+/* Полоса хода: дорожка и заливка поверх неё. */
 .hero__step::after {
   content: '';
   height: 2px;
@@ -146,15 +116,22 @@
   right: 1rem;
   display: grid;
   place-items: center;
-  width: 2.75rem;
-  height: 2.75rem;
+  width: 2.5rem;
+  height: 2.5rem;
   border-radius: 50%;
   background: color-mix(in oklch, var(--background) 72%, transparent);
+  opacity: 0.8;
+  transition: opacity 150ms ease;
+}
+
+.hero__toggle:is(:hover, :focus-visible) {
+  opacity: 1;
 }
 
 .hero__toggle .icon {
   width: 1rem;
   height: 1rem;
+  stroke-width: 2;
 }
 
 @media (max-width: 767.98px) {
@@ -162,8 +139,8 @@
     --film-height: min(125vw, 66svh);
   }
 
-  .hero__film {
-    --ratio: 0.8;
+  .hero__picture {
+    background-image: url('data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACwBQCdASoYAB4APt1epkyopSOiMAgBEBuJagDE2ywTmAv9gcSZT9YUVEKr9stqxdubvTEZSgAA/vKbNj2kH5gncP9YlamUL6qq1E0bbGKx5KQbIBe2DJMsAUvXF9/bfW1jAkynm5TKnBTDilpX5rAv/8s9BL5iymWH065N4AL9u9EzGIfMsVSZGG3/90HvpacCtEuDucKHGbWqqT53YNPoRX6vkAsn6roV1uUthtH236AaYvVtg1qZjWWuvJxlhdQ/E40mbmfYnYRO5wHLWkCsgEPPKZZK3MRk+fdpNF23MghrYN+gLYaKf+z/noj5lOP5+w4BQlWZLu/Z3zZz3sHEfAYdwAAA');
   }
 }
 
@@ -180,15 +157,17 @@
     height: auto;
   }
 
+  /* Ступеней снизу много: иначе между ними видна полоса, особенно пока цвета в ролике меняются. */
   .hero__picture {
-    -webkit-mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 15%, #000 36%),
-      linear-gradient(to bottom, transparent, #000 9%, #000 62%, rgb(0 0 0 / 0.5) 78%, transparent 93%);
+    --side: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 15%, #000 36%);
+    --floor: linear-gradient(to bottom, transparent, #000 9%, #000 62%, rgb(0 0 0 / 0.84) 70%, rgb(0 0 0 / 0.5) 78%, rgb(0 0 0 / 0.16) 86%, transparent 93%);
+    -webkit-mask-image: var(--side), var(--floor);
     -webkit-mask-composite: source-in;
-    mask-image: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 15%, #000 36%),
-      linear-gradient(to bottom, transparent, #000 9%, #000 62%, rgb(0 0 0 / 0.5) 78%, transparent 93%);
+    mask-image: var(--side), var(--floor);
     mask-composite: intersect;
   }
 
+  /* Края света гаснут в самом холсте, см. js/home/hero-glow.js. */
   .hero__glow {
     position: absolute;
     top: -14%;
@@ -197,8 +176,6 @@
     width: 100%;
     height: 128%;
     opacity: 0.5;
-    -webkit-mask-image: radial-gradient(closest-side, #000, rgb(0 0 0 / 0.55) 45%, transparent);
-    mask-image: radial-gradient(closest-side, #000, rgb(0 0 0 / 0.55) 45%, transparent);
   }
 
   .mono .hero__glow {
@@ -224,6 +201,7 @@
     font-size: clamp(1.0625rem, 1.24vw, 1.375rem);
   }
 
+  /* Полосы лежат на линии со звездой, и она становится шкалой ролика. */
   .hero__steps {
     position: absolute;
     right: 2rem;
@@ -231,5 +209,21 @@
     left: calc(50% + 2.5rem);
     gap: 1.75rem;
     margin: 0;
+  }
+
+  .hero__step::after {
+    height: 3px;
+    background-color: transparent;
+  }
+
+  .hero__toggle {
+    top: 1.25rem;
+    right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  .hero__title {
+    font-size: clamp(4.25rem, min(calc(50vw / var(--word-em)), calc((100svh - 21rem) / 2.9)), 19rem);
   }
 }

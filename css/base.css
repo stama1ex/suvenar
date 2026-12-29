@@ -133,7 +133,7 @@ iframe {
 .icon {
   width: 1.25rem;
   height: 1.25rem;
-  stroke-width: 1.8;
+  stroke-width: 2;
   flex-shrink: 0;
 }
 
@@ -227,9 +227,16 @@ body::after {
 }
 
 /* Блоки мягко поднимаются, когда входят в экран. Без поддержки view() они просто видны. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+  }
+}
+
 @supports (animation-timeline: view()) {
   .reveal {
-    animation: appear linear both;
+    animation: rise linear both;
     animation-timeline: view();
     animation-range: entry 0% entry 9rem;
   }

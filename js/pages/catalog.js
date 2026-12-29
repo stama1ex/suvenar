@@ -52,7 +52,7 @@ function renderExample(example) {
     modelWindow.start();
   };
   grid.append(h('button', { type: 'button', class: 'catalog-example', onclick: open }, picture,
-    h('span', { class: 'button button--ghost' }, icon('cube'), t('ExampleBlock.try_product'))));
+    h('span', { class: 'button button--ghost' }, icon('turn-3d'), t('ExampleBlock.try_product'))));
 }
 
 /** Крупные ссылки внизу: предыдущий и следующий раздел. */

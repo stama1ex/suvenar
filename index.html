@@ -31,8 +31,9 @@
   <link rel="stylesheet" href="css/footer.css">
   <link rel="stylesheet" href="css/hero.css">
   <link rel="stylesheet" href="css/hero-details.css">
+  <link rel="stylesheet" href="css/hero-callouts.css">
   <link rel="stylesheet" href="css/make.css">
-  <link rel="stylesheet" href="css/make-phone.css">
+  <link rel="stylesheet" href="css/make-list.css">
   <link rel="stylesheet" href="css/scene.css">
   <link rel="stylesheet" href="css/lens.css">
   <link rel="stylesheet" href="css/edge-magnet.css">
@@ -102,13 +103,11 @@
       <div class="hero__line" aria-hidden="true"><svg class="icon"><use href="img/icons.svg#star"></use></svg></div>
       <div class="hero__frame" aria-hidden="true">
         <div class="hero__picture">
-          <div class="hero__film">
-            <picture>
-              <source media="(max-width: 767.98px)" srcset="img/hero/hero-poster-portrait.webp">
-              <img src="img/hero/hero-poster.webp" alt="" width="1440" height="1200" fetchpriority="high">
-            </picture>
-            <video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1"></video>
-          </div>
+          <picture>
+            <source media="(max-width: 767.98px)" srcset="img/hero/hero-poster-portrait.webp">
+            <img src="img/hero/hero-poster.webp" alt="" width="1440" height="1200" fetchpriority="high">
+          </picture>
+          <video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1"></video>
         </div>
       </div>
       <div class="container hero__body">
@@ -119,15 +118,15 @@
         <p class="hero__lead" data-i18n="HomePage.hero_subtitle">Scanați codul QR de pe suvenir. Imaginea prinde viață în 3D direct în browserul telefonului, fără aplicație.</p>
       </div>
       <ol class="hero__steps" aria-hidden="true">
-        <li class="hero__step" data-i18n="HomePage.hero_video_step_point">Îndreaptă</li>
-        <li class="hero__step" data-i18n="HomePage.hero_video_step_scan">Scanează</li>
-        <li class="hero__step" data-i18n="HomePage.hero_video_step_alive">Însuflețește</li>
+        <li class="hero__step"><span data-i18n="HomePage.hero_video_step_point">Îndreaptă</span></li>
+        <li class="hero__step"><span data-i18n="HomePage.hero_video_step_scan">Scanează</span></li>
+        <li class="hero__step"><span data-i18n="HomePage.hero_video_step_alive">Însuflețește</span></li>
       </ol>
     </section>
 
     <section class="make" id="categories">
       <div class="container">
-        <h2 class="headline section-title" data-i18n="HomePage.categories_title" data-fit="word" style="--word-em: 1.9">Ce facem</h2>
+        <h2 class="headline section-title reveal" data-i18n="HomePage.categories_title" data-fit="word" style="--word-em: 1.9">Ce facem</h2>
         <div class="make__intro">
           <p class="make__live"></p>
           <dl class="stats"></dl>
@@ -138,7 +137,7 @@
 
     <section class="how edge-section" id="how">
       <img class="edge-magnet edge-magnet--horse edge-magnet--enter how__edge" src="img/decor/horse.webp" alt="" width="589" height="1240" loading="lazy">
-      <div class="container how__head">
+      <div class="container how__head reveal">
         <h2 class="headline section-title" data-i18n="HomePage.how_title" data-fit="word" style="--word-em: 4.3">Cum funcționează</h2>
         <p class="section-text" data-i18n="HomePage.how_subtitle">Trei pași de la raft până la o scenă 3D în mâinile tale.</p>
       </div>
@@ -190,8 +189,10 @@
       <div class="try__dots" aria-hidden="true"></div>
       <img class="edge-magnet edge-magnet--storks edge-magnet--enter try__edge" src="img/decor/storks.webp" alt="" width="649" height="900" loading="lazy">
       <div class="container">
-        <h2 class="headline section-title" data-i18n="HomePage.ar_demo_title" data-fit="word" style="--word-em: 3.9">Încearcă chiar acum</h2>
-        <p class="section-text" data-i18n="HomePage.ar_demo_subtitle">Scanează codul cu telefonul și îndreaptă camera spre magnetul de pe ecran — imaginea prinde viață. Iar suvenirul îl poți roti în 3D.</p>
+        <div class="reveal">
+          <h2 class="headline section-title" data-i18n="HomePage.ar_demo_title" data-fit="word" style="--word-em: 3.9">Încearcă chiar acum</h2>
+          <p class="section-text" data-i18n="HomePage.ar_demo_subtitle">Scanează codul cu telefonul și îndreaptă camera spre magnetul de pe ecran — imaginea prinde viață. Iar suvenirul îl poți roti în 3D.</p>
+        </div>
         <div class="try__grid">
           <div class="try__stage">
             <div class="try__corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -200,8 +201,8 @@
               <p class="try__caption try__caption--dot" data-i18n="HomePage.ar_demo_marker_caption">Îndreaptă aici camera telefonului</p>
             </div>
             <div class="try__view" id="try-model" role="tabpanel" aria-labelledby="try-tab-model">
-              <p class="try__caption try__caption--mouse"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#cube"></use></svg><span data-i18n="HomePage.ar_demo_drag">Trage pentru a roti</span></p>
-              <p class="try__caption try__caption--touch"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#cube"></use></svg><span data-i18n="HomePage.ar_demo_swipe">Glisează lateral pentru a roti</span></p>
+              <p class="try__caption try__caption--mouse"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#turn-3d"></use></svg><span data-i18n="HomePage.ar_demo_drag">Trage pentru a roti</span></p>
+              <p class="try__caption try__caption--touch"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#turn-3d"></use></svg><span data-i18n="HomePage.ar_demo_swipe">Glisează lateral pentru a roti</span></p>
               <span class="try__nudge" aria-hidden="true">
                 <svg viewBox="0 0 132 52"><path d="M16 20C34 46 98 46 116 20"/><path d="M22 13l-8 6 9 4M110 13l8 6-9 4"/></svg>
                 <i><svg viewBox="0 0 24 24"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></i>
@@ -248,8 +249,10 @@
     <section class="shops-band">
       <div class="container">
         <div class="shops-band__copy">
-          <h2 class="headline section-title" style="--word-em: 3.7" data-i18n="WhereToBuy.title">Unde găsiți</h2>
-          <p class="page-text" data-i18n="WhereToBuy.home_text">Magazine de suveniruri la cetățile Soroca și Tighina, librăriile Librarius, aeroportul Chișinău — găsiți un magazin aproape de dumneavoastră.</p>
+          <div class="reveal">
+            <h2 class="headline section-title" style="--word-em: 3.7" data-i18n="WhereToBuy.title">Unde găsiți</h2>
+            <p class="section-text" data-i18n="WhereToBuy.home_text">Magazine de suveniruri la cetățile Soroca și Tighina, librăriile Librarius, aeroportul Chișinău — găsiți un magazin aproape de dumneavoastră.</p>
+          </div>
           <a class="button" href="where-to-buy.html" data-i18n="WhereToBuy.home_cta">Găsiți un magazin</a>
         </div>
       </div>

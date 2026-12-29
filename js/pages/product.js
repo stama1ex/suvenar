@@ -8,9 +8,11 @@ import { pick, t } from '../lib/i18n.js';
 import { setPageInfo } from '../lib/page-info.js';
 import { watchItems } from '../lib/store.js';
 import { addToList } from '../catalog/add-to-list.js';
+import { createRibbon } from '../catalog/ribbon.js';
 import { followPointer, largePhoto, productCell, showQuantities } from '../catalog/product-cell.js';
 
 const RELATED = 10;
+const RIBBON_FROM = 5; // меньше соседей в круг не собрать, они стоят сеткой
 const main = document.querySelector('main');
 const number = new URLSearchParams(location.search).get('id');
 const findProduct = (items) => items.find((item) => item.number === number);
@@ -89,15 +91,20 @@ function hero(product, kind, collection) {
 function related(product, group, section, items) {
   const others = items.filter((item) => item.group === product.group && item !== product).slice(0, RELATED);
   if (!others.length) return '';
-  const grid = h('ul', { class: 'product-grid' }, others.map((item) => productCell(item)));
-  followPointer(grid);
-  watchItems(() => showQuantities(grid));
+  const neighbours = others.length < RIBBON_FROM ? relatedGrid(others) : createRibbon(others);
   return h('section', { class: 'product-related', 'aria-labelledby': 'related-title' },
     h('div', { class: 'container product-related__head' },
       h('h2', { id: 'related-title', class: 'headline', dataset: { fit: 'word' } }, t('ProductPage.related', { name: pick(group.name) })),
       h('a', { class: 'text-link', href: catalogLink(section.type) },
         t('ProductPage.all_link', { category: t(`Categories.${section.key}.name`) }))),
-    h('div', { class: 'container product-grid-frame' }, grid));
+    neighbours);
+}
+
+function relatedGrid(products) {
+  const grid = h('ul', { class: 'product-grid' }, products.map((product) => productCell(product)));
+  followPointer(grid);
+  watchItems(() => showQuantities(grid));
+  return h('div', { class: 'container product-grid-frame' }, grid);
 }
 
 function showMessage(title, text) {

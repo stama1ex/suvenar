@@ -1,16 +1,16 @@
 {
   "magnets": {
     "alive": [
-      { "number": "M27", "clip": "m27", "ratio": 1.302, "fit": 1.2, "at": [83, 32], "atPhone": [75, 32] },
-      { "number": "M80", "clip": "m80", "ratio": 0.87, "fit": 0.98, "at": [31, 69.5], "atPhone": [75, 70] },
-      { "number": "M01", "clip": "m01", "ratio": 1.114, "fit": 1.2, "at": [17, 31], "atPhone": [25, 31] },
-      { "number": "M45", "clip": "m45", "ratio": 1.351, "fit": 1.2, "at": [69, 70] },
-      { "number": "M13", "clip": "m13", "ratio": 0.776, "fit": 0.86, "at": [50, 31], "atPhone": [25, 71] }
+      { "number": "M27", "clip": "m27", "ratio": 1.302, "fit": 1.2, "qr": [0.77, 0.84], "at": [83, 32], "atPhone": [75, 32] },
+      { "number": "M80", "clip": "m80", "ratio": 0.87, "fit": 0.98, "qr": [0.86, 0.71], "at": [31, 69.5], "atPhone": [75, 70] },
+      { "number": "M01", "clip": "m01", "ratio": 1.114, "fit": 1.2, "qr": [0.14, 0.86], "at": [17, 31], "atPhone": [25, 31] },
+      { "number": "M45", "clip": "m45", "ratio": 1.351, "fit": 1.2, "qr": [0.12, 0.84], "at": [69, 70] },
+      { "number": "M13", "clip": "m13", "ratio": 0.776, "fit": 0.86, "qr": [0.8, 0.46], "at": [50, 31], "atPhone": [25, 71] }
     ]
   },
   "plates": {
     "alive": [
-      { "number": "TF123", "clip": "tf123", "ratio": 0.956, "fit": 1.75, "shot": 1.12, "at": [47, 46], "atPhone": [50, 33] }
+      { "number": "TF123", "clip": "tf123", "ratio": 0.956, "fit": 1.75, "shot": 1.12, "qr": [0.55, 0.62], "at": [47, 46], "atPhone": [50, 33] }
     ],
     "dim": [
       { "number": "T114", "ratio": 1, "fit": 1.25, "at": [23.6, 30.5] },
@@ -20,20 +20,20 @@
   },
   "cards": {
     "alive": [
-      { "number": "P06", "clip": "p06", "ratio": 0.66, "fit": 0.82, "at": [50, 48], "atPhone": [76, 33] },
-      { "number": "P02", "clip": "p02", "ratio": 1.515, "fit": 1.2, "at": [18, 29], "atPhone": [25, 31] },
-      { "number": "P07", "clip": "p07", "ratio": 1.515, "fit": 1.2, "at": [82, 67] },
-      { "number": "P01", "clip": "p01", "ratio": 1.515, "fit": 1.2, "at": [18, 67], "atPhone": [25, 70] },
-      { "number": "P05", "clip": "p05", "ratio": 1.515, "fit": 1.2, "at": [82, 29], "atPhone": [75, 71] }
+      { "number": "P06", "clip": "p06", "ratio": 0.66, "fit": 0.82, "qr": [0.88, 0.92], "at": [50, 48], "atPhone": [76, 33] },
+      { "number": "P02", "clip": "p02", "ratio": 1.515, "fit": 1.2, "qr": [0.93, 0.89], "at": [18, 29], "atPhone": [25, 31] },
+      { "number": "P07", "clip": "p07", "ratio": 1.515, "fit": 1.2, "qr": [0.93, 0.89], "at": [82, 67] },
+      { "number": "P01", "clip": "p01", "ratio": 1.515, "fit": 1.2, "qr": [0.93, 0.9], "at": [18, 67], "atPhone": [25, 70] },
+      { "number": "P05", "clip": "p05", "ratio": 1.515, "fit": 1.2, "qr": [0.93, 0.89], "at": [82, 29], "atPhone": [75, 71] }
     ]
   },
   "keychains": {
     "ratio": 1.064,
     "box": [3, 4, 94, 92],
     "layers": [
-      { "number": "B21", "image": "img/showcase/keychain-b21.webp", "box": [0, 0, 43.88, 70.02], "depth": 6 },
-      { "number": "B30", "image": "img/showcase/keychain-b30.webp", "box": [55.19, 1.3, 44.81, 70.86], "depth": 9 },
-      { "number": "B20", "image": "img/showcase/keychain-b20.webp", "box": [28.75, 21.01, 41.14, 78.99], "depth": 20 }
+      { "number": "B21", "image": "img/showcase/keychain-b21.webp", "box": [0, 0, 43.88, 70.02], "depth": 6, "drift": -6 },
+      { "number": "B30", "image": "img/showcase/keychain-b30.webp", "box": [55.19, 1.3, 44.81, 70.86], "depth": 9, "drift": -11 },
+      { "number": "B20", "image": "img/showcase/keychain-b20.webp", "box": [28.75, 21.01, 41.14, 78.99], "depth": 20, "drift": 13 }
     ]
   },
   "statues": {

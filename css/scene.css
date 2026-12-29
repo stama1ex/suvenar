@@ -12,7 +12,15 @@
 .scene {
   position: absolute;
   inset: 0;
-  animation: scene-in 0.42s var(--ease) both;
+  display: none;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease, display 160ms allow-discrete;
+}
+
+.scene.is-active {
+  display: block;
+  opacity: 1;
 }
 
 .thing {
@@ -27,6 +35,18 @@
 .thing a {
   display: block;
   height: 100%;
+  animation: scene-in 560ms var(--ease) calc(var(--i) * 45ms) both;
+}
+
+.scene.is-active .thing a,
+.scene.is-active .layer {
+  pointer-events: auto;
+}
+
+.thing a:focus-visible,
+.layer:focus-visible {
+  border-radius: 6px;
+  outline-offset: 6px;
 }
 
 .thing img {
@@ -35,9 +55,10 @@
   object-fit: contain;
 }
 
-.thing--dim {
+.thing--dim img {
   opacity: 0.24;
   filter: grayscale(0.7);
+  animation: scene-dim 700ms ease 120ms both;
 }
 
 /* Брелоки и статуэтка: слои одной картинки, у каждого своя глубина. */
@@ -56,8 +77,9 @@
 
 .layer {
   position: absolute;
-  transform: translate(calc(var(--mouse-x, 0) * var(--depth) * -1px), calc(var(--mouse-y, 0) * var(--depth) * -1px));
-  transition: transform 0.4s ease-out;
+  translate: calc(var(--mouse-x, 0) * var(--depth) * -1px) calc(var(--mouse-y, 0) * var(--depth) * -1px);
+  transition: translate 0.4s ease-out;
+  animation: scene-in 560ms var(--ease) calc(var(--i) * 70ms) both;
 }
 
 .layer img {
@@ -108,9 +130,75 @@
   }
 }
 
+/* Слои брелоков расходятся при прокрутке: ближний обгоняет страницу, дальние отстают.
+   Посередине экрана сдвига нет. Firefox так не умеет, там они просто стоят на местах. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .make__stage {
+      view-timeline: --stage block;
+    }
+
+    .layers:not(.layers--photo) .layer img {
+      animation: scene-drift linear both;
+      animation-timeline: --stage;
+    }
+  }
+}
+
+/* Призма (js/prism/switch.js): пока по сцене едет линза, сувениры рисует холст. Он шире сцены: шлейф выходит за край. */
+.make__prism {
+  position: absolute;
+  z-index: 4;
+  top: -7%;
+  left: -3%;
+  width: 106%;
+  height: 114%;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.is-switching > .make__prism {
+  visibility: visible;
+}
+
+.is-switching > .scene {
+  opacity: 0;
+  transition: none;
+}
+
+.is-switching > .scene.is-active {
+  opacity: 0.002; /* с нулём браузер раздел не рисует, и после линзы он на миг пропадал */
+  will-change: opacity;
+}
+
+/* Эти вещи принесла линза, сами они не появляются. */
+.scene.is-still {
+  transition: none;
+}
+
+.is-still :is(.thing a, .thing--dim img, .layer) {
+  animation: none;
+}
+
 @keyframes scene-in {
   from {
     opacity: 0;
-    transform: translateY(1.75rem);
+    transform: translateY(1.75rem) scale(0.84);
+  }
+}
+
+@keyframes scene-dim {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes scene-drift {
+  from {
+    transform: translateY(calc(var(--drift) * 1%));
+  }
+
+  to {
+    transform: translateY(calc(var(--drift) * -1%));
   }
 }

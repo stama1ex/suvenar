@@ -23,6 +23,8 @@ main:empty {
 .breadcrumbs li + li::before {
   content: '/';
   margin-inline: 0.5rem;
+  font-weight: 400;
+  color: var(--muted-foreground);
 }
 
 .breadcrumbs a:hover {
@@ -98,7 +100,7 @@ main:empty {
 
 .product-hero__alive {
   max-width: 34rem;
-  font-size: clamp(1.125rem, 1.4vw, 1.25rem);
+  font-size: 1.125rem;
   text-wrap: pretty;
 }
 
@@ -121,7 +123,8 @@ main:empty {
 }
 
 .product-related {
-  padding-block: clamp(3rem, 6vw, 6rem) clamp(4rem, 7vw, 7rem);
+  margin-top: clamp(4.5rem, 9vw, 9rem);
+  padding-bottom: 4rem;
 }
 
 .product-related__head {
@@ -129,7 +132,7 @@ main:empty {
   flex-direction: column;
   align-items: flex-start;
   gap: 1rem;
-  margin-bottom: clamp(2rem, 3vw, 2.5rem);
+  margin-bottom: 2rem;
 }
 
 .product-related__head .headline {
@@ -143,11 +146,25 @@ main:empty {
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   .product-top > .container {
     padding-block: 2rem 6rem;
   }
 
+  .product-hero__alive {
+    font-size: 1.25rem;
+  }
+
+  .product-related {
+    padding-bottom: 7rem;
+  }
+
+  .product-related__head {
+    margin-bottom: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
   .product-hero {
     --letters-from: 9% 0;
     --letters: 14%, 10%;

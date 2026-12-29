@@ -1,6 +1,7 @@
 // Нижняя панель телефона и окна, которые она открывает: выбор сувениров и меню.
 import { h, icon } from '../lib/dom.js';
 import { closeDialog, openDialog, prepareDialog } from '../lib/dialog.js';
+import { emValue, lineEm } from '../lib/headline.js';
 import { t } from '../lib/i18n.js';
 import { currentPage, requestCount } from './header.js';
 import { hideOnScroll } from './hide-on-scroll.js';
@@ -8,11 +9,10 @@ import { mobileMenu } from './mobile-menu.js';
 import { souvenirTiles } from './souvenir-tiles.js';
 
 export function renderBottomNav() {
-  const onCatalog = ['catalog', 'product'].includes(currentPage);
   const nav = h('nav', { class: 'bottom-nav', 'aria-label': t('Header.bottom_nav') },
     h('div', { class: 'bottom-nav__tabs' },
       tabLink('index.html', 'home', t('Header.tab_home'), currentPage === 'home'),
-      tabButton('grid', t('Header.categories'), souvenirPicker, onCatalog),
+      tabButton('grid', t('Header.categories'), souvenirPicker, currentPage === 'catalog'),
       tabLink('where-to-buy.html', 'pin', t('Header.tab_where'), currentPage === 'where-to-buy'),
       tabLink('request.html', 'list', t('Site.nav.list'), currentPage === 'request', requestCount()),
       tabButton('menu', t('Header.menu'), mobileMenu)));
@@ -55,10 +55,11 @@ function tabButton(iconName, label, build, active = false) {
 }
 
 function souvenirPicker() {
-  const dialog = h('dialog', { class: 'sheet', 'aria-labelledby': 'picker-title' });
+  const title = t('Header.picker_title');
+  const dialog = h('dialog', { class: 'sheet', 'aria-labelledby': 'picker-title', autofocus: true, tabindex: -1, style: { '--title-em': emValue(lineEm(title)) } });
   dialog.append(
     h('button', { type: 'button', class: 'sheet__handle', 'aria-label': t('ARViewer.close'), onclick: () => closeDialog(dialog) }),
-    h('h2', { id: 'picker-title', class: 'headline sheet__title' }, t('Header.picker_title')),
+    h('h2', { id: 'picker-title', class: 'headline sheet__title' }, title),
     h('div', { class: 'dialog__scroll' }, souvenirTiles()),
   );
   return prepareDialog(dialog, { swipe: 'down' });

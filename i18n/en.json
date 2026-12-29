@@ -266,6 +266,8 @@
     "partner_title": "Selling souvenirs?",
     "partner_cta": "Become a partner",
     "related": "More from the “{name}” collection",
+    "related_prev": "Previous item",
+    "related_next": "Next item",
     "all_link": "All of “{category}”"
   },
   "ARViewer": {

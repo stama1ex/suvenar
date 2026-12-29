@@ -30,6 +30,7 @@
   margin-bottom: 0.6rem;
   font-size: 0.9375rem;
   font-weight: 600;
+  line-height: 1;
 }
 
 .field:has(:required) > label:not(:has(input))::after,
@@ -44,8 +45,14 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   font-size: 1.0625rem;
-  background: color-mix(in oklab, var(--card) 70%, transparent);
+  background: transparent;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
   transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+/* На тёмном фоне поле чуть светлее страницы. */
+:is(.dark, .mono) .field :is(input, textarea) {
+  background: color-mix(in oklab, var(--border) 30%, transparent);
 }
 
 .field textarea {

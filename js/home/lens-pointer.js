@@ -1,4 +1,5 @@
 // Как линзой управляют: мышь ведёт её за собой, палец тянет, нажатие на сувенир подзывает.
+import { clamp } from '../lib/motion.js';
 import { BEZEL, TALL } from './lens-view.js';
 import { spotAt } from './lens-math.js';
 
@@ -88,7 +89,7 @@ export function controlLens(lens, stage) {
   stage.addEventListener('click', (event) => {
     if (!lens.scene) return;
     const onLens = lens.body.contains(event.target);
-    if (dragged || (onLens && !lens.awake)) { // тянули телефон или он ещё в пути: открывать нечего
+    if (dragged || (onLens && lens.found === null)) { // тянули телефон или он ещё в пути: открывать нечего
       event.preventDefault();
       dragged = false;
       return;
@@ -96,6 +97,7 @@ export function controlLens(lens, stage) {
     const index = lens.tiles.indexOf(event.target.closest('.thing--alive'));
     if (pointer === 'mouse' || index < 0 || index === lens.goal.index) return;
     event.preventDefault(); // палец подозвал линзу, страницу откроет второе нажатие
+    lens.clips.retry();
     lens.travel(index);
     lens.hold(false);
   });
@@ -115,14 +117,20 @@ function settle(lens) {
   if (lens.scene && lens.goal.index === null) lens.travel(spotAt(lens.spots, lens.goal.x, lens.goal.y, Infinity, null));
 }
 
-/** Мышь: под ней сувенир — линза садится на него, нет — идёт следом. */
+/** Мышь: под ней сувенир — линза садится на него и чуть наклоняется, нет — идёт следом. */
 function leadMouse(lens, x, y) {
-  const { screen, raise } = lens.size;
+  const { spots, goal, size: { screen, raise } } = lens;
   const [centreX, centreY] = lens.centre();
-  const onPhone = lens.up
-    && Math.abs(x - centreX) < (screen * (1 + BEZEL * 2) * raise) / 2
-    && Math.abs(y - centreY) < (screen * (TALL + BEZEL * 2) * raise) / 2;
-  const index = spotAt(lens.spots, x, y, 1, lens.goal.index) ?? (onPhone ? lens.goal.index : null);
-  if (index === null) lens.follow(x, y);
-  else lens.travel(index);
+  const onRaised = (width, height) => lens.up
+    && Math.abs(x - centreX) * 2 < width * raise && Math.abs(y - centreY) * 2 < height * raise;
+  const current = spots[goal.index];
+  // Поднятый сувенир соседям под ним не уступает, а пустой край телефона вокруг него отдаёт.
+  let index = current && onRaised(current.w, current.h) ? goal.index : spotAt(spots, x, y, 1, goal.index);
+  if (index === null && onRaised(screen * (1 + BEZEL * 2), screen * (TALL + BEZEL * 2))) index = goal.index;
+  if (index === null) {
+    lens.follow(x, y);
+    return;
+  }
+  const spot = spots[index];
+  lens.travel(index, clamp(((spot.y - y) / spot.h) * 12, -6, 6), clamp(((x - spot.x) / spot.w) * 14, -7, 7));
 }

@@ -9,16 +9,15 @@
   gap: 3rem;
 }
 
+.shops-band .shop-map {
+  width: 100%;
+}
+
 .shops-band__copy {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 2rem;
-}
-
-.shops-band__copy p {
-  font-size: 1rem;
-  line-height: 1.625;
 }
 
 .partner-band {
@@ -170,10 +169,6 @@
 }
 
 @media (min-width: 768px) {
-  .shops-band__copy p {
-    font-size: 1.125rem;
-  }
-
   .partner-band__title {
     font-size: min(calc(var(--col) / var(--line-em)), 15rem);
     white-space: nowrap;

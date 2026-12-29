@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { loadEngine, loadTargets } from './engine.js';
 import { addLight, buildContent } from './content.js';
+import { fitCanvas } from './fit-canvas.js';
 
 const KEEP_LOADED = 2; // сколько собранных сувениров держим в памяти телефона
 
@@ -9,7 +10,7 @@ const KEEP_LOADED = 2; // сколько собранных сувениров �
  * camera (requesting | hasStream | hasVideo | failed), started, found, loading, progress, shown, lost,
  * rendered (кадр только что нарисован), error.
  */
-export async function startStage({ canvas, items, onEvent }) {
+export async function startStage({ canvas, items, signal, onEvent }) {
   const [XR8, targets] = await Promise.all([loadEngine(), loadTargets(items)]);
   if (targets.length === 0) throw new Error('Ни одна метка не загрузилась');
   const slots = new Map(targets.map(({ item, layout }) => [item.id, { item, layout, anchor: new THREE.Group(), content: null }]));
@@ -114,9 +115,7 @@ export async function startStage({ canvas, items, onEvent }) {
     ],
   };
 
-  const density = Math.min(devicePixelRatio, 2); // плотность задаётся до run
-  canvas.width = Math.round(canvas.clientWidth * density);
-  canvas.height = Math.round(canvas.clientHeight * density);
+  fitCanvas(canvas, signal); // размер холста движку нужен до run
   XR8.XrController.configure({ imageTargetData: targets.map(({ target }) => target), disableWorldTracking: true });
   XR8.addCameraPipelineModules([
     XR8.GlTextureRenderer.pipelineModule(),

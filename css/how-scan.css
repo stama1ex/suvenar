@@ -109,7 +109,7 @@
   font-weight: 600;
   line-height: 1.2;
   white-space: nowrap;
-  color: #fafafa;
+  color: #f4f2ff;
   background: rgb(22 19 42 / 0.82);
   opacity: 0;
   translate: -50% 8px;
@@ -130,6 +130,7 @@
 }
 
 .mono .how__found p {
+  color: #fafafa;
   background: rgb(10 10 10 / 0.85);
 }
 

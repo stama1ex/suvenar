@@ -3,12 +3,20 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { reducedMotion } from '../lib/motion.js';
 
 const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
-const PORTRAIT_FIT = 3.9; // запас по ширине, чтобы в узком окне модель не обрезалась
+const DISTANCE = 5;
+const STILL_AT = 12; // секунда, на которой оживление открытки собрано целиком
 
-/** Магнит, который крутят мышью или пальцем. Возвращает { setRunning, dispose }. */
-export async function createMagnetViewer(canvas, { model = 'models/m01.glb', scale = 3.2, zoom = false } = {}) {
+/**
+ * Сувенир, который крутят мышью или пальцем. Возвращает { setRunning, dispose }.
+ * from — откуда смотрим сначала, tilt — пределы наклона в долях π, light — яркость света,
+ * portraitFit — сколько места по ширине нужно модели в узком окне.
+ */
+export async function createMagnetViewer(canvas, {
+  model = 'models/m01.glb', scale = 3.2, zoom = false, from = [0, 0, 1], tilt = [0.3, 0.7], portraitFit = 3.9, light = 1,
+} = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.toneMapping = THREE.NeutralToneMapping;
@@ -16,10 +24,10 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', sca
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
-  camera.position.z = 5;
-  const key = new THREE.DirectionalLight(0xffffff, 2.2);
+  camera.position.set(...from).setLength(DISTANCE);
+  const key = new THREE.DirectionalLight(0xffffff, 2.2 * light);
   key.position.set(-4, 5, 4);
-  const fill = new THREE.DirectionalLight(0xffffff, 0.5);
+  const fill = new THREE.DirectionalLight(0xffffff, 0.5 * light);
   fill.position.set(5, 1, 3);
   scene.add(key, fill);
 
@@ -31,10 +39,11 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', sca
   draco.dispose();
   studio.mapping = THREE.EquirectangularReflectionMapping;
   scene.environment = studio;
-  scene.environmentIntensity = 0.7;
+  scene.environmentIntensity = 0.7 * light;
   scene.environmentRotation.set(0.35, -1.1, 0);
   gltf.scene.scale.setScalar(scale);
   scene.add(gltf.scene);
+  const mixer = playAnimations(gltf);
 
   const controls = new OrbitControls(camera, canvas);
   Object.assign(controls, {
@@ -44,8 +53,8 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', sca
     rotateSpeed: 0.7,
     minDistance: 3,
     maxDistance: 8,
-    minPolarAngle: Math.PI * 0.3,
-    maxPolarAngle: Math.PI * 0.7,
+    minPolarAngle: Math.PI * tilt[0],
+    maxPolarAngle: Math.PI * tilt[1],
   });
   if (!zoom) canvas.style.touchAction = 'pan-y'; // страница под магнитом должна листаться
 
@@ -54,14 +63,17 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', sca
     if (!clientWidth || !clientHeight) return;
     renderer.setSize(clientWidth, clientHeight, false);
     camera.aspect = clientWidth / clientHeight;
-    const distance = Math.max(5, PORTRAIT_FIT / camera.aspect);
+    const distance = Math.max(DISTANCE, portraitFit / camera.aspect);
     camera.position.setLength(distance);
     controls.maxDistance = Math.max(8, distance + 1);
     camera.updateProjectionMatrix();
   });
   observer.observe(canvas);
 
-  const draw = () => {
+  const clock = new THREE.Timer();
+  const draw = (now) => {
+    clock.update(now);
+    if (!reducedMotion()) mixer.update(clock.getDelta());
     controls.update();
     renderer.render(scene, camera);
   };
@@ -85,4 +97,12 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', sca
       renderer.dispose();
     },
   };
+}
+
+/** Анимации модели по кругу: над открыткой так собирается её оживление. */
+function playAnimations({ scene, animations }) {
+  const mixer = new THREE.AnimationMixer(scene);
+  for (const clip of animations) mixer.clipAction(clip).play();
+  if (reducedMotion()) mixer.setTime(STILL_AT);
+  return mixer;
 }

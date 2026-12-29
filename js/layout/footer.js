@@ -2,6 +2,7 @@ import { CONTACTS, NAVIGATION, SECTIONS, catalogLink } from '../config.js';
 import { h, icon, outerLink } from '../lib/dom.js';
 import { lang, t } from '../lib/i18n.js';
 import { channelBlock } from './channel.js';
+import { brandLink } from './header.js';
 
 // Обязательный текст конкурса: по-румынски и без изменений (регламент, статья 9 n).
 const DISCLAIMER = 'Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de '
@@ -16,6 +17,7 @@ export function renderFooter(footer) {
 
   footer.replaceChildren(h('div', { class: 'container' },
     channelBlock(),
+    h('div', { class: 'site-footer__brand' }, brandLink()),
     h('div', { class: 'site-footer__grid' }, contactsColumn(), catalogColumn(), companyColumn()),
     h('div', { class: 'site-footer__disclaimer' },
       h('p', { lang: 'ro' }, DISCLAIMER),

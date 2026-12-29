@@ -18,9 +18,9 @@
   aspect-ratio: 696 / 124;
 }
 
-/* До 1024px шапка — строка с логотипом: она уезжает вместе со страницей. */
+/* До 1024px шапки нет: по сайту ведёт нижняя панель, логотип стоит в подвале. */
 .site-header {
-  position: relative;
+  display: none;
   z-index: 20;
   border-bottom: 1px solid var(--border);
   background: var(--background);
@@ -31,11 +31,20 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-block: 0.625rem;
+  height: 60px;
 }
 
-.site-header__tools {
-  display: none;
+/* Без JavaScript нижней панели не будет, поэтому простая шапка остаётся. */
+@media (scripting: none) {
+  .site-header {
+    display: block;
+  }
+
+  .site-header__bar {
+    flex-wrap: wrap;
+    height: auto;
+    padding-block: 0.625rem;
+  }
 }
 
 .site-nav__link {
@@ -89,6 +98,7 @@
 
 @media (min-width: 1024px) {
   .site-header {
+    display: block;
     position: sticky;
     top: 0;
     background: color-mix(in oklab, var(--background) 72%, transparent);
@@ -100,11 +110,6 @@
     background: var(--background);
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
-  }
-
-  .site-header__bar {
-    height: 60px;
-    padding-block: 0;
   }
 
   .site-header__tools,

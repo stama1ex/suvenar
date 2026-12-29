@@ -20,6 +20,15 @@
   padding-block: clamp(3.5rem, 6vw, 6rem) clamp(3rem, 5vw, 5rem);
 }
 
+/* На телефоне логотип живёт здесь: шапки там нет, а по регламенту он нужен на каждой странице. */
+.site-footer__brand {
+  padding-top: 3rem;
+}
+
+.site-footer__brand + .site-footer__grid {
+  padding-top: 2rem;
+}
+
 .site-footer__contacts {
   display: flex;
   flex-direction: column;
@@ -131,9 +140,17 @@
 }
 
 @media (min-width: 1024px) {
+  .site-footer__brand {
+    display: none;
+  }
+
   .site-footer__grid {
     grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr) minmax(0, 1fr);
     gap: 4rem;
+  }
+
+  .site-footer__brand + .site-footer__grid {
+    padding-top: clamp(3.5rem, 6vw, 6rem);
   }
 
   .site-footer__contacts {

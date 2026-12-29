@@ -34,9 +34,19 @@
   <link rel="stylesheet" href="css/make-phone.css">
   <link rel="stylesheet" href="css/scene.css">
   <link rel="stylesheet" href="css/lens.css">
+  <link rel="stylesheet" href="css/edge-magnet.css">
+  <link rel="stylesheet" href="css/how.css">
+  <link rel="stylesheet" href="css/how-details.css">
+  <link rel="stylesheet" href="css/how-scan.css">
+  <link rel="stylesheet" href="css/try.css">
+  <link rel="stylesheet" href="css/try-side.css">
+  <link rel="stylesheet" href="css/viewer.css">
   <link rel="stylesheet" href="css/shops.css">
   <link rel="stylesheet" href="css/home.css">
   <script src="js/boot.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }
+  </script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -117,6 +127,115 @@
           <dl class="stats"></dl>
         </div>
         <div class="make__core"></div>
+      </div>
+    </section>
+
+    <section class="how edge-section" id="how">
+      <img class="edge-magnet edge-magnet--horse edge-magnet--enter how__edge" src="img/decor/horse.webp" alt="" width="589" height="1240" loading="lazy">
+      <div class="container how__head">
+        <h2 class="headline section-title" data-i18n="HomePage.how_title" data-fit="word" style="--word-em: 4.3">Cum funcționează</h2>
+        <p class="section-text" data-i18n="HomePage.how_subtitle">Trei pași de la raft până la o scenă 3D în mâinile tale.</p>
+      </div>
+      <div class="how__track">
+        <div class="how__stage">
+          <div class="how__scene" aria-hidden="true">
+            <div class="how__glow"></div>
+            <div class="how__poster">
+              <img src="img/examples/m01-front.webp" alt="" width="640" height="580" loading="lazy">
+              <span class="how__pill" data-i18n="HomePage.ar_demo_loading">Se încarcă modelul 3D…</span>
+            </div>
+            <div class="how__canvas"></div>
+            <div class="how__hand"><img src="img/hand.webp" alt="" width="256" height="256" loading="lazy"></div>
+            <div class="how__scan"><i></i><i></i><i></i><i></i><b></b></div>
+            <div class="how__loading"><span class="how__pill" data-i18n="HomePage.how_alive_loading">Se încarcă animația…</span></div>
+            <div class="how__found">
+              <p><svg class="icon"><use href="img/icons.svg#qr"></use></svg><span data-i18n="HomePage.how_scan_open">Deschide animația</span><span class="how__link camera-link"></span></p>
+            </div>
+          </div>
+          <div class="container how__hint" aria-hidden="true">
+            <i></i><span class="headline" data-i18n="HomePage.how_hint">Derulează mai jos</span>
+          </div>
+          <div class="container how__copy">
+            <ol class="how__steps">
+              <li class="how__step">
+                <div class="how__picture"><img src="img/examples/m01-front.webp" alt="" width="640" height="580" loading="lazy"></div>
+                <h3 class="headline" data-i18n="HomePage.how_step_1_title" data-fit="word" style="--word-em: 3.4">Alege suvenirul</h3>
+                <p data-i18n="HomePage.how_step_1_text">Magnet, farfurie sau felicitare — fiecare are propriul cod QR.</p>
+              </li>
+              <li class="how__step">
+                <div class="how__picture how__picture--code"><img src="img/hand.webp" alt="" width="256" height="256" loading="lazy"></div>
+                <h3 class="headline" data-i18n="HomePage.how_step_2_title" data-fit="word" style="--word-em: 3.4">Scanează codul QR</h3>
+                <p data-i18n="HomePage.how_step_2_text">Camera telefonului deschide pagina AR. Nimic de instalat.</p>
+              </li>
+              <li class="how__step">
+                <div class="how__picture"><video muted loop playsinline preload="none" poster="img/how/m01-alive.webp" tabindex="-1" aria-hidden="true"></video></div>
+                <h3 class="headline" data-i18n="HomePage.how_step_3_title" data-fit="word" style="--word-em: 3.4">Privește cum prinde viață</h3>
+                <p data-i18n="HomePage.how_step_3_text">Îndreaptă camera spre imagine și ea devine o scenă 3D chiar pe ecran.</p>
+                <a class="button button--ghost" href="ar.html?show=m01" data-i18n="HomePage.ar_demo_watch">Vezi fără cameră</a>
+              </li>
+            </ol>
+            <div class="how__rail" aria-hidden="true"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="try edge-section" id="try">
+      <div class="try__dots" aria-hidden="true"></div>
+      <img class="edge-magnet edge-magnet--storks edge-magnet--enter try__edge" src="img/decor/storks.webp" alt="" width="649" height="900" loading="lazy">
+      <div class="container">
+        <h2 class="headline section-title" data-i18n="HomePage.ar_demo_title" data-fit="word" style="--word-em: 3.9">Încearcă chiar acum</h2>
+        <p class="section-text" data-i18n="HomePage.ar_demo_subtitle">Scanează codul cu telefonul și îndreaptă camera spre magnetul de pe ecran — imaginea prinde viață. Iar suvenirul îl poți roti în 3D.</p>
+        <div class="try__grid">
+          <div class="try__stage">
+            <div class="try__corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <div class="try__view" id="try-marker" role="tabpanel" aria-labelledby="try-tab-marker">
+              <img class="try__marker" src="img/products/m01.webp" alt="" width="1000" height="898" loading="lazy">
+              <p class="try__caption try__caption--dot" data-i18n="HomePage.ar_demo_marker_caption">Îndreaptă aici camera telefonului</p>
+            </div>
+            <div class="try__view" id="try-model" role="tabpanel" aria-labelledby="try-tab-model">
+              <p class="try__caption try__caption--mouse"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#cube"></use></svg><span data-i18n="HomePage.ar_demo_drag">Trage pentru a roti</span></p>
+              <p class="try__caption try__caption--touch"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#cube"></use></svg><span data-i18n="HomePage.ar_demo_swipe">Glisează lateral pentru a roti</span></p>
+              <span class="try__nudge" aria-hidden="true">
+                <svg viewBox="0 0 132 52"><path d="M16 20C34 46 98 46 116 20"/><path d="M22 13l-8 6 9 4M110 13l8 6-9 4"/></svg>
+                <i><svg viewBox="0 0 24 24"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></i>
+              </span>
+            </div>
+            <div class="try__tabs" role="tablist" aria-label="Încearcă chiar acum" data-i18n-attr="aria-label:HomePage.ar_demo_title">
+              <button type="button" role="tab" id="try-tab-marker" aria-controls="try-marker" data-mode="marker" data-i18n="HomePage.ar_demo_tab_ar">Marker AR</button>
+              <button type="button" role="tab" id="try-tab-model" aria-controls="try-model" data-mode="model" data-i18n="HomePage.ar_demo_tab_3d">Model 3D</button>
+            </div>
+          </div>
+          <div class="try__side">
+            <div class="try__desktop">
+              <h3 class="headline" data-i18n="HomePage.ar_demo_phone_title" data-fit="word" style="--word-em: 4.2">Însuflețește magnetul direct de pe ecran</h3>
+              <div class="try__scan">
+                <div class="try__code">
+                  <img src="img/qr-ar.svg" width="184" height="184" alt="Cod QR: deschide animația magnetului pe telefon" data-i18n-attr="alt:HomePage.ar_demo_qr_label" loading="lazy">
+                  <span class="try__link camera-link"></span>
+                </div>
+                <ol>
+                  <li data-i18n="HomePage.ar_demo_step_scan">Scanează codul cu camera telefonului</li>
+                  <li><span data-i18n="HomePage.ar_demo_step_point">Îndreaptă telefonul spre magnetul de pe ecran</span><button type="button" class="try__show" data-i18n="HomePage.ar_demo_show_marker">Arată magnetul</button></li>
+                  <li data-i18n="HomePage.ar_demo_step_watch">Privește cum imaginea prinde viață</li>
+                </ol>
+              </div>
+              <a class="button button--ghost" href="ar.html?show=m01" data-i18n="HomePage.ar_demo_watch">Vezi fără cameră</a>
+            </div>
+            <div class="try__touch">
+              <h3 class="headline" data-i18n="HomePage.ar_demo_touch_title" data-fit="word" style="--word-em: 4.2">Însuflețește magnetul cu camera</h3>
+              <p data-i18n="HomePage.ar_demo_touch_text">Îndreaptă camera spre un suvenir cu cod QR — sau deschide această pagină pe calculator și îndreaptă telefonul spre ecran.</p>
+              <div class="button-row">
+                <a class="button" href="ar.html?show=m01" data-i18n="HomePage.ar_demo_watch">Vezi fără cameră</a>
+                <a class="button button--ghost" href="ar.html" data-i18n="HomePage.ar_demo_open_camera">Deschide camera</a>
+              </div>
+            </div>
+            <div class="try__model-only">
+              <h3 class="headline" data-i18n="HomePage.ar_demo_3d_title" data-fit="word" style="--word-em: 4.2">Rotește suvenirul în 3D</h3>
+              <p data-i18n="HomePage.ar_demo_3d_text">Chiar acest magnet — privește relieful din toate părțile.</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 

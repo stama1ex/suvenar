@@ -1,0 +1,146 @@
+/* Рука показывает на QR-код, рамка его сканирует, под ней появляется ссылка. */
+/* Кончик пальца стоит в точке, куда js/how/overlay.js ставит элемент. */
+.how__hand,
+.how__scan,
+.how__found {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.how__hand {
+  width: 0;
+  height: 0;
+  visibility: hidden;
+}
+
+.how__hand.is-shown {
+  visibility: visible;
+}
+
+.how__hand img {
+  position: absolute;
+  left: -78px;
+  width: 200px;
+  max-width: none;
+  height: 200px;
+  transform-origin: 59% 94%;
+}
+
+.how__hand.is-shown img {
+  animation: how-poke 2s ease-in-out infinite;
+}
+
+@keyframes how-poke {
+  17%,
+  55% {
+    transform: perspective(700px) translateY(5%) rotateX(20deg) rotate(-1.5deg);
+  }
+
+  34%,
+  70% {
+    transform: perspective(700px) translateY(-3%) rotate(0.5deg);
+  }
+}
+
+.how__scan {
+  color: rgb(255 255 255 / 0.95);
+  filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.6)) drop-shadow(0 0 8px rgb(0 0 0 / 0.35));
+  opacity: 0;
+  transition: color 200ms ease;
+}
+
+.how__scan.is-locked {
+  color: #c4b5fd;
+  filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.6)) drop-shadow(0 0 10px #8b5cf6);
+}
+
+.mono .how__scan.is-locked {
+  color: #fafafa;
+  filter: drop-shadow(0 0 10px rgb(255 255 255 / 0.5));
+}
+
+.how__scan i {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24%;
+  height: 24%;
+  border: solid currentcolor;
+  border-width: 4px 0 0 4px;
+  border-top-left-radius: 1rem;
+}
+
+.how__scan i:nth-of-type(2n) {
+  right: 0;
+  left: auto;
+  scale: -1 1;
+}
+
+.how__scan i:nth-of-type(n + 3) {
+  top: auto;
+  bottom: 0;
+  scale: 1 -1;
+}
+
+.how__scan i:nth-of-type(4) {
+  scale: -1 -1;
+}
+
+.how__scan b {
+  position: absolute;
+  top: calc(var(--beam, 0) * 100%);
+  right: 8%;
+  left: 8%;
+  height: 2px;
+  background: currentcolor;
+  box-shadow: 0 0 14px 3px color-mix(in oklch, var(--primary) 80%, transparent);
+  opacity: min(1, var(--beam, 0) * 10, (1 - var(--beam, 0)) * 10);
+}
+
+.how__found p {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 0.6rem;
+  padding: 0.5rem 0.95rem 0.5rem 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: 2rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: #fafafa;
+  background: rgb(22 19 42 / 0.82);
+  opacity: 0;
+  translate: -50% 8px;
+  scale: 0.92;
+  transition: opacity 240ms ease, translate 440ms var(--ease), scale 440ms var(--ease);
+}
+
+.how__found .icon {
+  grid-row: span 2;
+  align-self: center;
+  width: 1rem;
+  height: 1rem;
+  color: #c4b5fd;
+}
+
+.mono .how__found .icon {
+  color: inherit;
+}
+
+.mono .how__found p {
+  background: rgb(10 10 10 / 0.85);
+}
+
+.how__found.is-shown p {
+  opacity: 1;
+  translate: -50% 0;
+  scale: 1;
+}
+
+.how__link {
+  font-size: 0.6875rem;
+  font-weight: 400;
+  opacity: 0.65;
+}

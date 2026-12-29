@@ -1,0 +1,78 @@
+/* Окно каталога с 3D-моделью сувенира. */
+.model-window {
+  max-width: 72rem;
+  height: min(92dvh, 900px);
+  max-height: 92dvh;
+}
+
+.model-window__view {
+  position: relative;
+  flex: 1;
+  min-height: 14rem;
+}
+
+.model-window__title {
+  position: absolute;
+  top: 0;
+  left: 0;
+  max-width: 16rem;
+  padding: 1rem 3rem 1rem 1rem;
+  pointer-events: none;
+}
+
+.model-window__title h2 {
+  font-size: 1.875rem;
+}
+
+.model-window__title p {
+  display: none;
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.model-window__notes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem max(0.75rem, env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  font-size: 0.75rem;
+}
+
+.model-window__notes p {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.model-window__notes .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--primary);
+}
+
+@media (min-width: 768px) {
+  .model-window__title {
+    max-width: 20rem;
+    padding: 1.5rem;
+  }
+
+  .model-window__title h2 {
+    font-size: 2.25rem;
+  }
+
+  .model-window__title p {
+    display: block;
+  }
+
+  .model-window__notes {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 1.5rem;
+    font-size: 0.875rem;
+  }
+
+  .model-window__notes .button {
+    display: none;
+  }
+}

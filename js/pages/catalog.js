@@ -1,6 +1,6 @@
 // Каталог: раздел, группа, поиск и открытый товар живут в адресе, поэтому ссылка повторяет то же самое.
 import { ready } from '../app.js';
-import { SECTIONS, catalogLink } from '../config.js';
+import { MODELS_ENABLED, SECTIONS, catalogLink } from '../config.js';
 import { loadProducts } from '../lib/data.js';
 import { openDialog } from '../lib/dialog.js';
 import { h, icon } from '../lib/dom.js';
@@ -10,6 +10,7 @@ import { setPageInfo } from '../lib/page-info.js';
 import { searchText } from '../lib/search-text.js';
 import { keepKnown, watchItems } from '../lib/store.js';
 import { followPointer, productCell, showQuantities } from '../catalog/product-cell.js';
+import { createModelWindow } from '../catalog/model-window.js';
 import { createProductWindow } from '../catalog/product-window.js';
 import { renderToolbar } from '../catalog/toolbar.js';
 
@@ -35,10 +36,23 @@ function renderHead() {
   setPageInfo({ title: t(`Catalog.${section.type}_title`), description, canonical: `${section.type}/catalog` });
 }
 
-function renderExample({ picture }) {
+/** Сувенир справа от названия раздела. Нажатие открывает его 3D-модель. */
+function renderExample(example) {
+  const picture = h('img', { class: 'catalog-example__picture', src: example.picture, alt: '', width: 600, height: 600 });
+  const grid = document.querySelector('.catalog-head__grid');
   document.querySelector('.catalog-head').classList.add('has-example');
-  document.querySelector('.catalog-head__grid').append(h('div', { class: 'catalog-example' },
-    h('img', { class: 'catalog-example__picture', src: picture, alt: '', width: 600, height: 600 })));
+  if (!MODELS_ENABLED) {
+    grid.append(h('div', { class: 'catalog-example' }, picture));
+    return;
+  }
+  let modelWindow = null;
+  const open = () => {
+    modelWindow ??= createModelWindow(example);
+    openDialog(modelWindow.dialog);
+    modelWindow.start();
+  };
+  grid.append(h('button', { type: 'button', class: 'catalog-example', onclick: open }, picture,
+    h('span', { class: 'button button--ghost' }, icon('cube'), t('ExampleBlock.try_product'))));
 }
 
 /** Крупные ссылки внизу: предыдущий и следующий раздел. */

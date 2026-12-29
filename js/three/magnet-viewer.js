@@ -5,12 +5,14 @@ import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 
 const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
+const PORTRAIT_FIT = 3.9; // запас по ширине, чтобы в узком окне модель не обрезалась
 
 /** Магнит, который крутят мышью или пальцем. Возвращает { setRunning, dispose }. */
-export async function createMagnetViewer(canvas, { model = 'models/m01.glb', zoom = false } = {}) {
+export async function createMagnetViewer(canvas, { model = 'models/m01.glb', scale = 3.2, zoom = false } = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
   renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.debug.checkShaderErrors = false; // иначе видеодрайвер пишет замечания в консоль
 
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
@@ -31,7 +33,7 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', zoo
   scene.environment = studio;
   scene.environmentIntensity = 0.7;
   scene.environmentRotation.set(0.35, -1.1, 0);
-  gltf.scene.scale.setScalar(3.2);
+  gltf.scene.scale.setScalar(scale);
   scene.add(gltf.scene);
 
   const controls = new OrbitControls(camera, canvas);
@@ -45,13 +47,16 @@ export async function createMagnetViewer(canvas, { model = 'models/m01.glb', zoo
     minPolarAngle: Math.PI * 0.3,
     maxPolarAngle: Math.PI * 0.7,
   });
-  canvas.style.touchAction = 'pan-y'; // страница под магнитом должна листаться
+  if (!zoom) canvas.style.touchAction = 'pan-y'; // страница под магнитом должна листаться
 
   const observer = new ResizeObserver(() => {
     const { clientWidth, clientHeight } = canvas;
     if (!clientWidth || !clientHeight) return;
     renderer.setSize(clientWidth, clientHeight, false);
     camera.aspect = clientWidth / clientHeight;
+    const distance = Math.max(5, PORTRAIT_FIT / camera.aspect);
+    camera.position.setLength(distance);
+    controls.maxDistance = Math.max(8, distance + 1);
     camera.updateProjectionMatrix();
   });
   observer.observe(canvas);

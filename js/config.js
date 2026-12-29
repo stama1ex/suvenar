@@ -42,7 +42,7 @@ export const SECTIONS = [
     key: 'plate',
     cover: 'img/plates/plate.webp',
     picture: 'img/plates/plate.webp',
-    example: { picture: 'img/examples/plate.webp', model: 'models/plate.glb' },
+    example: { picture: 'img/examples/plate.webp', model: 'models/plate.glb', scale: 1.35 },
   },
   { type: 'cards', key: 'card', cover: 'img/postcards/postcard.webp', picture: 'img/postcards/postcard.webp' },
   { type: 'keychains', key: 'keychain', cover: 'img/keychains/keychain.webp', picture: 'img/keychains/keychain.webp' },

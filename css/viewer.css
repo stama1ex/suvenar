@@ -1,0 +1,100 @@
+/* Место для 3D-модели: снимок, полоса загрузки, сама модель и сообщение об ошибке. */
+.viewer {
+  position: absolute;
+  inset: 0;
+}
+
+.viewer__picture {
+  position: absolute;
+  inset: 0;
+  width: min(66%, 27rem);
+  height: 100%;
+  margin: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 24px 30px rgb(0 0 0 / 0.5));
+  transition: opacity 500ms ease;
+}
+
+.viewer canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+
+.viewer canvas:active {
+  cursor: grabbing;
+}
+
+.viewer[data-state='ready'] canvas {
+  opacity: 1;
+}
+
+.viewer[data-state='ready'] .viewer__picture {
+  opacity: 0;
+}
+
+.viewer[data-state='loading'] .viewer__picture {
+  filter: blur(3px) saturate(0.6);
+  opacity: 0.35;
+}
+
+.viewer__loading,
+.viewer__failed {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  display: none;
+  width: min(17rem, 80%);
+  padding: 0.9rem 1.1rem;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  background: color-mix(in oklch, var(--card) 92%, transparent);
+  box-shadow: 0 18px 40px -20px rgb(0 0 0 / 0.5);
+  translate: -50% -50%;
+}
+
+.viewer[data-state='loading'] .viewer__loading,
+.viewer[data-state='failed'] .viewer__failed {
+  display: block;
+}
+
+.viewer__failed .icon {
+  display: block;
+  margin: 0 auto 0.5rem;
+}
+
+.viewer__loading i {
+  display: block;
+  height: 3px;
+  margin-top: 0.7rem;
+  border-radius: 3px;
+  overflow: hidden;
+  background: color-mix(in oklch, var(--primary) 18%, transparent);
+}
+
+.viewer__loading i::before {
+  content: '';
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--primary);
+  animation: viewer-loading 1.3s ease-in-out infinite;
+}
+
+@keyframes viewer-loading {
+  from {
+    translate: -100% 0;
+  }
+
+  to {
+    translate: 250% 0;
+  }
+}

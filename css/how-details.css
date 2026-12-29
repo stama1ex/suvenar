@@ -1,0 +1,158 @@
+/* Мелочи над 3D-сценой: снимок на время загрузки, подсказка, плашки загрузки. */
+.how__glow {
+  position: absolute;
+  top: calc(var(--center-y, 50%) - 43vmin);
+  left: calc(var(--center-x, 50%) - 43vmin);
+  width: 86vmin;
+  height: 86vmin;
+  background: radial-gradient(closest-side, color-mix(in oklch, var(--primary) 32%, transparent),
+    color-mix(in oklch, var(--primary) 9%, transparent) 58%, transparent);
+  opacity: 0;
+}
+
+.how__poster {
+  position: absolute;
+  top: 33%;
+  left: 50%;
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+  width: min(64vw, 340px);
+  translate: -50% -50%;
+  transition: opacity 500ms ease, visibility 0s 500ms;
+}
+
+.how__poster img {
+  width: 100%;
+  height: auto;
+}
+
+.is-ready .how__poster {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.how__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid color-mix(in oklch, var(--primary) 18%, var(--border));
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--muted-foreground);
+  background: color-mix(in oklch, var(--background) 86%, transparent);
+  opacity: 0;
+  transition: opacity 240ms ease;
+}
+
+.how__pill::before {
+  content: '';
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 2px solid var(--primary);
+  border-right-color: transparent;
+  border-radius: 50%;
+}
+
+.is-loading .how__poster .how__pill,
+.how__loading.is-shown .how__pill {
+  opacity: 1;
+}
+
+.is-loading .how__poster .how__pill::before,
+.how__loading.is-shown .how__pill::before {
+  animation: how-spin 1s linear infinite;
+}
+
+@keyframes how-spin {
+  to {
+    rotate: 360deg;
+  }
+}
+
+.how__loading {
+  position: absolute;
+  top: calc(var(--center-y, 50%) + var(--half, 0px));
+  left: var(--center-x, 50%);
+  translate: -50% -50%;
+}
+
+/* Стрелка из точек зовёт листать дальше. */
+.how__hint {
+  position: absolute;
+  top: clamp(1.25rem, 4svh, 2.25rem);
+  right: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 1.8vw, 1.75rem);
+  pointer-events: none;
+}
+
+.how__hint i {
+  --dots: radial-gradient(circle, #000 29%, transparent 32%) 50% 0 / 14.3% 12.5%;
+  position: relative;
+  flex: none;
+  width: 3rem;
+  aspect-ratio: 98 / 112;
+  overflow: hidden;
+  background: color-mix(in oklch, var(--primary) 30%, transparent);
+  clip-path: polygon(28.6% 0, 71.4% 0, 71.4% 50%, 100% 50%, 100% 62.5%, 57.1% 100%, 42.9% 100%, 0 62.5%, 0 50%, 28.6% 50%);
+  -webkit-mask: var(--dots);
+  mask: var(--dots);
+}
+
+.how__hint i::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, var(--primary) 62%, var(--foreground) 82%, transparent);
+  animation: how-hint 1.9s cubic-bezier(0.45, 0, 0.4, 1) infinite;
+}
+
+@keyframes how-hint {
+  from {
+    translate: 0 -100%;
+  }
+
+  to {
+    translate: 0 100%;
+  }
+}
+
+.how__hint span {
+  font-size: clamp(2rem, 4.2vw, 4.75rem);
+  line-height: 0.88;
+}
+
+@media (min-width: 1024px) {
+  .how__poster {
+    top: 40%;
+    width: min(40vw, 400px);
+  }
+
+  [data-step='2'] .how__poster {
+    top: 50%;
+    left: 71%;
+  }
+
+  [data-step='3'] .how__poster {
+    top: 50%;
+    left: 29%;
+  }
+
+  .how__hint {
+    top: clamp(1.75rem, 8svh, 5.5rem);
+  }
+
+  .how__hint i {
+    width: clamp(3.5rem, 8vw, 9rem);
+  }
+
+  .how__hint span {
+    max-width: 4.1em;
+  }
+}

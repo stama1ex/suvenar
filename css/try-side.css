@@ -1,0 +1,191 @@
+/* Правая половина «Попробуйте» и подсказка, что магнит можно тянуть. */
+.try__side {
+  display: grid;
+  align-content: center;
+}
+
+.try__side > div {
+  display: grid;
+  gap: 2rem;
+  justify-items: start;
+}
+
+.try__side h3 {
+  font-size: min(clamp(2.75rem, 4.6vw, 5rem), calc(var(--col) / var(--word-em)));
+}
+
+.try__side p {
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+}
+
+.try__side > .try__desktop {
+  display: none;
+}
+
+.try__scan {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.try__code {
+  display: grid;
+  flex: none;
+  gap: 0.6rem;
+  width: 11.5rem;
+  font-size: 0.8125rem;
+  text-align: center;
+  color: var(--muted-foreground);
+  overflow-wrap: anywhere;
+}
+
+.try__code img {
+  width: 100%;
+  height: auto;
+  padding: 0.35rem;
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.try__scan ol {
+  flex: 1;
+  counter-reset: step;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+}
+
+.try__scan li {
+  position: relative;
+  padding: 0.85rem 0 0.85rem 2rem;
+  counter-increment: step;
+}
+
+.try__scan li:first-child {
+  padding-top: 0;
+}
+
+.try__scan li + li {
+  border-top: 1px solid color-mix(in oklch, var(--foreground) 14%, transparent);
+}
+
+.try__scan li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  font-family: var(--font-poster);
+  font-size: 1.75rem;
+  font-weight: 900;
+  line-height: 0.86;
+  color: var(--primary);
+}
+
+.try__show {
+  display: none;
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-underline-offset: 3px;
+}
+
+.try__show:hover {
+  text-decoration: underline;
+}
+
+.is-model .try__show {
+  display: block;
+}
+
+.try__nudge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  place-items: center;
+  width: 11rem;
+  height: 6.5rem;
+  border-radius: 4rem;
+  color: #f4f2ff;
+  background: rgb(12 11 26 / 0.78);
+  opacity: 0;
+  translate: -50% -30%;
+  scale: 0.92;
+  transition: opacity 400ms ease, scale 600ms var(--ease);
+  pointer-events: none;
+}
+
+.try__nudge.is-shown {
+  opacity: 1;
+  scale: 1;
+}
+
+.try__nudge > svg {
+  position: absolute;
+  top: 1.2rem;
+  width: 8.75rem;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.75;
+}
+
+.try__nudge path:first-child:nth-last-child(2) {
+  stroke-dasharray: 4 5;
+}
+
+.try__nudge i {
+  margin-top: -0.4rem;
+}
+
+.try__nudge i svg {
+  width: 1.75rem;
+  height: 1.75rem;
+  fill: currentcolor;
+  stroke: #16132a;
+  stroke-width: 1.5;
+}
+
+.try__nudge.is-shown i {
+  animation: try-drag 2.4s ease-in-out 0.6s infinite;
+}
+
+@keyframes try-drag {
+  32% {
+    translate: 30px -6px;
+  }
+
+  62% {
+    translate: -30px -6px;
+  }
+
+  82%,
+  100% {
+    translate: 0 0;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .try .button-row .button {
+    width: 100%;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (min-width: 768px) {
+  .try__side > .try__desktop {
+    display: grid;
+  }
+
+  .try__side > .try__touch {
+    display: none;
+  }
+}
+
+@media (min-width: 1280px) {
+  .try__scan {
+    flex-direction: row;
+  }
+}

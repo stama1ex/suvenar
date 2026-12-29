@@ -1,0 +1,224 @@
+/* Каталог: шапка раздела, липкая панель, сообщения, переход к соседним разделам. */
+
+.catalog-head {
+  position: relative;
+  overflow-x: clip;
+}
+
+.catalog-head__grid {
+  display: grid;
+  gap: 1.25rem;
+  padding-block: 1.75rem 2rem;
+}
+
+/* 0.36em — место для маленького числа моделей рядом со словом. */
+.catalog-head__title {
+  padding-top: 0.06em;
+  font-size: min(34vw, calc(var(--col) / (var(--word-em) + 0.36)));
+  line-height: 0.72;
+  white-space: nowrap;
+}
+
+.catalog-head__count {
+  display: inline-block;
+  margin-left: 0.18em;
+  font-size: 0.27em;
+  line-height: 0.72;
+  vertical-align: top;
+  color: var(--primary);
+}
+
+.catalog-head__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+  max-width: 34rem;
+  font-size: 1.0625rem;
+  text-wrap: pretty;
+}
+
+@media (min-width: 1024px) {
+  .catalog-head__grid {
+    gap: 2.25rem;
+    padding-block: clamp(2.75rem, 5vw, 5rem) clamp(2.25rem, 3.5vw, 3.5rem);
+  }
+
+  .catalog-head__title {
+    font-size: min(clamp(9rem, 19vw, 19rem), calc(var(--col) / (var(--word-em) + 0.36)));
+  }
+}
+
+.catalog-toolbar {
+  position: sticky;
+  z-index: 5;
+  top: var(--header-height);
+  min-height: 3rem;
+  border-block: 1px solid var(--border);
+  background: var(--background);
+}
+
+.catalog-tabs__frame {
+  position: relative;
+  min-width: 0;
+}
+
+.catalog-tabs {
+  --fade-left: #000;
+  --fade-right: #000;
+  position: relative;
+  display: flex;
+  gap: clamp(1.25rem, 2.2vw, 2.25rem);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.has-left .catalog-tabs {
+  --fade-left: transparent;
+}
+
+.has-right .catalog-tabs {
+  --fade-right: transparent;
+}
+
+.has-left .catalog-tabs,
+.has-right .catalog-tabs {
+  -webkit-mask-image: linear-gradient(90deg, var(--fade-left), #000 56px, #000 calc(100% - 56px), var(--fade-right));
+  mask-image: linear-gradient(90deg, var(--fade-left), #000 56px, #000 calc(100% - 56px), var(--fade-right));
+}
+
+.catalog-tabs__arrow {
+  position: absolute;
+  z-index: 1;
+  top: calc(50% - 1rem);
+  display: none;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  background: var(--background);
+}
+
+.catalog-tabs__arrow--left {
+  left: -0.5rem;
+}
+
+.catalog-tabs__arrow--right {
+  right: 0;
+}
+
+@media (hover: hover) {
+  .has-left .catalog-tabs__arrow--left,
+  .has-right .catalog-tabs__arrow--right {
+    display: grid;
+  }
+}
+
+.catalog-tab {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: baseline;
+  gap: 0.35rem;
+  min-height: 3rem;
+  padding: 0.85rem 0 0.7rem;
+  font-family: var(--font-poster);
+  font-size: 1.5rem;
+  font-weight: 900;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+  transition: color 200ms ease;
+}
+
+.catalog-tab:focus-visible {
+  outline-offset: -2px;
+}
+
+.catalog-tab::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: 3px;
+  background: var(--primary);
+  scale: 0 1;
+  transform-origin: 0 50%;
+  transition: scale 320ms var(--ease);
+}
+
+.catalog-tab:hover,
+.catalog-tab[aria-pressed='true'] {
+  color: var(--foreground);
+}
+
+.catalog-tab[aria-pressed='true']::after {
+  scale: 1;
+}
+
+.catalog-tab__count {
+  align-self: flex-start;
+  font-size: 0.6em;
+  line-height: 1.1;
+  color: var(--primary);
+}
+
+.catalog-search {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border-top: 1px solid var(--border);
+}
+
+.catalog-search:focus-within {
+  box-shadow: inset 0 -2px 0 var(--primary);
+}
+
+.catalog-search .icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--muted-foreground);
+}
+
+/* 16px на телефоне: при меньшем размере iPhone приближает страницу. */
+.catalog-search__input {
+  flex: 1;
+  min-width: 0;
+  height: 2.75rem;
+  border: 0;
+  font-size: 1rem;
+  background: none;
+  outline: none;
+}
+
+.catalog-search__input::placeholder {
+  color: var(--muted-foreground);
+}
+
+@media (min-width: 768px) {
+  .catalog-toolbar__row {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .catalog-tabs__frame {
+    flex: 1;
+  }
+
+  .catalog-tab {
+    min-height: 3.75rem;
+    padding-block: 1.15rem 1rem;
+    font-size: 1.75rem;
+  }
+
+  .catalog-search {
+    width: 19rem;
+    padding-left: 1.25rem;
+    border-top: 0;
+    border-left: 1px solid var(--border);
+  }
+
+  .catalog-search__input {
+    height: 100%;
+    font-size: 0.875rem;
+  }
+}

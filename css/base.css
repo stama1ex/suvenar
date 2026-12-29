@@ -21,7 +21,7 @@ html:has(dialog[open]) {
   scrollbar-gutter: stable;
 }
 
-/* Страница ждёт перевода, иначе на миг мелькнул бы румынский текст. */
+/* Страница ждёт текстов, иначе на миг мелькнуло бы не то содержимое. */
 html.is-translating body {
   visibility: hidden;
 }
@@ -133,6 +133,7 @@ iframe {
 .icon {
   width: 1.25rem;
   height: 1.25rem;
+  stroke-width: 1.8;
   flex-shrink: 0;
 }
 

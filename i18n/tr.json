@@ -755,6 +755,23 @@
         "keywords": "Suvenar, sayfa bulunamadı"
       }
     },
-    "lost_catalog": "Kataloğu aç"
+    "lost_catalog": "Kataloğu aç",
+    "catalog": {
+      "groups": "Koleksiyonlar",
+      "loading": "Hediyelikler yükleniyor…",
+      "empty": "Hiçbir şey bulunamadı. Başka bir kelime veya ürün kodu deneyin, örneğin M01.",
+      "reset": "Aramayı temizle",
+      "error": "Katalog yüklenemedi. İnternet bağlantınızı kontrol edip tekrar deneyin.",
+      "retry": "Tekrar dene"
+    },
+    "product": {
+      "add": "Listeye ekle",
+      "add_more": "Daha ekle",
+      "in_list": "Listede: {qty}",
+      "open_list": "Listeyi aç",
+      "partner_text": "Başvurunuzu gönderin, ürünleri ve toptan fiyatları konuşalım.",
+      "missing_title": "Hediyelik bulunamadı",
+      "missing_text": "Bağlantı eskimiş ya da ürün kodu hatalı olabilir. Tüm modeller katalogda."
+    }
   }
 }

@@ -753,6 +753,23 @@
         "keywords": "Suvenar, page not found"
       }
     },
-    "lost_catalog": "Open the catalogue"
+    "lost_catalog": "Open the catalogue",
+    "catalog": {
+      "groups": "Collections",
+      "loading": "Loading souvenirs…",
+      "empty": "Nothing found. Try another word or an article number, for example M01.",
+      "reset": "Clear search",
+      "error": "The catalogue did not load. Check your connection and try again.",
+      "retry": "Try again"
+    },
+    "product": {
+      "add": "Add to list",
+      "add_more": "Add more",
+      "in_list": "In your list: {qty}",
+      "open_list": "Open the list",
+      "partner_text": "Send a request and we will discuss the range and wholesale prices.",
+      "missing_title": "Souvenir not found",
+      "missing_text": "The link may be outdated or the article number has a typo. All models are in the catalogue."
+    }
   }
 }

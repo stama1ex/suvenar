@@ -29,10 +29,23 @@ export const LANGUAGES = {
   tr: 'Türkçe',
 };
 
-// Разделы каталога. key — название раздела в переводах, picture — фото для меню.
+// Разделы каталога. key — название раздела в переводах, picture — фото для меню,
+// example — сувенир в шапке каталога, который можно осмотреть в 3D.
 export const SECTIONS = [
-  { type: 'magnets', key: 'magnet', cover: 'img/magnets/magnet.webp', picture: 'img/examples/m01-front.webp' },
-  { type: 'plates', key: 'plate', cover: 'img/plates/plate.webp', picture: 'img/plates/plate.webp' },
+  {
+    type: 'magnets',
+    key: 'magnet',
+    cover: 'img/magnets/magnet.webp',
+    picture: 'img/examples/m01-front.webp',
+    example: { picture: 'img/examples/magnet.webp', model: 'models/m01.glb' },
+  },
+  {
+    type: 'plates',
+    key: 'plate',
+    cover: 'img/plates/plate.webp',
+    picture: 'img/plates/plate.webp',
+    example: { picture: 'img/examples/plate.webp', model: 'models/plate.glb' },
+  },
   { type: 'cards', key: 'card', cover: 'img/postcards/postcard.webp', picture: 'img/postcards/postcard.webp' },
   { type: 'keychains', key: 'keychain', cover: 'img/keychains/keychain.webp', picture: 'img/keychains/keychain.webp' },
   { type: 'statues', key: 'statue', cover: 'img/statues/statue.webp', picture: 'img/statues/statue.webp' },

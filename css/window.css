@@ -1,0 +1,228 @@
+/* Окно по центру экрана и окно товара в каталоге. */
+
+.window {
+  width: calc(100% - 2rem);
+  max-height: 90dvh;
+  border: 1px solid color-mix(in oklch, var(--primary) 45%, var(--border));
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-panel);
+  opacity: 0;
+  scale: 0.95;
+  transition: opacity 200ms ease, scale 200ms ease, translate 200ms ease;
+}
+
+.window.is-open {
+  opacity: 1;
+  scale: 1;
+}
+
+.window[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.window:focus-visible {
+  outline: none;
+}
+
+.product-window {
+  max-width: 32rem;
+}
+
+.product-window__grid {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.product-window__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding-right: 2.5rem;
+}
+
+.product-window__number {
+  display: block;
+  font-size: 3.5rem;
+  line-height: 0.8;
+}
+
+.product-window__name {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+.product-window__head .muted,
+.product-window__head .text-link {
+  font-size: 0.875rem;
+}
+
+.product-window__art {
+  min-width: 0;
+  height: min(16rem, 34dvh);
+}
+
+.product-window__tilt,
+.product-window__photo {
+  width: 100%;
+  height: 100%;
+}
+
+.product-window__photo {
+  object-fit: contain;
+  background: center / contain no-repeat;
+  transition: transform 300ms ease-out;
+}
+
+.product-window__body {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.product-window__block {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.product-window__block h3 {
+  font-weight: 700;
+}
+
+.product-window__block .add-to-list {
+  width: 100%;
+}
+
+@media (max-width: 639.98px) {
+  .product-window__hint {
+    display: none;
+  }
+}
+
+@media (min-width: 640px) {
+  .product-window__art {
+    height: min(20rem, 40dvh);
+  }
+}
+
+@media (min-width: 768px) {
+  .product-window {
+    max-width: 64rem;
+  }
+
+  .product-window__grid {
+    grid-template: 'art head' auto 'art body' 1fr / minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: 1.75rem 2.5rem;
+    padding: 2rem;
+  }
+
+  .product-window__head {
+    grid-area: head;
+    padding-right: 1rem;
+  }
+
+  .product-window__number {
+    font-size: clamp(5rem, 9vw, 7.5rem);
+  }
+
+  .product-window__name {
+    font-size: 1.25rem;
+  }
+
+  .product-window__art {
+    grid-area: art;
+    align-self: center;
+    height: min(26rem, 70dvh);
+  }
+
+  .product-window__body {
+    grid-area: body;
+    justify-content: flex-end;
+    gap: 1.25rem;
+  }
+
+  .product-window__block {
+    padding-top: 1.25rem;
+  }
+}
+
+/* Брелок: нажатие переворачивает его на другую сторону. */
+.flip {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.75rem;
+  perspective: 2000px;
+}
+
+.flip__turn {
+  position: relative;
+  display: block;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform 620ms cubic-bezier(0.2, 0.8, 0.25, 1);
+}
+
+.flip.is-flipped .flip__turn {
+  transform: rotateY(180deg);
+}
+
+.flip__side {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.flip__side--back {
+  transform: rotateY(180deg);
+}
+
+.flip-thumbs {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.flip-thumb {
+  display: grid;
+  justify-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  font-size: 0.75rem;
+  line-height: 1;
+  color: var(--muted-foreground);
+  transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease;
+}
+
+.flip-thumb img {
+  width: 4rem;
+  height: 4rem;
+  object-fit: contain;
+}
+
+.flip-thumb:hover {
+  color: var(--foreground);
+}
+
+.flip-thumb[aria-pressed='true'] {
+  border-color: var(--primary);
+  color: var(--foreground);
+  background: color-mix(in oklch, var(--primary) 8%, transparent);
+}

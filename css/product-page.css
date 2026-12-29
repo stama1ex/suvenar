@@ -1,0 +1,237 @@
+/* Страница товара: артикул плакатом, сувенир поверх его края. */
+
+main:empty {
+  min-height: 100svh;
+}
+
+.product-top {
+  position: relative;
+  overflow-x: clip;
+}
+
+.product-top > .container {
+  padding-block: 1.25rem 4rem;
+}
+
+.breadcrumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.breadcrumbs li + li::before {
+  content: '/';
+  margin-inline: 0.5rem;
+}
+
+.breadcrumbs a:hover {
+  color: var(--primary);
+}
+
+.breadcrumbs [aria-current] {
+  font-weight: 500;
+  color: var(--foreground);
+}
+
+/* Переменные задают движение при прокрутке: артикул уходит в сторону, сувенир приподнимается. */
+.product-hero {
+  --letters-from: 0 24%;
+  --letters: 0, 46%;
+  --lift: 0rem;
+  --cast: 0, 5%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  padding-top: 1.25rem;
+}
+
+.product-hero__number {
+  font-size: min(calc(var(--col) / var(--word-em)), 46svh);
+  line-height: 0.72;
+  white-space: nowrap;
+  color: var(--primary);
+}
+
+.product-hero__art {
+  position: relative;
+  z-index: 1;
+  aspect-ratio: 1;
+  width: min(100%, 78svh);
+  margin: -14vw auto 0;
+}
+
+.product-hero__art img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-hero__photo {
+  position: relative;
+}
+
+.product-hero__shadow {
+  position: absolute;
+  top: 2.5%;
+  left: -1.5%;
+  filter: brightness(0) blur(1.1rem);
+  opacity: 0.5;
+}
+
+.product-hero__copy {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.product-hero__name {
+  font-size: min(clamp(3rem, 5.4vw, 5.75rem), calc(100cqw / var(--word-em)));
+}
+
+.product-hero__kind {
+  margin-top: -0.75rem;
+  font-size: 1.125rem;
+}
+
+.product-hero__alive {
+  max-width: 34rem;
+  font-size: clamp(1.125rem, 1.4vw, 1.25rem);
+  text-wrap: pretty;
+}
+
+.product-hero .add-to-list {
+  width: min(100%, 30rem);
+}
+
+.product-hero__partner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.8rem;
+  width: min(100%, 36rem);
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.product-hero__partner strong {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.product-related {
+  padding-block: clamp(3rem, 6vw, 6rem) clamp(4rem, 7vw, 7rem);
+}
+
+.product-related__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: clamp(2rem, 3vw, 2.5rem);
+}
+
+.product-related__head .headline {
+  font-size: min(clamp(2.75rem, 6vw, 6.5rem), calc(var(--col) / var(--word-em)));
+}
+
+@media (max-width: 639.98px) {
+  .product-hero .button-row,
+  .product-hero .button-row .button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-top > .container {
+    padding-block: 2rem 6rem;
+  }
+
+  .product-hero {
+    --letters-from: 9% 0;
+    --letters: 14%, 10%;
+    --lift: -4.5rem;
+    --cast: -3%, 10%;
+    grid-template: 'number art' auto 'copy art' 1fr / minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 2rem;
+    padding-top: 2.5rem;
+  }
+
+  .product-hero__number {
+    grid-area: number;
+    font-size: min(calc(min(52vw, 47rem) / var(--word-em)), 58svh, 34rem);
+  }
+
+  .product-hero__art {
+    grid-area: art;
+    align-self: start;
+    width: min(112%, 82svh);
+    margin: 0 0 0 -8%;
+  }
+
+  .product-hero__copy {
+    grid-area: copy;
+    margin-top: 2.75rem;
+  }
+}
+
+@keyframes number-in {
+  from {
+    translate: var(--letters-from);
+  }
+}
+
+@keyframes souvenir-in {
+  from {
+    scale: 0.93;
+  }
+}
+
+@keyframes number-away {
+  to {
+    transform: translate(var(--letters));
+  }
+}
+
+@keyframes souvenir-lift {
+  to {
+    transform: translateY(var(--lift));
+  }
+}
+
+@keyframes shadow-away {
+  to {
+    transform: translate(var(--cast));
+  }
+}
+
+.product-hero__number {
+  animation: number-in 1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+.product-hero__art {
+  animation: souvenir-in 1s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+}
+
+@supports (animation-timeline: scroll()) {
+  .product-hero__number,
+  .product-hero__art {
+    animation-name: number-in, number-away;
+    animation-duration: 1s, auto;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1), linear;
+    animation-fill-mode: backwards, both;
+    animation-timeline: auto, scroll(root block);
+    animation-range: normal, 0 90svh;
+  }
+
+  .product-hero__art {
+    animation-name: souvenir-in, souvenir-lift;
+  }
+
+  .product-hero__shadow {
+    animation: shadow-away linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 90svh;
+  }
+}

@@ -1,0 +1,214 @@
+/* Сетка сувениров с общими тонкими линиями: каталог и «Ещё из коллекции». */
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  padding: 1px;
+  overflow: clip;
+}
+
+@media (min-width: 640px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  .product-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+/* На телефоне сетка идёт от края до края. */
+@media (max-width: 767.98px) {
+  .product-grid-frame {
+    padding-inline: 0;
+  }
+}
+
+/* Новая группа въезжает с той стороны, где она стоит в панели. */
+@keyframes grid-in {
+  from {
+    opacity: 0;
+    translate: var(--from) 0;
+  }
+}
+
+.product-grid--forward,
+.product-grid--back {
+  --from: -24px;
+  animation: grid-in 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.product-grid--back {
+  --from: 24px;
+}
+
+.product-cell {
+  --side: 0.9rem;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  outline: 1px solid var(--border);
+}
+
+.product-cell__link {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+}
+
+.product-cell__link:focus-visible {
+  outline-offset: -4px;
+}
+
+.product-cell__number {
+  padding: 0.8rem var(--side) 0;
+  font-family: var(--font-poster);
+  font-size: clamp(1.75rem, 2.4vw, 2.5rem);
+  font-weight: 900;
+  line-height: 0.8;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  transition: color 200ms ease;
+}
+
+.product-cell__quantity {
+  position: absolute;
+  z-index: 2;
+  top: 0.7rem;
+  right: 0.7rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: 0.3rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.product-cell__quantity[hidden] {
+  display: none;
+}
+
+.product-cell__quantity .icon {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.product-cell__art {
+  position: relative;
+  aspect-ratio: 1;
+  margin: 0.35rem var(--side) 0;
+}
+
+.product-cell__photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: scale 420ms var(--ease), rotate 420ms var(--ease);
+}
+
+.product-cell__name {
+  display: -webkit-box;
+  margin: 0.7rem var(--side) 1rem;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+@media (min-width: 1024px) {
+  .product-cell {
+    --side: 1.15rem;
+  }
+
+  .product-cell__number {
+    padding-top: 1.1rem;
+  }
+
+  .product-cell__art {
+    margin-top: 0.5rem;
+  }
+
+  .product-cell__name {
+    margin-block: 0.9rem 1.25rem;
+    font-size: 1rem;
+  }
+}
+
+.product-cell.is-listed {
+  background: color-mix(in oklch, var(--primary) 9%, transparent);
+  box-shadow: inset 0 0 0 2px var(--primary);
+}
+
+.product-cell:active .product-cell__photo {
+  scale: 0.96;
+}
+
+/* Обе стороны брелока. */
+.product-sides img {
+  position: absolute;
+  object-fit: contain;
+  clip-path: circle(50%);
+  transition: scale 260ms var(--ease);
+}
+
+.product-sides__back {
+  top: 6.25%;
+  left: 48.83%;
+  width: 47.5%;
+  height: 47.5%;
+}
+
+.product-sides__front {
+  top: 26.5%;
+  left: 7.92%;
+  width: 66.67%;
+  height: 66.67%;
+}
+
+/* Пятно света за мышью: координаты ставит js/catalog/product-cell.js. */
+@media (hover: hover) {
+  .product-cell::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(240px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      color-mix(in oklch, var(--primary) 22%, transparent), transparent 70%);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 250ms ease-out;
+  }
+
+  .product-cell:hover::after {
+    opacity: 1;
+  }
+
+  .product-cell:hover .product-cell__number {
+    color: var(--primary);
+  }
+
+  .product-cell:hover .product-cell__photo {
+    scale: 1.07;
+    rotate: -2.5deg;
+  }
+
+  .product-cell:hover .product-sides__front {
+    scale: 1.06;
+  }
+}

@@ -753,6 +753,23 @@
         "keywords": "Suvenar, pagină negăsită"
       }
     },
-    "lost_catalog": "Deschide catalogul"
+    "lost_catalog": "Deschide catalogul",
+    "catalog": {
+      "groups": "Colecții",
+      "loading": "Se încarcă suvenirurile…",
+      "empty": "Nu am găsit niciun suvenir. Încercați alt cuvânt sau articol, de exemplu M01.",
+      "reset": "Ștergeți căutarea",
+      "error": "Catalogul nu s-a încărcat. Verificați internetul și încercați din nou.",
+      "retry": "Încercați din nou"
+    },
+    "product": {
+      "add": "Adăugați în listă",
+      "add_more": "Mai adăugați",
+      "in_list": "În listă: {qty}",
+      "open_list": "Deschideți lista",
+      "partner_text": "Trimiteți o cerere și discutăm sortimentul și prețurile en-gros.",
+      "missing_title": "Nu am găsit suvenirul",
+      "missing_text": "Poate linkul e vechi sau articolul are o greșeală. Toate modelele sunt în catalog."
+    }
   }
 }

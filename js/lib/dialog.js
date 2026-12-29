@@ -11,6 +11,7 @@ export function openDialog(dialog, { address = location.href, keepHistory = fals
   if (dialog.open) return;
   if (!keepHistory) history.pushState({ dialog: true }, '', address);
   dialog.showModal();
+  if (dialog.hasAttribute('autofocus')) dialog.focus(); // фокус на само окно, а не на первую ссылку
   dialog.getBoundingClientRect(); // браузер запоминает начальное положение, иначе не будет движения
   dialog.classList.add('is-open');
 }

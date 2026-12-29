@@ -18,7 +18,8 @@
   const asked = new URLSearchParams(location.search).get('lang');
   const lang = [asked, read('lang'), 'ro'].find((code) => languages.includes(code));
   root.lang = lang;
-  if (lang !== 'ro') {
+  // Каталог и товар зависят от адреса, поэтому готовая румынская разметка подходит не всегда.
+  if (lang !== 'ro' || /[?&](type|id)=/.test(location.search)) {
     root.classList.add('is-translating');
     setTimeout(() => root.classList.remove('is-translating'), 4000); // если перевод так и не пришёл
   }

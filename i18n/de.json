@@ -755,6 +755,23 @@
         "keywords": "Suvenar, Seite nicht gefunden"
       }
     },
-    "lost_catalog": "Katalog öffnen"
+    "lost_catalog": "Katalog öffnen",
+    "catalog": {
+      "groups": "Kollektionen",
+      "loading": "Souvenirs werden geladen…",
+      "empty": "Nichts gefunden. Versuchen Sie ein anderes Wort oder eine Artikelnummer, zum Beispiel M01.",
+      "reset": "Suche zurücksetzen",
+      "error": "Der Katalog wurde nicht geladen. Prüfen Sie die Verbindung und versuchen Sie es erneut.",
+      "retry": "Erneut versuchen"
+    },
+    "product": {
+      "add": "Auf die Liste",
+      "add_more": "Mehr hinzufügen",
+      "in_list": "Auf der Liste: {qty}",
+      "open_list": "Liste öffnen",
+      "partner_text": "Senden Sie eine Anfrage, und wir besprechen Sortiment und Großhandelspreise.",
+      "missing_title": "Souvenir nicht gefunden",
+      "missing_text": "Vielleicht ist der Link veraltet oder die Artikelnummer falsch. Alle Modelle finden Sie im Katalog."
+    }
   }
 }

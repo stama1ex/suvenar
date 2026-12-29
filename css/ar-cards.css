@@ -19,6 +19,10 @@
   margin-block: 2rem;
 }
 
+.ar-set__other {
+  margin-bottom: 1rem;
+}
+
 .ar-card {
   display: flex;
   flex-direction: column;

@@ -557,6 +557,7 @@
       "camera_note": "The camera works only on your device: the picture is not sent anywhere.",
       "set_title": "Ten souvenirs that come alive",
       "set_text": "No souvenir at hand? Pick one here and watch it without a camera.",
+      "other_text": "Have another Suvenar souvenir with a QR code? Point your phone's regular camera at the code.",
       "plain_text": "The AR camera is not available on this device. Tap a souvenir and see it come alive.",
       "kind_video": "Video",
       "kind_model": "3D scene",

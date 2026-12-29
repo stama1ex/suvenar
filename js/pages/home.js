@@ -4,6 +4,7 @@ import { loadCounts, loadProducts } from '../lib/data.js';
 import { h } from '../lib/dom.js';
 import { emValue, lineEm, twoLinesEm, wordEm } from '../lib/headline.js';
 import { formatNumber, t } from '../lib/i18n.js';
+import { startArDemo } from '../home/ar-demo.js';
 import { startHero } from '../home/hero.js';
 import { startHow } from '../home/how.js';
 import { startInstall } from '../home/install.js';
@@ -19,6 +20,7 @@ showCameraLink();
 startHero(document.querySelector('.hero'));
 startHow(document.querySelector('#how'));
 startTry(document.querySelector('#try'));
+startArDemo(document.querySelectorAll('a[href="ar.html?show=m01"]'));
 startInstall(document.querySelector('#install'));
 // Части страницы независимы: если одна не загрузилась, остальные работают.
 for (const part of [renderNumbers(), startShowcase(document.querySelector('.make__core')), renderShops()]) {

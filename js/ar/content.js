@@ -2,20 +2,41 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { asset } from './engine.js';
 
-/** Собирает содержимое сувенира: { group, play, pause, update, dispose }. */
-export async function buildContent(item, print) {
+/** Свет для моделей. Один и тот же с камерой и без неё, чтобы сувенир выглядел одинаково. */
+export function addLight(scene) {
+  const sky = new THREE.HemisphereLight(0xffffff, 0xbbc4d4, 2.3);
+  const key = new THREE.DirectionalLight(0xffffff, 3);
+  key.position.set(0.6, 1.2, 1.4);
+  const fill = new THREE.DirectionalLight(0xffffff, 1.2);
+  fill.position.set(-0.8, -0.4, 0.9);
+  scene.add(sky, key, fill);
+}
+
+/**
+ * Собирает содержимое сувенира: { group, play, pause, restart, update, dispose, time, ended }.
+ * onProgress получает долю загруженной модели от 0 до 1.
+ */
+export async function buildContent(item, print, onProgress = () => {}) {
   const group = new THREE.Group();
   const parts = await Promise.all([
     item.video && buildVideo(item, print, group),
-    item.model && buildModel(item, print, group),
+    item.model && buildModel(item, print, group, onProgress),
   ]);
   const active = parts.filter(Boolean);
+  const story = active.at(-1); // время и конец рассказа берём у модели, если она есть
   return {
     group,
     play: () => active.forEach((part) => part.play()),
     pause: () => active.forEach((part) => part.pause()),
+    restart: () => active.forEach((part) => part.restart()),
     update: (delta) => active.forEach((part) => part.update(delta)),
     dispose: () => active.forEach((part) => part.dispose()),
+    get time() {
+      return story.time();
+    },
+    get ended() {
+      return story.ended();
+    },
   };
 }
 
@@ -48,6 +69,11 @@ async function buildVideo(item, print, group) {
   return {
     play: () => video.play().catch(() => {}),
     pause: () => video.pause(),
+    restart() {
+      video.currentTime = 0;
+    },
+    time: () => video.currentTime,
+    ended: () => video.ended,
     update() {},
     dispose() {
       video.pause();
@@ -84,8 +110,10 @@ async function silhouette(src) {
   return texture;
 }
 
-async function buildModel(item, print, group) {
-  const gltf = await new GLTFLoader().loadAsync(asset(item.model));
+async function buildModel(item, print, group, onProgress) {
+  const gltf = await new GLTFLoader().loadAsync(asset(item.model), ({ loaded, total }) => {
+    if (total) onProgress(loaded / total);
+  });
   const model = gltf.scene;
   model.traverse((node) => {
     if (node.isMesh) node.frustumCulled = false; // коробка скелетной модели врёт, части пропадали бы
@@ -140,6 +168,12 @@ async function buildModel(item, print, group) {
     pause() {
       playing = false;
     },
+    restart() {
+      action?.reset().play();
+      playing = true;
+    },
+    time: () => action?.time ?? 0,
+    ended: () => Boolean(action) && !item.loop && action.time >= clip.duration,
     update(delta) {
       if (playing) mixer?.update(delta);
     },

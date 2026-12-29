@@ -1,13 +1,19 @@
-let answer = null;
+const answers = new Map();
 
 /** Есть ли у браузера видеокарта для 3D. Программная отрисовка не годится: будут рывки. */
-export function hasWebGL() {
-  if (answer === null) {
+export const hasWebGL = () => check({ failIfMajorPerformanceCaveat: true });
+
+/** Для AR, который человек открыл сам, годится и медленная отрисовка: рывки лучше отказа. */
+export const hasAnyWebGL = () => check({ failIfMajorPerformanceCaveat: false });
+
+function check(options) {
+  const key = options.failIfMajorPerformanceCaveat;
+  if (!answers.has(key)) {
     const canvas = document.createElement('canvas');
-    answer = canvas.getContext('webgl2', { failIfMajorPerformanceCaveat: true }) !== null;
+    answers.set(key, canvas.getContext('webgl2', options) !== null);
     freeCanvas(canvas);
   }
-  return answer;
+  return answers.get(key);
 }
 
 /** Сразу отдаёт память видеокарты: браузер держит не больше шестнадцати таких холстов. */

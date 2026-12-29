@@ -1,15 +1,17 @@
 import * as THREE from 'three';
 import { loadEngine, loadTargets } from './engine.js';
-import { buildContent } from './content.js';
+import { addLight, buildContent } from './content.js';
 
 const KEEP_LOADED = 2; // сколько собранных сувениров держим в памяти телефона
 
 /**
  * Запускает камеру и распознавание. onEvent получает:
- * camera (requesting | hasStream | hasVideo | failed), started, found, loading, shown, lost, error.
+ * camera (requesting | hasStream | hasVideo | failed), started, found, loading, progress, shown, lost,
+ * rendered (кадр только что нарисован), error.
  */
 export async function startStage({ canvas, items, onEvent }) {
   const [XR8, targets] = await Promise.all([loadEngine(), loadTargets(items)]);
+  if (targets.length === 0) throw new Error('Ни одна метка не загрузилась');
   const slots = new Map(targets.map(({ item, layout }) => [item.id, { item, layout, anchor: new THREE.Group(), content: null }]));
   let recent = [];
   const clock = new THREE.Clock();
@@ -40,7 +42,9 @@ export async function startStage({ canvas, items, onEvent }) {
     if (!slot.content) {
       onEvent('loading', slot.item);
       try {
-        slot.loading ??= buildContent(slot.item, slot.layout);
+        slot.loading ??= buildContent(slot.item, slot.layout, (part) => {
+          if (active === slot) onEvent('progress', part);
+        });
         const content = await slot.loading;
         if (!slot.content) {
           slot.content = content;
@@ -57,7 +61,7 @@ export async function startStage({ canvas, items, onEvent }) {
     if (active !== slot) return; // пока грузилось, навели на другой
     slot.anchor.visible = true;
     slot.content.play();
-    onEvent('shown', slot.item);
+    onEvent('shown', slot.item, slot.content);
   };
 
   const pipeline = {
@@ -65,12 +69,7 @@ export async function startStage({ canvas, items, onEvent }) {
     onStart() {
       const { scene, renderer } = XR8.Threejs.xrScene();
       renderer.outputColorSpace = THREE.SRGBColorSpace;
-      const sky = new THREE.HemisphereLight(0xffffff, 0xbbc4d4, 2.3);
-      const key = new THREE.DirectionalLight(0xffffff, 3);
-      key.position.set(0.6, 1.2, 1.4);
-      const fill = new THREE.DirectionalLight(0xffffff, 1.2);
-      fill.position.set(-0.8, -0.4, 0.9);
-      scene.add(sky, key, fill);
+      addLight(scene);
       for (const slot of slots.values()) {
         slot.anchor.visible = false;
         scene.add(slot.anchor);
@@ -81,6 +80,7 @@ export async function startStage({ canvas, items, onEvent }) {
       const delta = Math.min(clock.getDelta(), 0.1); // после паузы вкладки клип не должен прыгать
       active?.content?.update(delta);
     },
+    onRender: () => onEvent('rendered'),
     onCameraStatusChange: ({ status }) => onEvent('camera', status),
     onException: (error) => onEvent('error', { error }),
     listeners: [

@@ -1,0 +1,51 @@
+/* Окно на главной, где магнит оживает без камеры. Из экрана AR здесь только сам показ. */
+.ar-demo {
+  max-width: 48rem;
+  padding: 1.1rem;
+}
+
+.ar-demo h2 {
+  padding-right: 3rem;
+  font-size: 1.875rem;
+}
+
+.ar-demo > p {
+  margin-block: 0.75rem 1rem;
+  line-height: 1.6;
+}
+
+.ar-demo__view {
+  position: relative;
+  height: min(55dvh, 480px);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.ar-demo :is(.ar-name, .ar-show__bottom) {
+  display: none;
+}
+
+.ar-demo .ar-show {
+  justify-content: flex-end;
+}
+
+.ar-demo .ar-rotate {
+  text-align: center;
+  background: none;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+@media (min-width: 640px) {
+  .ar-demo {
+    padding: 1.5rem;
+  }
+
+  .ar-demo h2 {
+    font-size: 2.25rem;
+  }
+
+  .ar-demo > p {
+    font-size: 0.875rem;
+  }
+}

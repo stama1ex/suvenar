@@ -1,0 +1,148 @@
+/* Поиск сувенира: подсказка, уголки видоискателя и советы. */
+
+.ar-scan {
+  pointer-events: none;
+}
+
+.ar-tips {
+  pointer-events: auto;
+}
+
+.ar-thumbs {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.ar-thumbs img,
+.ar-picker img {
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0.125rem;
+  border-radius: 0.5rem;
+  object-fit: contain;
+}
+
+.ar-thumbs img {
+  background: rgb(70 70 76 / 0.9);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.15);
+}
+
+.ar-thumbs img + img {
+  margin-left: -1.25rem;
+}
+
+.ar-note,
+.ar-name {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 100%;
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+  background: rgb(0 0 0 / 0.6);
+}
+
+/* Поиск. */
+.ar-scan .ar-note {
+  margin-top: 3.25rem;
+  padding: 0.375rem 1rem 0.375rem 0.375rem;
+}
+
+.ar-frame {
+  position: relative;
+  width: min(14rem, 62vw);
+  aspect-ratio: 1;
+  margin-block: auto;
+}
+
+.ar-frame i {
+  position: absolute;
+  width: 2rem;
+  height: 2rem;
+  border: solid rgb(255 255 255 / 0.8);
+  border-width: 2px 0 0 2px;
+  border-top-left-radius: 0.75rem;
+}
+
+.ar-frame i:nth-child(2) {
+  right: 0;
+  rotate: 90deg;
+}
+
+.ar-frame i:nth-child(3) {
+  right: 0;
+  bottom: 0;
+  rotate: 180deg;
+}
+
+.ar-frame i:nth-child(4) {
+  bottom: 0;
+  rotate: 270deg;
+}
+
+.ar-frame b {
+  position: absolute;
+  inset: 50% 30% auto;
+  height: 2px;
+  border-radius: 1px;
+  background: rgb(255 255 255 / 0.6);
+  animation: ar-scan-line 1.6s ease-in-out infinite alternate;
+}
+
+.ar-tips {
+  position: relative;
+  width: min(100%, 24rem);
+  padding: 0.75rem;
+  border-radius: 1rem;
+  background: rgb(0 0 0 / 0.75);
+  box-shadow: 0 0 0 1px rgb(255 255 255 / 0.1);
+  animation: ar-fade 300ms ease both;
+}
+
+.ar-tips__head {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  padding-right: 1.5rem;
+}
+
+.ar-tips__title {
+  font-weight: 600;
+}
+
+.ar-tips li {
+  margin-top: 0.125rem;
+  font-size: 0.75rem;
+  color: rgb(255 255 255 / 0.75);
+}
+
+.ar-tips li::before {
+  content: '• ';
+}
+
+.ar-tips__close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: rgb(255 255 255 / 0.7);
+}
+
+@keyframes ar-scan-line {
+  from {
+    translate: 0 -2.5rem;
+  }
+
+  to {
+    translate: 0 2.5rem;
+  }
+}
+
+@keyframes ar-fade {
+  from {
+    opacity: 0;
+  }
+}

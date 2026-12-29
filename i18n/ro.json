@@ -733,7 +733,7 @@
         "keywords": "cerere suveniruri, comandă magneți Moldova, listă de suveniruri, Suvenar"
       },
       "ar": {
-        "title": "Însuflețește suvenirul | Suvenar",
+        "title": "Însuflețiți suvenirul | Suvenar",
         "description": "Deschideți camera, îndreptați-o spre unul dintre cele zece suveniruri și priviți cum prinde viață. Direct în browser.",
         "keywords": "realitate augmentată, WebAR, suvenir animat, magnet AR, Suvenar"
       },
@@ -901,6 +901,17 @@
       "liability_1": "Site-ul este oferit „ca atare”. Ne străduim să funcționeze fără erori, dar sunt posibile întreruperi la găzduire și la serviciile externe. Nu răspundem de conținutul site-urilor spre care duc linkurile.",
       "law_title": "Legea aplicabilă",
       "law_1": "Se aplică legislația Republicii Moldova. Neînțelegerile încercăm să le rezolvăm pe cale amiabilă: scrieți-ne și vă răspundem. Dacă regulile se schimbă, data de la începutul paginii se actualizează."
+    },
+    "ar": {
+      "title": "Însuflețiți suvenirul",
+      "camera_note": "Camera lucrează doar pe dispozitivul dumneavoastră: imaginea nu este trimisă nicăieri.",
+      "set_title": "Zece suveniruri care prind viață",
+      "set_text": "Nu aveți suvenirul la îndemână? Alegeți-l aici și priviți-l fără cameră.",
+      "plain_text": "Pe acest dispozitiv nu se deschide camera AR. Apăsați pe un suvenir și vedeți cum prinde viață.",
+      "kind_video": "Video",
+      "kind_model": "Scenă 3D",
+      "kind_both": "Video și 3D",
+      "kind_story": "Poveste 3D cu voce"
     }
   }
 }

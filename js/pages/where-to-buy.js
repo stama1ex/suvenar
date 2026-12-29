@@ -41,7 +41,7 @@ function shopCount({ shops, librarius }) {
 
 function renderIndex(cities) {
   document.querySelector('.city-index ul').append(...cities.map((city) => h('li', {},
-    h('a', { href: `#${city.id}`, lang: city.nameLang },
+    h('a', { href: `#${city.id}` },
       city.name,
       shopCount(city) > 1 && h('span', { class: 'tabular' }, shopCount(city))))));
 }
@@ -49,7 +49,7 @@ function renderIndex(cities) {
 function citySection(city) {
   return h('section', { class: 'split', id: city.id, 'aria-labelledby': `${city.id}-title` },
     h('div', { class: 'split__head' },
-      h('h2', { class: 'headline split__title', id: `${city.id}-title`, lang: city.nameLang }, city.name),
+      h('h2', { class: 'headline split__title', id: `${city.id}-title` }, city.name),
       h('p', { class: 'split__note' }, t('WhereToBuy.city_count', { count: shopCount(city) }))),
     h('div', {},
       city.shops.length > 0 && h('ul', { class: 'shop-list' }, city.shops.map(shopRow)),

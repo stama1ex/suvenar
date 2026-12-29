@@ -2,7 +2,7 @@ import { loadShops } from '../lib/data.js';
 import { lang, pick } from '../lib/i18n.js';
 
 const mapSearch = (text) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(text)}`;
-const LIBRARIUS_SITE = `https://librarius.md/${['ro', 'ru'].includes(lang) ? lang : 'en'}/point/`;
+const LIBRARIUS_SITE = `https://librarius.md/${lang}/point/`;
 
 /** Города с магазинами: Кишинёв первым, остальные по алфавиту языка страницы. */
 export async function loadCities() {
@@ -10,7 +10,6 @@ export async function loadCities() {
   const groups = Object.entries(cities).map(([id, names]) => ({
     id,
     name: names[lang],
-    nameLang: cityLang(names),
     shops: shops.filter(({ city }) => city === id).map((shop) => ({
       name: pick(shop.name),
       note: pick(shop.note),
@@ -29,9 +28,6 @@ export async function loadCities() {
   }));
   return groups.sort((a, b) => (b.id === 'chisinau') - (a.id === 'chisinau') || a.name.localeCompare(b.name, lang));
 }
-
-/** По-турецки «i» становится «İ», а румынским названиям это не нужно. */
-export const cityLang = (names) => (lang === 'tr' && names.tr === names.ro ? 'ro' : null);
 
 const street = ({ address }) => address.replace(/^(str|bd)\.\s*/, '');
 const byStreet = (a, b) => street(a).localeCompare(street(b), 'ro', { numeric: true });

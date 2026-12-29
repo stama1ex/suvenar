@@ -130,9 +130,8 @@
   bottom: min(0.95rem, 7cqw);
   left: min(1.1rem, 7cqw);
   width: var(--room);
-  font-size: min(1.75rem, calc(var(--room) / var(--label-em)));
+  font-size: min(1.75rem, calc(var(--room) / var(--word-em)));
   line-height: 1;
-  hyphens: manual;
 }
 
 .make-tile img {

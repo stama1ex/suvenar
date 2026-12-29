@@ -1,14 +1,13 @@
 import { loadShops } from '../lib/data.js';
 import { h, svg } from '../lib/dom.js';
 import { lang } from '../lib/i18n.js';
-import { cityLang } from './cities.js';
 
 // Четырёхлучевая звезда из логотипа.
 const STAR = 'M0 -1C.16 -.36 .36 -.16 1 0C.36 .16 .16 .36 0 1C-.16 .36 -.36 .16 -1 0C-.36 -.16 -.16 -.36 0 -1Z';
 
 /** Карта-созвездие: граница Молдовы, города-звёзды и подписи. Без label это украшение, с ним — навигация. */
 export async function shopMap(label) {
-  const { map, cities } = await loadShops();
+  const { map } = await loadShops();
   const labels = map.labels[lang];
   const percent = (value, size) => `${((value / size) * 100).toFixed(2)}%`;
 
@@ -32,7 +31,7 @@ export async function shopMap(label) {
       '--font': ((city.font / map.width) * 100).toFixed(2),
       '--shift': city.shift,
     },
-  }, h('a', { href: `where-to-buy.html#${city.id}`, tabindex: label ? null : '-1', lang: cityLang(cities[city.id]) },
+  }, h('a', { href: `where-to-buy.html#${city.id}`, tabindex: label ? null : '-1' },
     city.name,
     city.count > 1 && h('span', { class: 'tabular' }, city.count)))));
 

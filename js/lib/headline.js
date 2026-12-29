@@ -4,7 +4,7 @@ import { lang } from './i18n.js';
 
 const FONT = '900 100px "Sofia Sans Extra Condensed"';
 const TRACKING = -0.01; // letter-spacing у .headline
-const LETTERS = { ro: 'AĂȘȚ', ru: 'AЯ', en: 'A', de: 'AÄ', tr: 'AĞŞİ' };
+const LETTERS = { ro: 'AĂȘȚ', ru: 'AЯ', en: 'A' };
 
 const context = document.createElement('canvas').getContext('2d');
 

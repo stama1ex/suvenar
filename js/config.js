@@ -25,8 +25,6 @@ export const LANGUAGES = {
   ro: 'Română',
   ru: 'Русский',
   en: 'English',
-  de: 'Deutsch',
-  tr: 'Türkçe',
 };
 
 // Разделы каталога. key — название раздела в переводах, picture — фото для меню,

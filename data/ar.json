@@ -120,9 +120,7 @@
   "voice": {
    "en": "ar/voice/p01-en.mp3",
    "ro": "ar/voice/p01-ro.mp3",
-   "ru": "ar/voice/p01-ru.mp3",
-   "de": "ar/voice/p01-de.mp3",
-   "tr": "ar/voice/p01-tr.mp3"
+   "ru": "ar/voice/p01-ru.mp3"
   }
  },
  {
@@ -146,9 +144,7 @@
   "voice": {
    "en": "ar/voice/p02-en.mp3",
    "ro": "ar/voice/p02-ro.mp3",
-   "ru": "ar/voice/p02-ru.mp3",
-   "de": "ar/voice/p02-de.mp3",
-   "tr": "ar/voice/p02-tr.mp3"
+   "ru": "ar/voice/p02-ru.mp3"
   }
  },
  {
@@ -172,9 +168,7 @@
   "voice": {
    "en": "ar/voice/p05-en.mp3",
    "ro": "ar/voice/p05-ro.mp3",
-   "ru": "ar/voice/p05-ru.mp3",
-   "de": "ar/voice/p05-de.mp3",
-   "tr": "ar/voice/p05-tr.mp3"
+   "ru": "ar/voice/p05-ru.mp3"
   }
  },
  {
@@ -198,9 +192,7 @@
   "voice": {
    "en": "ar/voice/p06-en.mp3",
    "ro": "ar/voice/p06-ro.mp3",
-   "ru": "ar/voice/p06-ru.mp3",
-   "de": "ar/voice/p06-de.mp3",
-   "tr": "ar/voice/p06-tr.mp3"
+   "ru": "ar/voice/p06-ru.mp3"
   }
  },
  {
@@ -224,9 +216,7 @@
   "voice": {
    "en": "ar/voice/p07-en.mp3",
    "ro": "ar/voice/p07-ro.mp3",
-   "ru": "ar/voice/p07-ru.mp3",
-   "de": "ar/voice/p07-de.mp3",
-   "tr": "ar/voice/p07-tr.mp3"
+   "ru": "ar/voice/p07-ru.mp3"
   }
  }
 ]

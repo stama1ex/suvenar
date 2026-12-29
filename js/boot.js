@@ -14,7 +14,7 @@
   if (theme === 'system') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   root.classList.add(theme);
 
-  const languages = ['ro', 'ru', 'en', 'de', 'tr'];
+  const languages = ['ro', 'ru', 'en'];
   const asked = new URLSearchParams(location.search).get('lang');
   const lang = [asked, read('lang'), 'ro'].find((code) => languages.includes(code));
   root.lang = lang;

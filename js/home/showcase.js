@@ -13,8 +13,6 @@ import { controlLens } from './lens-pointer.js';
 import { sceneElement } from './scene.js';
 
 const TOUR_STEP = 2600; // мс у раздела без линзы, пока никто ничего не трогал
-// Где переносить длинные названия на маленьких плитках.
-const BREAKS = ['Schlüssel|anhänger', 'Anahtar|lıklar', 'Kart|postallar', 'Heykel|cikler'];
 
 export async function startShowcase(root) {
   const [counts, { items }, scenes] = await Promise.all([loadCounts(), loadProducts(), loadShowcase()]);
@@ -36,7 +34,6 @@ export async function startShowcase(root) {
     h('div', {}, stage, h('div', { class: 'make__foot' }, h('p', { 'aria-hidden': 'true' }, caption, ' ', hint), pause)),
   );
   root.style.setProperty('--word-em', emValue(Math.max(...Object.values(names).map(lineEm))));
-  root.style.setProperty('--label-em', emValue(Math.max(...Object.values(names).map(tileEm))));
 
   let visible = false;
   let paused = false;
@@ -121,19 +118,8 @@ function sectionTitle(type, name, count) {
 function tile(type, name, onClick) {
   const { cover } = SECTIONS.find((section) => section.type === type);
   return h('li', {}, h('button', { type: 'button', class: `make-tile make-tile--${type}`, onClick },
-    h('span', { class: 'headline make-tile__name' }, withBreak(name)),
+    h('span', { class: 'headline make-tile__name' }, name),
     h('img', { src: cover, alt: '', loading: 'lazy' })));
-}
-
-function withBreak(name) {
-  const found = BREAKS.find((word) => word.replace('|', '') === name);
-  return found ? found.replace('|', '\u00AD') : name;
-}
-
-/** Ширина самой длинной части названия, если его можно перенести. */
-function tileEm(name) {
-  const parts = withBreak(name).split('\u00AD');
-  return Math.max(...parts.map((part, index) => lineEm(index < parts.length - 1 ? `${part}-` : part)));
 }
 
 const soonLine = () => `${t('Categories.ball.name')} — ${t('Site.soon')}`;

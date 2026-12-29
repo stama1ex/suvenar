@@ -66,7 +66,8 @@ function pauseButton(video, door) {
 }
 
 function openWhenSeen(door) {
-  const observer = new IntersectionObserver(([entry]) => {
+  const observer = new IntersectionObserver((entries) => {
+    const entry = entries.at(-1); // записей бывает несколько, верна последняя
     if (entry.intersectionRatio < OPEN_AT) return;
     door.classList.remove('is-closed');
     observer.disconnect();

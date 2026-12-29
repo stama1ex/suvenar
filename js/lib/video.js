@@ -18,7 +18,8 @@ export const playQuietly = (video) => video.play().catch(() => {}); // брау�
 
 /** Следит за блоком: callback(true), когда он подошёл к экрану, callback(false), когда ушёл. */
 export function watchVisible(element, callback, rootMargin = '0px') {
-  const observer = new IntersectionObserver(([entry]) => callback(entry.isIntersecting), { rootMargin });
+  // Занятый браузер присылает несколько записей сразу, верна последняя.
+  const observer = new IntersectionObserver((entries) => callback(entries.at(-1).isIntersecting), { rootMargin });
   observer.observe(element);
   return () => observer.disconnect();
 }

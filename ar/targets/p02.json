@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/p02.png",
+  "metadata": null,
+  "name": "p02",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 1000,
+   "height": 1333,
+   "isRotated": false,
+   "originalWidth": 1000,
+   "originalHeight": 1333
+  },
+  "resources": {
+   "originalImage": "ZGTJBNH5_original.png",
+   "croppedImage": "ZGTJBNH5_cropped.png",
+   "thumbnailImage": "ZGTJBNH5_thumbnail.png",
+   "luminanceImage": "ZGTJBNH5_luminance.png"
+  },
+  "created": 1798544086246,
+  "updated": 1798544086246
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.25206301575393847,
+  "artworkWidth": 1,
+  "artworkHeight": 0.4951237809452363,
+  "targetWidth": 1000,
+  "targetHeight": 1333
+ }
+}

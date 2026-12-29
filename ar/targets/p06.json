@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/p06.png",
+  "metadata": null,
+  "name": "p06",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 750,
+   "height": 1000,
+   "isRotated": false,
+   "originalWidth": 750,
+   "originalHeight": 1000
+  },
+  "resources": {
+   "originalImage": "GKFVS5HW_original.png",
+   "croppedImage": "GKFVS5HW_cropped.png",
+   "thumbnailImage": "GKFVS5HW_thumbnail.png",
+   "luminanceImage": "GKFVS5HW_luminance.png"
+  },
+  "created": 1798544086663,
+  "updated": 1798544086663
+ },
+ "layout": {
+  "artworkLeft": 0.06,
+  "artworkTop": 0,
+  "artworkWidth": 0.88,
+  "artworkHeight": 1,
+  "targetWidth": 750,
+  "targetHeight": 1000
+ }
+}

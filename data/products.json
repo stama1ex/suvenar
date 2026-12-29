@@ -1,0 +1,2811 @@
+{
+ "groups": {
+  "2": {
+   "section": "magnets",
+   "slug": "WOOD",
+   "name": {
+    "de": "Holz",
+    "en": "Wooden",
+    "ro": "Lemn",
+    "ru": "Деревянные",
+    "tr": "Ahşap"
+   }
+  },
+  "1": {
+   "section": "magnets",
+   "slug": "MARBLE",
+   "name": {
+    "de": "Marmor",
+    "en": "Marble",
+    "ro": "Marmură",
+    "ru": "Мраморные",
+    "tr": "Mermer"
+   }
+  },
+  "5": {
+   "section": "magnets",
+   "slug": "METAL",
+   "name": {
+    "de": "Metall",
+    "en": "Metal",
+    "ro": "Metal",
+    "ru": "Металлические",
+    "tr": "Metal"
+   }
+  },
+  "25": {
+   "section": "magnets",
+   "slug": "SIMPLE MAGNETS",
+   "name": {
+    "de": "Einfache Magnete",
+    "en": "Simple magnets",
+    "ro": "Magneți simpli",
+    "ru": "Простые магниты",
+    "tr": "Basit mıknatıslar"
+   }
+  },
+  "3": {
+   "section": "plates",
+   "slug": "MARBLE",
+   "name": {
+    "de": "Marmor",
+    "en": "Marble",
+    "ro": "Marmură",
+    "ru": "Мраморные",
+    "tr": "Mermer"
+   }
+  },
+  "4": {
+   "section": "plates",
+   "slug": "WOOD",
+   "name": {
+    "de": "Holz",
+    "en": "Wooden",
+    "ro": "Lemn",
+    "ru": "Деревянные",
+    "tr": "Ahşap"
+   }
+  },
+  "10": {
+   "section": "cards",
+   "slug": "CHISINAU AR",
+   "name": {
+    "de": "Chișinău AR",
+    "en": "Chișinău AR",
+    "ro": "Chișinău AR",
+    "ru": "Кишинёв AR",
+    "tr": "Kişinev AR"
+   }
+  },
+  "15": {
+   "section": "cards",
+   "slug": "CRICOVA AR",
+   "name": {
+    "de": "Cricova AR",
+    "en": "Cricova AR",
+    "ro": "Cricova AR",
+    "ru": "Cricova AR",
+    "tr": "Cricova AR"
+   }
+  },
+  "16": {
+   "section": "cards",
+   "slug": "ORHEIUL VECHI AR",
+   "name": {
+    "de": "Orheiul Vechi AR",
+    "en": "Orheiul Vechi AR",
+    "ro": "Orheiul Vechi AR",
+    "ru": "Orheiul Vechi AR",
+    "tr": "Orheiul Vechi AR"
+   }
+  },
+  "17": {
+   "section": "cards",
+   "slug": "COMRAT AR",
+   "name": {
+    "de": "Comrat AR",
+    "en": "Comrat AR",
+    "ro": "Comrat AR",
+    "ru": "Comrat AR",
+    "tr": "Komrat AR"
+   }
+  },
+  "18": {
+   "section": "cards",
+   "slug": "HINCESTI AR",
+   "name": {
+    "de": "Hîncești AR",
+    "en": "Hîncești AR",
+    "ro": "Hîncești AR",
+    "ru": "Hîncești AR",
+    "tr": "Hîncești AR"
+   }
+  },
+  "19": {
+   "section": "cards",
+   "slug": "SOROCA AR",
+   "name": {
+    "de": "Soroca AR",
+    "en": "Soroca AR",
+    "ro": "Soroca AR",
+    "ru": "Soroca AR",
+    "tr": "Soroca AR"
+   }
+  },
+  "13": {
+   "section": "keychains",
+   "slug": "WOOD",
+   "name": {
+    "de": "Holz",
+    "en": "Wood",
+    "ro": "Lemn",
+    "ru": "Дерево",
+    "tr": "Ahşap"
+   }
+  },
+  "22": {
+   "section": "statues",
+   "slug": "LARGE FIGURINES",
+   "name": {
+    "de": "Große Figuren",
+    "en": "Large figurines",
+    "ro": "Figurine mari",
+    "ru": "Большие статуэтки",
+    "tr": "Büyük figürinler"
+   }
+  },
+  "23": {
+   "section": "statues",
+   "slug": "SMALL FIGURINES",
+   "name": {
+    "de": "Kleine Figuren",
+    "en": "Small figurines",
+    "ro": "Figurine mici",
+    "ru": "Малые статуэтки",
+    "tr": "Küçük figürinler"
+   }
+  }
+ },
+ "items": [
+  {
+   "number": "D1",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Găgăuzia",
+    "ru": "Гагаузия",
+    "en": "Găgăuzia",
+    "de": "Gagausien",
+    "tr": "Gagavuzya"
+   },
+   "image": {
+    "src": "img/products/d1.webp",
+    "thumb": "img/products/d1.480.webp",
+    "w": 1000,
+    "h": 565
+   }
+  },
+  {
+   "number": "D2",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Ceadîr-Lunga",
+    "ru": "Чадыр-Лунга",
+    "en": "Ceadîr-Lunga",
+    "de": "Ceadîr-Lunga",
+    "tr": "Çadır-Lunga"
+   },
+   "image": {
+    "src": "img/products/d2.webp",
+    "thumb": "img/products/d2.480.webp",
+    "w": 1000,
+    "h": 551
+   }
+  },
+  {
+   "number": "D3",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Vinuri de Comrat",
+    "ru": "Вина Комрата",
+    "en": "Vinuri de Comrat",
+    "de": "Weine aus Comrat",
+    "tr": "Komrat şarapları"
+   },
+   "image": {
+    "src": "img/products/d3.webp",
+    "thumb": "img/products/d3.480.webp",
+    "w": 1000,
+    "h": 563
+   }
+  },
+  {
+   "number": "D4",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Cahul",
+    "ru": "Кагул",
+    "en": "Cahul",
+    "de": "Cahul",
+    "tr": "Cahul"
+   },
+   "image": {
+    "src": "img/products/d4.webp",
+    "thumb": "img/products/d4.480.webp",
+    "w": 1000,
+    "h": 576
+   }
+  },
+  {
+   "number": "D5",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Orheiul Vechi",
+    "ru": "Старый Орхей",
+    "en": "Orheiul Vechi",
+    "de": "Orheiul Vechi",
+    "tr": "Orheiul Vechi"
+   },
+   "image": {
+    "src": "img/products/d5.webp",
+    "thumb": "img/products/d5.480.webp",
+    "w": 1000,
+    "h": 562
+   }
+  },
+  {
+   "number": "D6",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Orhei",
+    "ru": "Оргеев",
+    "en": "Orhei",
+    "de": "Orhei",
+    "tr": "Orhei"
+   },
+   "image": {
+    "src": "img/products/d6.webp",
+    "thumb": "img/products/d6.480.webp",
+    "w": 1000,
+    "h": 570
+   }
+  },
+  {
+   "number": "D7",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/d7.webp",
+    "thumb": "img/products/d7.480.webp",
+    "w": 500,
+    "h": 286
+   }
+  },
+  {
+   "number": "D8",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/d8.webp",
+    "thumb": "img/products/d8.480.webp",
+    "w": 600,
+    "h": 360
+   }
+  },
+  {
+   "number": "D9",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/d9.webp",
+    "thumb": "img/products/d9.480.webp",
+    "w": 700,
+    "h": 437
+   }
+  },
+  {
+   "number": "D10",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Cimișlia",
+    "ru": "Чимишлия",
+    "en": "Cimișlia",
+    "de": "Cimișlia",
+    "tr": "Cimișlia"
+   },
+   "image": {
+    "src": "img/products/d10.webp",
+    "thumb": "img/products/d10.480.webp",
+    "w": 591,
+    "h": 416
+   }
+  },
+  {
+   "number": "D12",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Taraclia",
+    "ru": "Тараклия",
+    "en": "Taraclia",
+    "de": "Taraclia",
+    "tr": "Taraclia"
+   },
+   "image": {
+    "src": "img/products/d12.webp",
+    "thumb": "img/products/d12.480.webp",
+    "w": 600,
+    "h": 385
+   }
+  },
+  {
+   "number": "D14",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Hîncești, Conacul Manuc-Bei",
+    "ru": "Хынчешты, усадьба Манук-Бея",
+    "en": "Hîncești, Conacul Manuc-Bei",
+    "de": "Hîncești, Herrenhaus Manuc Bey",
+    "tr": "Hîncești, Manuk Bey Konağı"
+   },
+   "image": {
+    "src": "img/products/d14.webp",
+    "thumb": "img/products/d14.480.webp",
+    "w": 995,
+    "h": 574
+   }
+  },
+  {
+   "number": "D15",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Leova",
+    "ru": "Леова",
+    "en": "Leova",
+    "de": "Leova",
+    "tr": "Leova"
+   },
+   "image": {
+    "src": "img/products/d15.webp",
+    "thumb": "img/products/d15.480.webp",
+    "w": 600,
+    "h": 433
+   }
+  },
+  {
+   "number": "D16",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/d16.webp",
+    "thumb": "img/products/d16.480.webp",
+    "w": 700,
+    "h": 379
+   }
+  },
+  {
+   "number": "D19",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Transnistria",
+    "ru": "Transnistria",
+    "en": "Transnistria",
+    "de": "Transnistrien",
+    "tr": "Transdinyester"
+   },
+   "image": {
+    "src": "img/products/d19.webp",
+    "thumb": "img/products/d19.480.webp",
+    "w": 700,
+    "h": 494
+   }
+  },
+  {
+   "number": "D20",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Comrat",
+    "ru": "Комрат",
+    "en": "Comrat",
+    "de": "Comrat",
+    "tr": "Komrat"
+   },
+   "image": {
+    "src": "img/products/d20.webp",
+    "thumb": "img/products/d20.480.webp",
+    "w": 589,
+    "h": 356
+   }
+  },
+  {
+   "number": "D21",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Hîncești",
+    "ru": "Хынчешты",
+    "en": "Hîncești",
+    "de": "Hîncești",
+    "tr": "Hîncești"
+   },
+   "image": {
+    "src": "img/products/d21.webp",
+    "thumb": "img/products/d21.480.webp",
+    "w": 650,
+    "h": 413
+   }
+  },
+  {
+   "number": "D22",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/d22.webp",
+    "thumb": "img/products/d22.480.webp",
+    "w": 600,
+    "h": 343
+   }
+  },
+  {
+   "number": "D23",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Potcoavă Moldova",
+    "ru": "Подкова, Молдова",
+    "en": "Horseshoe Moldova",
+    "de": "Hufeisen Moldau",
+    "tr": "Moldova nalı"
+   },
+   "image": {
+    "src": "img/products/d23.webp",
+    "thumb": "img/products/d23.480.webp",
+    "w": 380,
+    "h": 393
+   }
+  },
+  {
+   "number": "D25",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Harta Moldovei",
+    "ru": "Карта Молдовы",
+    "en": "Map of Moldova",
+    "de": "Karte von Moldau",
+    "tr": "Moldova haritası"
+   },
+   "image": {
+    "src": "img/products/d25.webp",
+    "thumb": "img/products/d25.480.webp",
+    "w": 445,
+    "h": 589
+   }
+  },
+  {
+   "number": "D28",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Soroca Exclusiv",
+    "ru": "Сороки, эксклюзив",
+    "en": "Soroca Exclusive",
+    "de": "Soroca exklusiv",
+    "tr": "Soroca özel"
+   },
+   "image": {
+    "src": "img/products/d28.webp",
+    "thumb": "img/products/d28.480.webp",
+    "w": 600,
+    "h": 552
+   }
+  },
+  {
+   "number": "D29",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Soroca Exclusiv",
+    "ru": "Сороки, эксклюзив",
+    "en": "Soroca Exclusive",
+    "de": "Soroca exklusiv",
+    "tr": "Soroca özel"
+   },
+   "image": {
+    "src": "img/products/d29.webp",
+    "thumb": "img/products/d29.480.webp",
+    "w": 600,
+    "h": 456
+   }
+  },
+  {
+   "number": "D30",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Soroca",
+    "ru": "Сороки",
+    "en": "Soroca",
+    "de": "Soroca",
+    "tr": "Soroca"
+   },
+   "image": {
+    "src": "img/products/d30.webp",
+    "thumb": "img/products/d30.480.webp",
+    "w": 600,
+    "h": 473
+   }
+  },
+  {
+   "number": "D31",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Băiat moldovean",
+    "ru": "Молдавский мальчик",
+    "en": "Moldovan Boy",
+    "de": "Moldauischer Junge",
+    "tr": "Moldovalı oğlan"
+   },
+   "image": {
+    "src": "img/products/d31.webp",
+    "thumb": "img/products/d31.480.webp",
+    "w": 414,
+    "h": 591
+   }
+  },
+  {
+   "number": "D32",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Fată moldoveancă",
+    "ru": "Молдавская девушка",
+    "en": "Moldovan Girl",
+    "de": "Moldauisches Mädchen",
+    "tr": "Moldovalı kız"
+   },
+   "image": {
+    "src": "img/products/d32.webp",
+    "thumb": "img/products/d32.480.webp",
+    "w": 376,
+    "h": 591
+   }
+  },
+  {
+   "number": "D34",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Soroca, inimă",
+    "ru": "Сороки, сердце",
+    "en": "Soroca heart",
+    "de": "Soroca, Herz",
+    "tr": "Soroca kalbi"
+   },
+   "image": {
+    "src": "img/products/d34.webp",
+    "thumb": "img/products/d34.480.webp",
+    "w": 401,
+    "h": 393
+   }
+  },
+  {
+   "number": "D35",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Soroca, rotund",
+    "ru": "Сороки, круглый",
+    "en": "Soroca round",
+    "de": "Soroca, rund",
+    "tr": "Soroca, yuvarlak"
+   },
+   "image": {
+    "src": "img/products/d35.webp",
+    "thumb": "img/products/d35.480.webp",
+    "w": 394,
+    "h": 394
+   }
+  },
+  {
+   "number": "D36",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "Boy&Girl Gagauzia",
+    "ru": "Парень и Девушка Гагаузия",
+    "en": "Boy&Girl Gagauzia",
+    "de": "Boy&Girl Gagauzia",
+    "tr": "Boy&Girl Gagauzia"
+   },
+   "image": {
+    "src": "img/products/d36.webp",
+    "thumb": "img/products/d36.480.webp",
+    "w": 632,
+    "h": 1000
+   }
+  },
+  {
+   "number": "D38",
+   "section": "magnets",
+   "group": 2,
+   "name": {
+    "ro": "",
+    "ru": "Chirsova",
+    "en": "",
+    "de": "",
+    "tr": ""
+   },
+   "image": {
+    "src": "img/products/d38.webp",
+    "thumb": "img/products/d38.480.webp",
+    "w": 531,
+    "h": 438
+   }
+  },
+  {
+   "number": "M01",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Cuplu dansând",
+    "ru": "Танцующая пара",
+    "en": "Dancing Couple",
+    "de": "Tanzendes Paar",
+    "tr": "Dans eden çift"
+   },
+   "image": {
+    "src": "img/products/m01.webp",
+    "thumb": "img/products/m01.480.webp",
+    "w": 1000,
+    "h": 898
+   }
+  },
+  {
+   "number": "M02",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/m02.webp",
+    "thumb": "img/products/m02.480.webp",
+    "w": 958,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M03",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Casa și moara",
+    "ru": "Дом и мельница",
+    "en": "The House and the Mill",
+    "de": "Das Haus und die Mühle",
+    "tr": "Ev ve değirmen"
+   },
+   "image": {
+    "src": "img/products/m03.webp",
+    "thumb": "img/products/m03.480.webp",
+    "w": 1000,
+    "h": 959
+   }
+  },
+  {
+   "number": "M04",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Butoiul și vinul",
+    "ru": "Бочка и вино",
+    "en": "The Barrel and the Wine",
+    "de": "Das Fass und der Wein",
+    "tr": "Fıçı ve şarap"
+   },
+   "image": {
+    "src": "img/products/m04.webp",
+    "thumb": "img/products/m04.480.webp",
+    "w": 846,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M05",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Butoiul și vioara",
+    "ru": "Бочка и скрипка",
+    "en": "The Barrel and the Violin",
+    "de": "Das Fass und die Geige",
+    "tr": "Fıçı ve keman"
+   },
+   "image": {
+    "src": "img/products/m05.webp",
+    "thumb": "img/products/m05.480.webp",
+    "w": 941,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M06",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Drapelul și Ștefan cel Mare",
+    "ru": "Флаг и Штефан чел Маре",
+    "en": "The Flag and Stephen the Great",
+    "de": "Die Flagge und Stefan der Große",
+    "tr": "Bayrak ve Büyük Stefan"
+   },
+   "image": {
+    "src": "img/products/m06.webp",
+    "thumb": "img/products/m06.480.webp",
+    "w": 1000,
+    "h": 750
+   }
+  },
+  {
+   "number": "M07",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Moldova și Ștefan cel Mare",
+    "ru": "Молдова и Штефан чел Маре",
+    "en": "Moldova and Stephen the Great",
+    "de": "Moldau und Stefan der Große",
+    "tr": "Moldova ve Büyük Stefan"
+   },
+   "image": {
+    "src": "img/products/m07.webp",
+    "thumb": "img/products/m07.480.webp",
+    "w": 745,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M08",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Berzele și moara",
+    "ru": "Аисты и мельница",
+    "en": "Storks and the Mill",
+    "de": "Störche und die Mühle",
+    "tr": "Leylekler ve değirmen"
+   },
+   "image": {
+    "src": "img/products/m08.webp",
+    "thumb": "img/products/m08.480.webp",
+    "w": 1000,
+    "h": 823
+   }
+  },
+  {
+   "number": "M09",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bătrânii acasă",
+    "ru": "Старики дома",
+    "en": "The elderly in the home",
+    "de": "Die Alten zu Hause",
+    "tr": "Evdeki yaşlılar"
+   },
+   "image": {
+    "src": "img/products/m09.webp",
+    "thumb": "img/products/m09.480.webp",
+    "w": 1000,
+    "h": 846
+   }
+  },
+  {
+   "number": "M10",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Fata și pâinea",
+    "ru": "Девушка и хлеб",
+    "en": "The Girl and the Bread",
+    "de": "Das Mädchen und das Brot",
+    "tr": "Kız ve ekmek"
+   },
+   "image": {
+    "src": "img/products/m10.webp",
+    "thumb": "img/products/m10.480.webp",
+    "w": 1000,
+    "h": 884
+   }
+  },
+  {
+   "number": "M11",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Mămăliga și bucatele",
+    "ru": "Мамалыга и угощения",
+    "en": "Polenta and food",
+    "de": "Polenta und Speisen",
+    "tr": "Mamaliga ve yemekler"
+   },
+   "image": {
+    "src": "img/products/m11.webp",
+    "thumb": "img/products/m11.480.webp",
+    "w": 1000,
+    "h": 697
+   }
+  },
+  {
+   "number": "M12",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Fata și strugurii",
+    "ru": "Девушка и виноград",
+    "en": "The Girl and the Grapes",
+    "de": "Das Mädchen und die Trauben",
+    "tr": "Kız ve üzümler"
+   },
+   "image": {
+    "src": "img/products/m12.webp",
+    "thumb": "img/products/m12.480.webp",
+    "w": 1000,
+    "h": 810
+   }
+  },
+  {
+   "number": "M13",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Harta Moldovei",
+    "ru": "Карта Молдовы",
+    "en": "Map of Moldova",
+    "de": "Karte von Moldau",
+    "tr": "Moldova haritası"
+   },
+   "image": {
+    "src": "img/products/m13.webp",
+    "thumb": "img/products/m13.480.webp",
+    "w": 776,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M14",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bunelul în beci",
+    "ru": "Дед в погребе",
+    "en": "Grandpa in the Basement",
+    "de": "Opa im Weinkeller",
+    "tr": "Mahzendeki dede"
+   },
+   "image": {
+    "src": "img/products/m14.webp",
+    "thumb": "img/products/m14.480.webp",
+    "w": 1000,
+    "h": 891
+   }
+  },
+  {
+   "number": "M15",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bunelul și vinificația",
+    "ru": "Дед и виноделие",
+    "en": "Grandfather and Winemaking",
+    "de": "Großvater und der Weinbau",
+    "tr": "Dede ve şarapçılık"
+   },
+   "image": {
+    "src": "img/products/m15.webp",
+    "thumb": "img/products/m15.480.webp",
+    "w": 894,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M16",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Ciobănaș moldovean",
+    "ru": "Молдавский пастушок",
+    "en": "Moldovan Shepherd Boy",
+    "de": "Moldauischer Hirtenjunge",
+    "tr": "Moldovalı çoban çocuk"
+   },
+   "image": {
+    "src": "img/products/m16.webp",
+    "thumb": "img/products/m16.480.webp",
+    "w": 1000,
+    "h": 803
+   }
+  },
+  {
+   "number": "M17",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/m17.webp",
+    "thumb": "img/products/m17.480.webp",
+    "w": 1000,
+    "h": 782
+   }
+  },
+  {
+   "number": "M18",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Dansatorii și butoiul",
+    "ru": "Танцоры и бочка",
+    "en": "The Dancers and the Barrel",
+    "de": "Die Tänzer und das Fass",
+    "tr": "Dansçılar ve fıçı"
+   },
+   "image": {
+    "src": "img/products/m18.webp",
+    "thumb": "img/products/m18.480.webp",
+    "w": 1000,
+    "h": 838
+   }
+  },
+  {
+   "number": "M19",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Harta Moldovei",
+    "ru": "Карта Молдовы",
+    "en": "Map of Moldova",
+    "de": "Karte von Moldau",
+    "tr": "Moldova haritası"
+   },
+   "image": {
+    "src": "img/products/m19.webp",
+    "thumb": "img/products/m19.480.webp",
+    "w": 781,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M20",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Orașul Soroca și cetatea",
+    "ru": "Город Сороки и крепость",
+    "en": "Soroca city and the Fortress",
+    "de": "Die Stadt Soroca und die Festung",
+    "tr": "Soroca şehri ve kalesi"
+   },
+   "image": {
+    "src": "img/products/m20.webp",
+    "thumb": "img/products/m20.480.webp",
+    "w": 1000,
+    "h": 702
+   }
+  },
+  {
+   "number": "M21",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Orheiul Vechi",
+    "ru": "Старый Орхей",
+    "en": "Orheiul Vechi",
+    "de": "Orheiul Vechi",
+    "tr": "Orheiul Vechi"
+   },
+   "image": {
+    "src": "img/products/m21.webp",
+    "thumb": "img/products/m21.480.webp",
+    "w": 1000,
+    "h": 778
+   }
+  },
+  {
+   "number": "M22",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Vinegretă moldovenească",
+    "ru": "Молдавский винегрет",
+    "en": "Moldova Vinegrette",
+    "de": "Moldauisches Allerlei",
+    "tr": "Moldova karışımı"
+   },
+   "image": {
+    "src": "img/products/m22.webp",
+    "thumb": "img/products/m22.480.webp",
+    "w": 1000,
+    "h": 666
+   }
+  },
+  {
+   "number": "M23",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Vinegretă Chișinău",
+    "ru": "Кишинёвский винегрет",
+    "en": "Chișinău Vinegrette",
+    "de": "Chișinău-Allerlei",
+    "tr": "Kişinev karışımı"
+   },
+   "image": {
+    "src": "img/products/m23.webp",
+    "thumb": "img/products/m23.480.webp",
+    "w": 1000,
+    "h": 687
+   }
+  },
+  {
+   "number": "M24",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bătrânii și vinificația",
+    "ru": "Старики и виноделие",
+    "en": "The Elderly and Winemaking",
+    "de": "Die Alten und der Weinbau",
+    "tr": "Yaşlılar ve şarapçılık"
+   },
+   "image": {
+    "src": "img/products/m24.webp",
+    "thumb": "img/products/m24.480.webp",
+    "w": 1000,
+    "h": 683
+   }
+  },
+  {
+   "number": "M24-1",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bătrânii găgăuzi și vinificația",
+    "ru": "Гагаузские старики и виноделие",
+    "en": "Gagauz Elders and Winemaking",
+    "de": "Gagausische Alte und der Weinbau",
+    "tr": "Gagauz yaşlılar ve şarapçılık"
+   },
+   "image": {
+    "src": "img/products/m24-1.webp",
+    "thumb": "img/products/m24-1.480.webp",
+    "w": 1000,
+    "h": 680
+   }
+  },
+  {
+   "number": "M25",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Potcoava și dansatorii",
+    "ru": "Подкова и танцоры",
+    "en": "The Horseshoe and the Dancers",
+    "de": "Das Hufeisen und die Tänzer",
+    "tr": "Nal ve dansçılar"
+   },
+   "image": {
+    "src": "img/products/m25.webp",
+    "thumb": "img/products/m25.480.webp",
+    "w": 997,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M26",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bătrânii și bucatele",
+    "ru": "Старики и угощения",
+    "en": "The Elderly and Food",
+    "de": "Die Alten und die Speisen",
+    "tr": "Yaşlılar ve yemekler"
+   },
+   "image": {
+    "src": "img/products/m26.webp",
+    "thumb": "img/products/m26.480.webp",
+    "w": 1000,
+    "h": 999
+   }
+  },
+  {
+   "number": "M27",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Ștefan cel Mare și istoria",
+    "ru": "Штефан чел Маре и история",
+    "en": "Stephen the Great and History",
+    "de": "Stefan der Große und die Geschichte",
+    "tr": "Büyük Stefan ve tarih"
+   },
+   "image": {
+    "src": "img/products/m27.webp",
+    "thumb": "img/products/m27.480.webp",
+    "w": 1000,
+    "h": 768
+   }
+  },
+  {
+   "number": "M28",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bender",
+    "ru": "Бендеры",
+    "en": "Bendery",
+    "de": "Bender",
+    "tr": "Bender"
+   },
+   "image": {
+    "src": "img/products/m28.webp",
+    "thumb": "img/products/m28.480.webp",
+    "w": 1000,
+    "h": 633
+   }
+  },
+  {
+   "number": "M29",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Comrat",
+    "ru": "Комрат",
+    "en": "Comrat",
+    "de": "Comrat",
+    "tr": "Komrat"
+   },
+   "image": {
+    "src": "img/products/m29.webp",
+    "thumb": "img/products/m29.480.webp",
+    "w": 1000,
+    "h": 682
+   }
+  },
+  {
+   "number": "M30",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bender și soldații",
+    "ru": "Бендеры и солдаты",
+    "en": "Bendery and Soldiers",
+    "de": "Bender und die Soldaten",
+    "tr": "Bender ve askerler"
+   },
+   "image": {
+    "src": "img/products/m30.webp",
+    "thumb": "img/products/m30.480.webp",
+    "w": 1000,
+    "h": 618
+   }
+  },
+  {
+   "number": "M31",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Tiraspol",
+    "ru": "Тирасполь",
+    "en": "Tiraspol",
+    "de": "Tiraspol",
+    "tr": "Tiraspol"
+   },
+   "image": {
+    "src": "img/products/m31.webp",
+    "thumb": "img/products/m31.480.webp",
+    "w": 1000,
+    "h": 770
+   }
+  },
+  {
+   "number": "M32",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Transnistria",
+    "ru": "ПМР",
+    "en": "PMR",
+    "de": "Transnistrien",
+    "tr": "Transdinyester"
+   },
+   "image": {
+    "src": "img/products/m32.webp",
+    "thumb": "img/products/m32.480.webp",
+    "w": 1000,
+    "h": 678
+   }
+  },
+  {
+   "number": "M33",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bunelul și bunica, Moldova",
+    "ru": "Дедушка и бабушка, Молдова",
+    "en": "Grandpa and Grandma Moldova",
+    "de": "Opa und Oma, Moldau",
+    "tr": "Dede ve nine, Moldova"
+   },
+   "image": {
+    "src": "img/products/m33.webp",
+    "thumb": "img/products/m33.480.webp",
+    "w": 1000,
+    "h": 720
+   }
+  },
+  {
+   "number": "M34",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Bunelul și bunica, Găgăuzia",
+    "ru": "Дедушка и бабушка, Гагаузия",
+    "en": "Grandpa and Grandma Moldova Găgăuzia",
+    "de": "Opa und Oma, Gagausien",
+    "tr": "Dede ve nine, Gagavuzya"
+   },
+   "image": {
+    "src": "img/products/m34.webp",
+    "thumb": "img/products/m34.480.webp",
+    "w": 1000,
+    "h": 723
+   }
+  },
+  {
+   "number": "M35",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Colaj Chișinău",
+    "ru": "Кишинёв, коллаж",
+    "en": "Chișinău Collage",
+    "de": "Chișinău-Collage",
+    "tr": "Kişinev kolajı"
+   },
+   "image": {
+    "src": "img/products/m35.webp",
+    "thumb": "img/products/m35.480.webp",
+    "w": 1000,
+    "h": 771
+   }
+  },
+  {
+   "number": "M36",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Castel MIMI",
+    "ru": "Castel MIMI",
+    "en": "Castel MIMI",
+    "de": "Castel MIMI",
+    "tr": "Castel MIMI"
+   },
+   "image": {
+    "src": "img/products/m36.webp",
+    "thumb": "img/products/m36.480.webp",
+    "w": 1000,
+    "h": 640
+   }
+  },
+  {
+   "number": "M37",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Soroca Exclusiv",
+    "ru": "Сороки, эксклюзив",
+    "en": "Soroca Exclusive",
+    "de": "Soroca exklusiv",
+    "tr": "Soroca özel"
+   },
+   "image": {
+    "src": "img/products/m37.webp",
+    "thumb": "img/products/m37.480.webp",
+    "w": 600,
+    "h": 348
+   }
+  },
+  {
+   "number": "M39",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Cricova",
+    "ru": "Крикова",
+    "en": "Cricova",
+    "de": "Cricova",
+    "tr": "Cricova"
+   },
+   "image": {
+    "src": "img/products/m39.webp",
+    "thumb": "img/products/m39.480.webp",
+    "w": 1000,
+    "h": 697
+   }
+  },
+  {
+   "number": "M40",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Potcoavă Chișinău",
+    "ru": "Кишинёв, подкова",
+    "en": "Chișinău Horseshoe",
+    "de": "Hufeisen Chișinău",
+    "tr": "Kişinev nalı"
+   },
+   "image": {
+    "src": "img/products/m40.webp",
+    "thumb": "img/products/m40.480.webp",
+    "w": 984,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M41",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Hîncești",
+    "ru": "Хынчешты",
+    "en": "Hîncești",
+    "de": "Hîncești",
+    "tr": "Hîncești"
+   },
+   "image": {
+    "src": "img/products/m41.webp",
+    "thumb": "img/products/m41.480.webp",
+    "w": 531,
+    "h": 332
+   }
+  },
+  {
+   "number": "M42",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Hotel Struguraș",
+    "ru": "Гостиница «Стругураш»",
+    "en": "Hotel Strugurash",
+    "de": "Hotel Strugurash",
+    "tr": "Strugurash Oteli"
+   },
+   "image": {
+    "src": "img/products/m42.webp",
+    "thumb": "img/products/m42.480.webp",
+    "w": 1000,
+    "h": 745
+   }
+  },
+  {
+   "number": "M45",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Masa cu bucate",
+    "ru": "Стол с угощениями",
+    "en": "A table with food",
+    "de": "Ein gedeckter Tisch",
+    "tr": "Yemek sofrası"
+   },
+   "image": {
+    "src": "img/products/m45.webp",
+    "thumb": "img/products/m45.480.webp",
+    "w": 1000,
+    "h": 740
+   }
+  },
+  {
+   "number": "M46",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Cricova",
+    "ru": "Крикова",
+    "en": "Cricova",
+    "de": "Cricova",
+    "tr": "Cricova"
+   },
+   "image": {
+    "src": "img/products/m46.webp",
+    "thumb": "img/products/m46.480.webp",
+    "w": 1000,
+    "h": 725
+   }
+  },
+  {
+   "number": "M53",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Soroca și râul",
+    "ru": "Сороки и река",
+    "en": "Soroca & River",
+    "de": "Soroca und der Fluss",
+    "tr": "Soroca ve nehir"
+   },
+   "image": {
+    "src": "img/products/m53.webp",
+    "thumb": "img/products/m53.480.webp",
+    "w": 1000,
+    "h": 652
+   }
+  },
+  {
+   "number": "M63",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Orheiul Vechi",
+    "ru": "Старый Орхей",
+    "en": "Orheiul Vechi",
+    "de": "Orheiul Vechi",
+    "tr": "Orheiul Vechi"
+   },
+   "image": {
+    "src": "img/products/m63.webp",
+    "thumb": "img/products/m63.480.webp",
+    "w": 1000,
+    "h": 748
+   }
+  },
+  {
+   "number": "M77",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Ciotra",
+    "ru": "Чотра",
+    "en": "Ciotra",
+    "de": "Ciotra",
+    "tr": "Çotra"
+   },
+   "image": {
+    "src": "img/products/m77.webp",
+    "thumb": "img/products/m77.480.webp",
+    "w": 929,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M78",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Ceadîr-Lunga",
+    "ru": "Чадыр-Лунга",
+    "en": "Ceadîr-Lunga",
+    "de": "Ceadîr-Lunga",
+    "tr": "Çadır-Lunga"
+   },
+   "image": {
+    "src": "img/products/m78.webp",
+    "thumb": "img/products/m78.480.webp",
+    "w": 1000,
+    "h": 773
+   }
+  },
+  {
+   "number": "M80",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Comrat, calul negru",
+    "ru": "Комрат, чёрный конь",
+    "en": "Comrat Black Horse",
+    "de": "Comrat, schwarzes Pferd",
+    "tr": "Komrat, kara at"
+   },
+   "image": {
+    "src": "img/products/m80.webp",
+    "thumb": "img/products/m80.480.webp",
+    "w": 870,
+    "h": 1000
+   }
+  },
+  {
+   "number": "M82",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Găgăuzia și lupul",
+    "ru": "Гагаузия и волк",
+    "en": "Găgăuzia & Wolf",
+    "de": "Gagausien und der Wolf",
+    "tr": "Gagavuzya ve kurt"
+   },
+   "image": {
+    "src": "img/products/m82.webp",
+    "thumb": "img/products/m82.480.webp",
+    "w": 1000,
+    "h": 767
+   }
+  },
+  {
+   "number": "M83",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Fată găgăuză",
+    "ru": "Гагаузская девушка",
+    "en": "Gagauz Girl",
+    "de": "Gagausisches Mädchen",
+    "tr": "Gagauz kızı"
+   },
+   "image": {
+    "src": "img/products/m83.webp",
+    "thumb": "img/products/m83.480.webp",
+    "w": 1000,
+    "h": 919
+   }
+  },
+  {
+   "number": "M100",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Tomai",
+    "ru": "Томай",
+    "en": "Tomai",
+    "de": "Tomai",
+    "tr": "Tomay"
+   },
+   "image": {
+    "src": "img/products/m100.webp",
+    "thumb": "img/products/m100.480.webp",
+    "w": 1000,
+    "h": 834
+   }
+  },
+  {
+   "number": "M103",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Masa găgăuză",
+    "ru": "Гагаузская трапеза",
+    "en": "Gagauz Sofrasi",
+    "de": "Gagausische Tafel",
+    "tr": "Gagauz Sofrası"
+   },
+   "image": {
+    "src": "img/products/m103.webp",
+    "thumb": "img/products/m103.480.webp",
+    "w": 1000,
+    "h": 804
+   }
+  },
+  {
+   "number": "MM01B",
+   "section": "magnets",
+   "group": 5,
+   "name": {
+    "ro": "Chișinău, bronz",
+    "ru": "Кишинёв, бронза",
+    "en": "Chișinău Bronze",
+    "de": "Chișinău, Bronze",
+    "tr": "Kişinev, bronz"
+   },
+   "image": {
+    "src": "img/products/mm01b.webp",
+    "thumb": "img/products/mm01b.480.webp",
+    "w": 2178,
+    "h": 2184
+   }
+  },
+  {
+   "number": "MM01S",
+   "section": "magnets",
+   "group": 5,
+   "name": {
+    "ro": "Chișinău, argintiu",
+    "ru": "Кишинёв, серебро",
+    "en": "Chișinău Silver",
+    "de": "Chișinău, Silber",
+    "tr": "Kişinev, gümüş"
+   },
+   "image": {
+    "src": "img/products/mm01s.webp",
+    "thumb": "img/products/mm01s.480.webp",
+    "w": 2248,
+    "h": 2245
+   }
+  },
+  {
+   "number": "MS01",
+   "section": "magnets",
+   "group": 25,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/ms01.webp",
+    "thumb": "img/products/ms01.480.webp",
+    "w": 1000,
+    "h": 246
+   }
+  },
+  {
+   "number": "T110",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/t110.webp",
+    "thumb": "img/products/t110.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "T111",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Chișinău",
+    "ru": "Кишинёв",
+    "en": "Chișinău",
+    "de": "Chișinău",
+    "tr": "Kişinev"
+   },
+   "image": {
+    "src": "img/products/t111.webp",
+    "thumb": "img/products/t111.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "T112",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/t112.webp",
+    "thumb": "img/products/t112.480.webp",
+    "w": 1000,
+    "h": 998
+   }
+  },
+  {
+   "number": "T113",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Orașele Moldovei",
+    "ru": "Города Молдовы",
+    "en": "Orașele Moldovei",
+    "de": "Städte von Moldau",
+    "tr": "Moldova şehirleri"
+   },
+   "image": {
+    "src": "img/products/t113.webp",
+    "thumb": "img/products/t113.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "T114",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Soroca",
+    "ru": "Сороки",
+    "en": "Soroca",
+    "de": "Soroca",
+    "tr": "Soroca"
+   },
+   "image": {
+    "src": "img/products/t114.webp",
+    "thumb": "img/products/t114.480.webp",
+    "w": 999,
+    "h": 1000
+   }
+  },
+  {
+   "number": "T115",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Bender",
+    "ru": "Бендеры",
+    "en": "Bendery",
+    "de": "Bender",
+    "tr": "Bender"
+   },
+   "image": {
+    "src": "img/products/t115.webp",
+    "thumb": "img/products/t115.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "T116",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Transnistria",
+    "ru": "ПМР",
+    "en": "PMR",
+    "de": "Transnistrien",
+    "tr": "Transdinyester"
+   },
+   "image": {
+    "src": "img/products/t116.webp",
+    "thumb": "img/products/t116.480.webp",
+    "w": 1000,
+    "h": 960
+   }
+  },
+  {
+   "number": "T117",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Găgăuzia",
+    "ru": "Гагаузия",
+    "en": "Găgăuzia",
+    "de": "Gagausien",
+    "tr": "Gagavuzya"
+   },
+   "image": {
+    "src": "img/products/t117.webp",
+    "thumb": "img/products/t117.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "T120",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Comrat",
+    "ru": "Комрат",
+    "en": "Komrat",
+    "de": "Comrat",
+    "tr": "Komrat"
+   },
+   "image": {
+    "src": "img/products/t120.webp",
+    "thumb": "img/products/t120.480.webp",
+    "w": 1000,
+    "h": 995
+   }
+  },
+  {
+   "number": "T122",
+   "section": "plates",
+   "group": 3,
+   "name": {
+    "ro": "Ceadîr-Lunga",
+    "ru": "Чадыр-Лунга",
+    "en": "Ceadîr-Lunga",
+    "de": "Ceadîr-Lunga",
+    "tr": "Çadır-Lunga"
+   },
+   "image": {
+    "src": "img/products/t122.webp",
+    "thumb": "img/products/t122.480.webp",
+    "w": 1000,
+    "h": 974
+   }
+  },
+  {
+   "number": "TF02",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Cetatea Soroca Exclusiv",
+    "ru": "Сорокская крепость, эксклюзив",
+    "en": "Cetatea Soroca Exclusive",
+    "de": "Festung Soroca exklusiv",
+    "tr": "Soroca Kalesi özel"
+   },
+   "image": {
+    "src": "img/products/tf02.webp",
+    "thumb": "img/products/tf02.480.webp",
+    "w": 600,
+    "h": 600
+   }
+  },
+  {
+   "number": "TF03",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Chirsova",
+    "ru": "Кирсово",
+    "en": "Chirsova",
+    "de": "Chirsova",
+    "tr": "Kirsova"
+   },
+   "image": {
+    "src": "img/products/tf03.webp",
+    "thumb": "img/products/tf03.480.webp",
+    "w": 567,
+    "h": 567
+   }
+  },
+  {
+   "number": "TF04",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Dezghingea",
+    "ru": "Дезгинжа",
+    "en": "Dezginca",
+    "de": "Dezginca",
+    "tr": "Dezgince"
+   },
+   "image": {
+    "src": "img/products/tf04.webp",
+    "thumb": "img/products/tf04.480.webp",
+    "w": 567,
+    "h": 567
+   }
+  },
+  {
+   "number": "TF06",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Leova",
+    "ru": "Леова",
+    "en": "Leova",
+    "de": "Leova",
+    "tr": "Leova"
+   },
+   "image": {
+    "src": "img/products/tf06.webp",
+    "thumb": "img/products/tf06.480.webp",
+    "w": 600,
+    "h": 600
+   }
+  },
+  {
+   "number": "TF07",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Hîncești",
+    "ru": "Хынчешты",
+    "en": "Hîncești",
+    "de": "Hîncești",
+    "tr": "Hîncești"
+   },
+   "image": {
+    "src": "img/products/tf07.webp",
+    "thumb": "img/products/tf07.480.webp",
+    "w": 567,
+    "h": 567
+   }
+  },
+  {
+   "number": "TF118",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Tomai",
+    "ru": "Томай",
+    "en": "Tomai",
+    "de": "Tomai",
+    "tr": "Tomay"
+   },
+   "image": {
+    "src": "img/products/tf118.webp",
+    "thumb": "img/products/tf118.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "TF121",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Floarea Moldova",
+    "ru": "Цветок Молдовы",
+    "en": "Floarea Moldova",
+    "de": "Blume von Moldau",
+    "tr": "Moldova çiçeği"
+   },
+   "image": {
+    "src": "img/products/tf121.webp",
+    "thumb": "img/products/tf121.480.webp",
+    "w": 956,
+    "h": 1000
+   }
+  },
+  {
+   "number": "TF122",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Ceadîr-Lunga",
+    "ru": "Чадыр-Лунга",
+    "en": "Ceadîr-Lunga",
+    "de": "Ceadîr-Lunga",
+    "tr": "Çadır-Lunga"
+   },
+   "image": {
+    "src": "img/products/tf122.webp",
+    "thumb": "img/products/tf122.480.webp",
+    "w": 1000,
+    "h": 1000
+   }
+  },
+  {
+   "number": "TF123",
+   "section": "plates",
+   "group": 4,
+   "name": {
+    "ro": "Floarea Cricova",
+    "ru": "Цветок Крикова",
+    "en": "Floarea Cricova",
+    "de": "Blume von Cricova",
+    "tr": "Cricova çiçeği"
+   },
+   "image": {
+    "src": "img/products/tf123.webp",
+    "thumb": "img/products/tf123.480.webp",
+    "w": 956,
+    "h": 1000
+   }
+  },
+  {
+   "number": "P01",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Monumentul lui Ștefan cel Mare",
+    "ru": "Памятник Штефану чел Маре",
+    "en": "Stephen the Great Monument",
+    "de": "Denkmal Stefans des Großen",
+    "tr": "Büyük Stefan Anıtı"
+   },
+   "image": {
+    "src": "img/products/p01.webp",
+    "thumb": "img/products/p01.480.webp",
+    "w": 1000,
+    "h": 660
+   }
+  },
+  {
+   "number": "P02",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Arcul de Triumf din Chișinău",
+    "ru": "Триумфальная арка Кишинёва",
+    "en": "Triumphal Arch of Chișinău",
+    "de": "Triumphbogen von Chișinău",
+    "tr": "Kişinev Zafer Takı"
+   },
+   "image": {
+    "src": "img/products/p02.webp",
+    "thumb": "img/products/p02.480.webp",
+    "w": 1000,
+    "h": 660
+   }
+  },
+  {
+   "number": "P03",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Catedrala Nașterea Domnului",
+    "ru": "Кафедральный собор Рождества Христова",
+    "en": "Nativity of Christ Cathedral",
+    "de": "Kathedrale Christi Geburt",
+    "tr": "İsa’nın Doğuşu Katedrali"
+   },
+   "image": {
+    "src": "img/products/p03.webp",
+    "thumb": "img/products/p03.480.webp",
+    "w": 1000,
+    "h": 660
+   }
+  },
+  {
+   "number": "P04",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Primăria Chișinău",
+    "ru": "Мэрия Кишинёва",
+    "en": "Chișinău City Hall",
+    "de": "Rathaus von Chișinău",
+    "tr": "Kişinev Belediye Binası"
+   },
+   "image": {
+    "src": "img/products/p04.webp",
+    "thumb": "img/products/p04.480.webp",
+    "w": 1000,
+    "h": 661
+   }
+  },
+  {
+   "number": "P05",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Sala cu Orgă, Chișinău",
+    "ru": "Органный зал, Кишинёв",
+    "en": "Organ Hall, Chișinău",
+    "de": "Orgelsaal, Chișinău",
+    "tr": "Org Salonu, Kişinev"
+   },
+   "image": {
+    "src": "img/products/p05.webp",
+    "thumb": "img/products/p05.480.webp",
+    "w": 1000,
+    "h": 660
+   }
+  },
+  {
+   "number": "P06",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Muzeul de Istorie din Chișinău",
+    "ru": "Музей истории Кишинёва",
+    "en": "History Museum of Chișinău",
+    "de": "Geschichtsmuseum in Chișinău",
+    "tr": "Kişinev Tarih Müzesi"
+   },
+   "image": {
+    "src": "img/products/p06.webp",
+    "thumb": "img/products/p06.480.webp",
+    "w": 660,
+    "h": 1000
+   }
+  },
+  {
+   "number": "P07",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Muzeul de Etnografie",
+    "ru": "Этнографический музей",
+    "en": "Museum of Ethnography",
+    "de": "Ethnografisches Museum",
+    "tr": "Etnografya Müzesi"
+   },
+   "image": {
+    "src": "img/products/p07.webp",
+    "thumb": "img/products/p07.480.webp",
+    "w": 1000,
+    "h": 661
+   }
+  },
+  {
+   "number": "P08",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Gara feroviară Chișinău",
+    "ru": "Железнодорожный вокзал Кишинёва",
+    "en": "Chișinău Railway Station",
+    "de": "Bahnhof Chișinău",
+    "tr": "Kişinev Tren Garı"
+   },
+   "image": {
+    "src": "img/products/p08.webp",
+    "thumb": "img/products/p08.480.webp",
+    "w": 1000,
+    "h": 660
+   }
+  },
+  {
+   "number": "P09",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Complexul Memorial „Eternitate”",
+    "ru": "Мемориальный комплекс «Вечность»",
+    "en": "Eternity Memorial Complex",
+    "de": "Gedenkkomplex „Ewigkeit“",
+    "tr": "Sonsuzluk Anıt Kompleksi"
+   },
+   "image": {
+    "src": "img/products/p09.webp",
+    "thumb": "img/products/p09.480.webp",
+    "w": 1000,
+    "h": 661
+   }
+  },
+  {
+   "number": "P10",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Biserica de lemn",
+    "ru": "Деревянная церковь",
+    "en": "Wooden church",
+    "de": "Holzkirche",
+    "tr": "Ahşap kilise"
+   },
+   "image": {
+    "src": "img/products/p10.webp",
+    "thumb": "img/products/p10.480.webp",
+    "w": 1000,
+    "h": 659
+   }
+  },
+  {
+   "number": "P11",
+   "section": "cards",
+   "group": 10,
+   "name": {
+    "ro": "Parcul Catedralei, Chișinău",
+    "ru": "Соборный парк, Кишинёв",
+    "en": "Cathedral Park, Chișinău",
+    "de": "Kathedralenpark, Chișinău",
+    "tr": "Katedral Parkı, Kişinev"
+   },
+   "image": {
+    "src": "img/products/p11.webp",
+    "thumb": "img/products/p11.480.webp",
+    "w": 1000,
+    "h": 716
+   }
+  },
+  {
+   "number": "P21",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, orașul vinului AR",
+    "ru": "Крикова, винный город AR",
+    "en": "Cricova Wine City AR",
+    "de": "Cricova, Weinstadt AR",
+    "tr": "Cricova Şarap Şehri AR"
+   },
+   "image": {
+    "src": "img/products/p21.webp",
+    "thumb": "img/products/p21.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P22",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, sala de degustare AR",
+    "ru": "Крикова, дегустационный зал AR",
+    "en": "Cricova Tasting Room AR",
+    "de": "Cricova, Verkostungssaal AR",
+    "tr": "Cricova Tadım Salonu AR"
+   },
+   "image": {
+    "src": "img/products/p22.webp",
+    "thumb": "img/products/p22.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P23",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, orașul vinului AR",
+    "ru": "Крикова, винный город AR",
+    "en": "Cricova Wine City AR",
+    "de": "Cricova, Weinstadt AR",
+    "tr": "Cricova Şarap Şehri AR"
+   },
+   "image": {
+    "src": "img/products/p23.webp",
+    "thumb": "img/products/p23.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P24",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, orașul vinului AR",
+    "ru": "Крикова, винный город AR",
+    "en": "Cricova Wine City AR",
+    "de": "Cricova, Weinstadt AR",
+    "tr": "Cricova Şarap Şehri AR"
+   },
+   "image": {
+    "src": "img/products/p24.webp",
+    "thumb": "img/products/p24.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P25",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, orașul vinului AR",
+    "ru": "Крикова, винный город AR",
+    "en": "Cricova Wine City AR",
+    "de": "Cricova, Weinstadt AR",
+    "tr": "Cricova Şarap Şehri AR"
+   },
+   "image": {
+    "src": "img/products/p25.webp",
+    "thumb": "img/products/p25.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P26",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova Regatul Vinului AR",
+    "ru": "Крикова, Царство вина AR",
+    "en": "Cricova Regatul Vinului AR",
+    "de": "Cricova, Königreich des Weins AR",
+    "tr": "Cricova Şarap Krallığı AR"
+   },
+   "image": {
+    "src": "img/products/p26.webp",
+    "thumb": "img/products/p26.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P27",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, orașul vinului AR",
+    "ru": "Крикова, винный город AR",
+    "en": "Cricova Wine City AR",
+    "de": "Cricova, Weinstadt AR",
+    "tr": "Cricova Şarap Şehri AR"
+   },
+   "image": {
+    "src": "img/products/p27.webp",
+    "thumb": "img/products/p27.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P28",
+   "section": "cards",
+   "group": 15,
+   "name": {
+    "ro": "Cricova, biserica AR",
+    "ru": "Крикова, церковь AR",
+    "en": "Cricova Church AR",
+    "de": "Cricova, Kirche AR",
+    "tr": "Cricova Kilisesi AR"
+   },
+   "image": {
+    "src": "img/products/p28.webp",
+    "thumb": "img/products/p28.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P31",
+   "section": "cards",
+   "group": 16,
+   "name": {
+    "ro": "Orheiul Vechi, răsărit AR",
+    "ru": "Старый Орхей, рассвет AR",
+    "en": "Orheiul Vechi Sunrise AR",
+    "de": "Orheiul Vechi, Sonnenaufgang AR",
+    "tr": "Orheiul Vechi’de gün doğumu AR"
+   },
+   "image": {
+    "src": "img/products/p31.webp",
+    "thumb": "img/products/p31.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P32",
+   "section": "cards",
+   "group": 16,
+   "name": {
+    "ro": "Biserica de la Orheiul Vechi AR",
+    "ru": "Старый Орхей, церковь AR",
+    "en": "Church Orheiul Vechi AR",
+    "de": "Kirche von Orheiul Vechi AR",
+    "tr": "Orheiul Vechi Kilisesi AR"
+   },
+   "image": {
+    "src": "img/products/p32.webp",
+    "thumb": "img/products/p32.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P33",
+   "section": "cards",
+   "group": 16,
+   "name": {
+    "ro": "Crucea de la Orheiul Vechi AR",
+    "ru": "Старый Орхей, крест AR",
+    "en": "Cross Orheiul Vechi AR",
+    "de": "Kreuz von Orheiul Vechi AR",
+    "tr": "Orheiul Vechi Haçı AR"
+   },
+   "image": {
+    "src": "img/products/p33.webp",
+    "thumb": "img/products/p33.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P34",
+   "section": "cards",
+   "group": 16,
+   "name": {
+    "ro": "Canionul Orheiul Vechi AR",
+    "ru": "Старый Орхей, каньон AR",
+    "en": "Canyon Orheiul Vechi AR",
+    "de": "Schlucht von Orheiul Vechi AR",
+    "tr": "Orheiul Vechi Kanyonu AR"
+   },
+   "image": {
+    "src": "img/products/p34.webp",
+    "thumb": "img/products/p34.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P41",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Memorialul din Comrat AR",
+    "ru": "Комрат, мемориал AR",
+    "en": "Memorial Comrat AR",
+    "de": "Gedenkstätte Comrat AR",
+    "tr": "Komrat Anıtı AR"
+   },
+   "image": {
+    "src": "img/products/p41.webp",
+    "thumb": "img/products/p41.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P42",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Orașul Comrat AR",
+    "ru": "Город Комрат AR",
+    "en": "Comrat city AR",
+    "de": "Stadt Comrat AR",
+    "tr": "Komrat Şehri AR"
+   },
+   "image": {
+    "src": "img/products/p42.webp",
+    "thumb": "img/products/p42.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P43",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Vinăria din Comrat AR",
+    "ru": "Комрат, винзавод AR",
+    "en": "Winery Comrat AR",
+    "de": "Weinkellerei Comrat AR",
+    "tr": "Komrat Şarap İşletmesi AR"
+   },
+   "image": {
+    "src": "img/products/p43.webp",
+    "thumb": "img/products/p43.480.webp",
+    "w": 584,
+    "h": 390
+   }
+  },
+  {
+   "number": "P44",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Lenin, Comrat AR",
+    "ru": "Ленин, Комрат AR",
+    "en": "Lenin Comrat AR",
+    "de": "Lenin, Comrat AR",
+    "tr": "Lenin, Komrat AR"
+   },
+   "image": {
+    "src": "img/products/p44.webp",
+    "thumb": "img/products/p44.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P45",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Tancul din Comrat AR",
+    "ru": "Комрат, танк AR",
+    "en": "Tank Comrat AR",
+    "de": "Panzer in Comrat AR",
+    "tr": "Komrat’taki tank AR"
+   },
+   "image": {
+    "src": "img/products/p45.webp",
+    "thumb": "img/products/p45.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P46",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Universitatea din Comrat AR",
+    "ru": "Комратский университет AR",
+    "en": "University Comrat AR",
+    "de": "Universität Comrat AR",
+    "tr": "Komrat Üniversitesi AR"
+   },
+   "image": {
+    "src": "img/products/p46.webp",
+    "thumb": "img/products/p46.480.webp",
+    "w": 600,
+    "h": 405
+   }
+  },
+  {
+   "number": "P47",
+   "section": "cards",
+   "group": 17,
+   "name": {
+    "ro": "Catedrala din Comrat AR",
+    "ru": "Комрат, собор AR",
+    "en": "Cathedral Comrat AR",
+    "de": "Kathedrale von Comrat AR",
+    "tr": "Komrat Katedrali AR"
+   },
+   "image": {
+    "src": "img/products/p47.webp",
+    "thumb": "img/products/p47.480.webp",
+    "w": 584,
+    "h": 390
+   }
+  },
+  {
+   "number": "P51",
+   "section": "cards",
+   "group": 18,
+   "name": {
+    "ro": "Conacul Manuc-Bei, Hîncești AR",
+    "ru": "Усадьба Манук-Бея, Хынчешты AR",
+    "en": "Manuc Bey Palace Hîncești AR",
+    "de": "Palast Manuc Bey, Hîncești AR",
+    "tr": "Manuk Bey Sarayı, Hîncești AR"
+   },
+   "image": {
+    "src": "img/products/p51.webp",
+    "thumb": "img/products/p51.480.webp",
+    "w": 600,
+    "h": 400
+   }
+  },
+  {
+   "number": "P52",
+   "section": "cards",
+   "group": 18,
+   "name": {
+    "ro": "Memorialul din Hîncești AR",
+    "ru": "Хынчешты, мемориал AR",
+    "en": "Memorial Hîncești AR",
+    "de": "Gedenkstätte Hîncești AR",
+    "tr": "Hîncești Anıtı AR"
+   },
+   "image": {
+    "src": "img/products/p52.webp",
+    "thumb": "img/products/p52.480.webp",
+    "w": 600,
+    "h": 405
+   }
+  },
+  {
+   "number": "P53",
+   "section": "cards",
+   "group": 18,
+   "name": {
+    "ro": "Ștefan cel Mare, Hîncești AR",
+    "ru": "Штефан чел Маре, Хынчешты AR",
+    "en": "Ștefan cel Mare Hîncești AR",
+    "de": "Stefan der Große, Hîncești AR",
+    "tr": "Büyük Stefan, Hîncești AR"
+   },
+   "image": {
+    "src": "img/products/p53.webp",
+    "thumb": "img/products/p53.480.webp",
+    "w": 1000,
+    "h": 667
+   }
+  },
+  {
+   "number": "P54",
+   "section": "cards",
+   "group": 19,
+   "name": {
+    "ro": "Cetatea Soroca AR",
+    "ru": "Сорокская крепость AR",
+    "en": "Fort Soroca AR",
+    "de": "Festung Soroca AR",
+    "tr": "Soroca Kalesi AR"
+   },
+   "image": {
+    "src": "img/products/p54.webp",
+    "thumb": "img/products/p54.480.webp",
+    "w": 700,
+    "h": 473
+   }
+  },
+  {
+   "number": "B20",
+   "section": "keychains",
+   "group": 13,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/b20.webp",
+    "thumb": "img/products/b20.480.webp",
+    "w": 948,
+    "h": 943
+   },
+   "back": {
+    "src": "img/products/b20-back.webp",
+    "thumb": "img/products/b20-back.480.webp",
+    "w": 822,
+    "h": 822
+   }
+  },
+  {
+   "number": "B21",
+   "section": "keychains",
+   "group": 13,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/b21.webp",
+    "thumb": "img/products/b21.480.webp",
+    "w": 300,
+    "h": 300
+   },
+   "back": {
+    "src": "img/products/b21-back.webp",
+    "thumb": "img/products/b21-back.480.webp",
+    "w": 822,
+    "h": 822
+   }
+  },
+  {
+   "number": "B22",
+   "section": "keychains",
+   "group": 13,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/b22.webp",
+    "thumb": "img/products/b22.480.webp",
+    "w": 300,
+    "h": 300
+   },
+   "back": {
+    "src": "img/products/b22-back.webp",
+    "thumb": "img/products/b22-back.480.webp",
+    "w": 822,
+    "h": 822
+   }
+  },
+  {
+   "number": "B23",
+   "section": "keychains",
+   "group": 13,
+   "name": {
+    "ro": "Moldova",
+    "ru": "Молдова",
+    "en": "Moldova",
+    "de": "Moldau",
+    "tr": "Moldova"
+   },
+   "image": {
+    "src": "img/products/b23.webp",
+    "thumb": "img/products/b23.480.webp",
+    "w": 300,
+    "h": 301
+   },
+   "back": {
+    "src": "img/products/b23-back.webp",
+    "thumb": "img/products/b23-back.480.webp",
+    "w": 822,
+    "h": 822
+   }
+  },
+  {
+   "number": "B30",
+   "section": "keychains",
+   "group": 13,
+   "name": {
+    "ro": "Orheiul Vechi",
+    "ru": "Старый Орхей",
+    "en": "Orheiul Vechi",
+    "de": "Orheiul Vechi",
+    "tr": "Orheiul Vechi"
+   },
+   "image": {
+    "src": "img/products/b30.webp",
+    "thumb": "img/products/b30.480.webp",
+    "w": 500,
+    "h": 499
+   },
+   "back": {
+    "src": "img/products/b30-back.webp",
+    "thumb": "img/products/b30-back.480.webp",
+    "w": 822,
+    "h": 822
+   }
+  },
+  {
+   "number": "St01",
+   "section": "statues",
+   "group": 22,
+   "name": {
+    "ro": "Ștefan cel Mare, mărime mare",
+    "ru": "Штефан чел Маре, большая",
+    "en": "Ștefan cel Mare Big",
+    "de": "Stefan der Große, groß",
+    "tr": "Büyük Stefan, büyük boy"
+   },
+   "image": {
+    "src": "img/products/st01.webp",
+    "thumb": "img/products/st01.480.webp",
+    "w": 508,
+    "h": 1000
+   }
+  },
+  {
+   "number": "St02",
+   "section": "statues",
+   "group": 23,
+   "name": {
+    "ro": "Ștefan cel Mare, mărime mică",
+    "ru": "Штефан чел Маре, малая",
+    "en": "Ștefan cel Mare small",
+    "de": "Stefan der Große, klein",
+    "tr": "Büyük Stefan, küçük boy"
+   },
+   "image": {
+    "src": "img/products/st02.webp",
+    "thumb": "img/products/st02.480.webp",
+    "w": 508,
+    "h": 1000
+   }
+  }
+ ]
+}

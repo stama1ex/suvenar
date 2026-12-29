@@ -1,0 +1,688 @@
+{
+ "HomePage": {
+  "meta": {
+   "title": "Artırılmış gerçeklikli hediyelikler",
+   "description": "Telefon kamerasında canlanan magnetler, tabaklar, kartpostallar ve anahtarlıklar: kamerayı doğrultun, resim 3D bir sahneye dönüşsün. Uygulama gerekmez. Mağazalar için toptan fiyatlar."
+  },
+  "ar_demo_title": "Hemen deneyin",
+  "ar_demo_subtitle": "Kodu telefonunuzla tarayın ve kamerayı doğrudan ekrandaki magnete doğrultun — resim canlanacak. Hediyeliğin kendisini de 3D olarak çevirebilirsiniz.",
+  "ar_demo_tab_ar": "AR işaretçisi",
+  "ar_demo_tab_3d": "3D model",
+  "ar_demo_marker_caption": "Telefonunuzun kamerasını buraya doğrultun",
+  "ar_demo_drag": "Döndürmek için sürükleyin",
+  "ar_demo_swipe": "Döndürmek için parmağınızı yana kaydırın",
+  "ar_demo_loading": "3D model yükleniyor…",
+  "ar_demo_failed": "3D model yüklenemedi",
+  "ar_demo_phone_title": "Magneti doğrudan ekrandan canlandırın",
+  "ar_demo_qr_label": "QR kod: magnetin canlandırmasını telefonda açın",
+  "ar_demo_step_scan": "Kodu telefonunuzun kamerasıyla tarayın",
+  "ar_demo_step_point": "Telefonu ekrandaki magnete doğrultun",
+  "ar_demo_show_marker": "Magneti göster",
+  "ar_demo_step_watch": "Resmin nasıl canlandığını izleyin",
+  "ar_demo_touch_title": "Magneti kamerayla canlandırın",
+  "ar_demo_touch_text": "Kamerayı QR kodlu bir hediyeliğe doğrultun — ya da bu sayfayı bilgisayarda açıp telefonu ekrana doğrultun.",
+  "ar_demo_open_camera": "Kamerayı aç",
+  "ar_demo_watch": "Kamerasız izle",
+  "ar_demo_3d_title": "Hediyeliği 3D olarak çevirin",
+  "ar_demo_3d_text": "Aynı magnet — kabartmasını her yönden inceleyin.",
+  "hero_title": "Bu hediyelik",
+  "hero_title_accent": "canlanıyor",
+  "hero_subtitle": "Hediyelik eşyanın üzerindeki QR kodu tarayın. Görsel telefonunuzun tarayıcısında üç boyutlu olarak canlansın. Uygulama gerekmez.",
+  "stat_products": "{count, plural, one {hediyelik} other {hediyelik}} katalogda",
+  "stat_collections": "{count, plural, one {koleksiyon} other {koleksiyon}} ve malzeme",
+  "stat_categories": "ürün {count, plural, one {kategorisi} other {kategorisi}}",
+  "hero_video_step_point": "Doğrult",
+  "hero_video_step_scan": "Tara",
+  "hero_video_step_alive": "Canlandır",
+  "hero_video_alive": "Canlanıyor",
+  "hero_video_pause": "Videoyu duraklat",
+  "hero_video_play": "Videoyu oynat",
+  "hero_video_on_screen": "Ekranda",
+  "hero_video_in_hand": "Elinizde",
+  "hero_video_souvenir": "Sadece bir hediyelik",
+  "hero_video_from_print": "Düz bir resimden",
+  "hero_video_3d": "3D sahne",
+  "hero_video_magnet": "Magnet",
+  "hero_video_relief": "Hacimli kabartma",
+  "categories_title": "Neler üretiyoruz",
+  "categories_subtitle": "{live, plural, =0 {Henüz satışta kategori yok} =1 {Bir kategori şimdiden satışta} =2 {İki kategori şimdiden satışta} =3 {Üç kategori şimdiden satışta} =4 {Dört kategori şimdiden satışta} =5 {Beş kategori şimdiden satışta} =6 {Altı kategori şimdiden satışta} other {# kategori şimdiden satışta}}{soon, plural, =0 {.} =1 {, bir kategori daha hazırlanıyor.} =2 {, iki kategori daha hazırlanıyor.} other {, # kategori daha hazırlanıyor.}}",
+  "category_go": "Katalog",
+  "lens_hint": "Telefonu gezdir",
+  "lens_pause": "Telefonu durdur",
+  "lens_play": "Gösterime devam et",
+  "how_title": "Nasıl çalışır",
+  "how_subtitle": "Hediyelik rafından elinizdeki 3D sahneye üç adım.",
+  "how_hint": "Aşağı kaydır",
+  "how_scan_open": "Canlandırmayı aç",
+  "how_alive_loading": "Canlandırma yükleniyor…",
+  "how_step_1_title": "Bir hediyelik seç",
+  "how_step_1_text": "Magnet, tabak veya kartpostal — her birinin üzerinde kendi QR kodu basılı.",
+  "how_step_2_title": "QR kodu tara",
+  "how_step_2_text": "Telefon kamerası canlandırma sayfasını açar. Uygulama kurmana gerek yok.",
+  "how_step_3_title": "Nasıl canlandığını izle",
+  "how_step_3_text": "Kamerayı resme doğrult — resim ekranda hacimli bir sahneye dönüşür.",
+  "how_preview_title": "Magnet işte böyle canlanıyor",
+  "how_preview_description": "Gerçek hayatta kamerayı hediyeliğe doğrulttuğunuzda bu canlandırmayı göreceksiniz. Burada kamerasız izleyebilirsiniz.",
+  "how_preview_unavailable": "Demo şu anda kullanılamıyor. Lütfen daha sonra tekrar deneyin.",
+  "partner_title": "Hediyelik mi satıyorsunuz?",
+  "partner_text": "İş ortaklarımız artırılmış gerçeklikli hediyeliklerde toptan fiyatlardan ve sipariş geçmişini gösteren kişisel bir panelden yararlanır.",
+  "partner_cta": "Başvuru yapın",
+  "install_title": "Suvenar telefonunuzun ana ekranında",
+  "install_text": "Siteyi ana ekrana ekleyin: katalog, siparişler ve iş ortağı hesabı tek dokunuşla, tam ekran ve adres çubuğu olmadan açılır. Uygulama mağazasına gerek yok.",
+  "install_cta": "Yükle",
+  "install_cta_note": "Simge diğer uygulamalarınızın yanında görünür.",
+  "install_ios_1": "“Paylaş”a dokunun — Safari’de “•••” menüsünde olabilir",
+  "install_ios_2": "“Ana Ekrana Ekle”yi seçin",
+  "install_ios_3": "“Ekle”ye dokunun — simge ekranda görünür",
+  "install_android_1": "Tarayıcı menüsünü açın",
+  "install_android_2": "“Uygulamayı yükle” veya “Ana ekrana ekle”yi seçin",
+  "install_android_3": "Onaylayın — simge ekranda görünür",
+  "install_done_title": "Tamam — Suvenar ekranda",
+  "install_done_text": "Siteyi ana ekrandaki simgeden açın: hemen ve tam ekran başlar."
+ },
+ "ContactsPage": {
+  "meta": {
+   "title": "Suvenar İletişim",
+   "description": "İş birliği, AR/VR danışmanlığı ve hediyelik siparişleri için Suvenar'ın kurucusu Yuri Stamat ile iletişime geçin."
+  },
+  "title": "Yuri Stamat",
+  "description": "Suvenar'ın kurucusu ve yöneticisi. İş birliği, danışmanlık ve hizmetler için benimle iletişime geçin.",
+  "contact_title": "Bana ulaşın",
+  "services_title": "Hizmetler",
+  "phone": "Telefon: +373 680 33 007",
+  "email": "E-posta: info@suvenar.com",
+  "telegram": "Telegram: @Starion_digital",
+  "instagram": "Instagram: @starion_digital",
+  "youtube": "YouTube: @suvenar_com",
+  "services": {
+   "ar_souvenirs": "Siparişe özel AR hediyelikler",
+   "ar_vr_consulting": "AR/VR danışmanlığı",
+   "souvenir_design": "Hediyelik ürün tasarımı ve geliştirme"
+  }
+ },
+ "PartnerBenefits": {
+  "title_1": "Toptan fiyatlar",
+  "text_1": "Giriş yaptıktan sonra fiyatlarınız doğrudan katalogda görünür.",
+  "title_2": "İş ortağı paneli",
+  "text_2": "Siparişleriniz ve geçmişleri tek bir yerde.",
+  "title_3": "Artırılmış gerçeklik",
+  "text_3": "Müşteri telefon kamerasını doğrultur ve hediyelik canlanır. Uygulama gerekmez."
+ },
+ "Header": {
+  "skip_to_content": "İçeriğe geç",
+  "logo": "Suvenar",
+  "open_menu": "Menüyü aç",
+  "menu": "Menü",
+  "home": "Ana sayfa",
+  "categories": "Hediyelikler",
+  "contacts": "İletişim",
+  "contact_call": "Bizi arayın",
+  "contact_telegram": "Telegram'dan yazın",
+  "contact_email": "E-posta gönderin",
+  "language": "Dil",
+  "soon": "Yakında",
+  "my_account": "Hesabım",
+  "email_recommended": "Hesap ayarlarında bir e-posta adresi bağlamanızı öneririz",
+  "partners": "İş ortaklarına",
+  "where_to_buy": "Satış noktaları",
+  "models_count": "{count, plural, one {# model} other {# model}}",
+  "menu_how": "Nasıl çalışır",
+  "tab_home": "Ana sayfa",
+  "tab_where": "Mağazalar",
+  "tab_orders": "Siparişler",
+  "tab_admin": "Yönetim",
+  "bottom_nav": "Site bölümleri",
+  "picker_title": "Hangi hediyelikler ilginizi çekiyor?",
+  "picker_hint": "Bir tür seçin, tüm modelleri gösterelim",
+  "order_cta": "Sipariş ver",
+  "order_title": "Nereden başlayalım?",
+  "order_hint": "Hediyelik türünü seçin, fiyatlı katalog açılsın"
+ },
+ "Categories": {
+  "magnet": {
+   "name": "Magnetler",
+   "description": "Artırılmış gerçeklikle canlanan magnetler."
+  },
+  "plate": {
+   "name": "Tabaklar",
+   "description": "Artırılmış gerçeklikli güzel hatıra tabakları."
+  },
+  "card": {
+   "name": "Kartpostallar",
+   "description": "Artırılmış gerçeklikli (AR) kartpostallar."
+  },
+  "keychain": {
+   "name": "Anahtarlıklar",
+   "description": "Artırılmış gerçeklikli, göz alıcı biçimde kişiselleştirilmiş anahtarlıklar."
+  },
+  "statue": {
+   "name": "Heykelcikler",
+   "description": "Çeşitli kişilerin ve mekânların figürleri."
+  },
+  "ball": {
+   "name": "Cam küreler",
+   "description": "Farklı sahneler içeren cam küreler."
+  }
+ },
+ "Catalog": {
+  "meta": {
+   "description": "Moldova manzaralı mermer, ahşap ve metal magnetler: telefonunuzun kamerasını doğrultun, resim canlansın.",
+   "description_plates": "Telefon kamerasında canlanan, Moldova manzaralı hatıra tabakları.",
+   "description_cards": "Her tasarımın AR ile canlandığı artırılmış gerçeklikli kartpostal koleksiyonumuzu keşfedin.",
+   "description_keychains": "Tarzınıza göre kişiselleştirilen, artırılmış gerçeklikli anahtarlık koleksiyonumuza göz atın.",
+   "description_statues": "Hatıra heykelcik koleksiyonumuzu keşfedin: ünlü kişilerin ve mekânların figürleri."
+  },
+  "magnets_title": "Magnet kataloğu",
+  "plates_title": "Tabak kataloğu",
+  "cards_title": "Kartpostal kataloğu",
+  "keychains_title": "Anahtarlık kataloğu",
+  "statues_title": "Heykelcik kataloğu",
+  "prev_category": "Önceki: {name}",
+  "next_category": "Sonraki: {name}",
+  "search_placeholder": "Ürün kodu veya ada göre ara...",
+  "article": "Ürün kodu",
+  "add_to_order": "Siparişe ekle",
+  "product_page": "Ürün sayfası",
+  "buy_title": "Satın almak mı istiyorsunuz?",
+  "buy_text": "Hediyeliklerimiz Moldova'nın her yerindeki hediyelik eşya mağazalarında ve kitapçılarda satılıyor.",
+  "buy_cta": "Satış noktaları",
+  "retail_link": "Perakende satış noktaları",
+  "partner_cta_short": "Hediyelik mi satıyorsunuz?",
+  "partner_cta_description": "Fiyatları görmek ve doğrudan sipariş vermek için iş ortağı olarak kaydolun",
+  "partner_cta_button": "İş ortaklığına başvurun",
+  "in_cart_qty": "Siparişte: {qty} adet",
+  "add_more": "Daha fazla ekle",
+  "remove_from_cart": "Siparişten çıkar",
+  "items_count": "Katalogda: {count}",
+  "flip_side": "Diğer yüzü göster",
+  "side_front": "Ön yüz",
+  "side_back": "Arka yüz",
+  "price_on_request": "Fiyat talep üzerine",
+  "no_price_hint": "Bu ürün için size henüz bir fiyat tanımlanmadı. Bize yazın, fiyatı ekleyelim; ardından sipariş verebilirsiniz.",
+  "qty_label": "Adet",
+  "qty_decrease": "Bir azalt",
+  "qty_increase": "Bir artır"
+ },
+ "ExampleBlock": {
+  "model_failed": "3D model yüklenemedi. İnternet bağlantınızı kontrol edip sayfayı yenileyin.",
+  "try_product": "3D olarak incele",
+  "try_hint": "Aynı hediyelik — her yönden inceleyin",
+  "drag_hint": "Döndürmek için sürükleyin · yakınlaştırmak için tekerlek veya iki parmak",
+  "ar_note": "Gerçek hayatta canlanır: QR kodu tarayın ve kamerayı hediyeliğe doğrultun"
+ },
+ "Scene": {
+  "loading": "Yükleniyor %{progress}"
+ },
+ "Footer": {
+  "contents": "İçindekiler",
+  "tagline": "Artırılmış gerçeklikli hediyelikler: telefon kamerasında canlanan magnetler, tabaklar ve kartpostallar.",
+  "channel": "YouTube kanalımız",
+  "channel_text": "Hediyeliklerimiz ve QR kodlarının ardında açılan dünyalar hakkında kısa filmler.",
+  "channel_subscribe": "Abone ol",
+  "channel_watch": "“{title}” filmini YouTube'da izle",
+  "channel_play": "Videoyu oynat",
+  "channel_pause": "Videoyu duraklat",
+  "catalog": "Katalog",
+  "how": "Nasıl çalışır",
+  "where_to_buy": "Satış noktaları",
+  "partnership": "İş ortağımız olun",
+  "contact": "Bize ulaşın",
+  "back_to_top": "Yukarı",
+  "company": "Şirket",
+  "contacts": "İletişim",
+  "copyright": "© 2026 suvenar.com. Tüm hakları saklıdır.",
+  "terms": "Kullanım Koşulları",
+  "privacy": "Gizlilik Politikası"
+ },
+ "ThemeToggle": {
+  "toggle": "Temayı değiştir",
+  "light": "Açık",
+  "dark": "Koyu",
+  "mono": "Monokrom",
+  "system": "Sistem"
+ },
+ "PrivacyPolicy": {
+  "meta": {
+   "description": "Suvenar web sitesinin hangi verileri topladığı, neden topladığı, kimlerle paylaştığı ve bunları nasıl kontrol edebileceğiniz."
+  },
+  "title": "Gizlilik Politikası",
+  "introduction": "Sitede neleri topladığımız, neden topladığımız, kimlerle paylaştığımız ve bunları nasıl kontrol edebileceğiniz. Genel laflar yok: aşağıda gerçekte olanlar sıralanmıştır.",
+  "lastUpdated": "Son güncelleme",
+  "lastUpdatedDate": "19 Kasım 2026",
+  "translationNote": "Bu metin bir çeviridir. Farklılık olması hâlinde Rusça asıl metin esas alınır.",
+  "contact": "Verilerinizle ilgili sorular: info@suvenar.com",
+  "sections": [
+   {
+    "id": "controller",
+    "title": "Verilerinizden kim sorumludur",
+    "text": "Kişisel verilerin sorumlusu, suvenar.com sitesinin ve ar3d.io adresindeki artırılmış gerçeklik görüntüleyicisinin sahibi olan S.R.L. Starion Digital'dir (Moldova Cumhuriyeti). Erişim ve silme talepleri dahil, verilerle ilgili her türlü soru için info@suvenar.com adresine yazın veya +373 680 33 007 numarasını arayın; 30 gün içinde yanıt veririz. Ayrı bir veri koruma görevlimiz yoktur — başvuruları şirket müdürü ele alır."
+   },
+   {
+    "id": "dataCollection",
+    "title": "Hangi verileri topluyoruz",
+    "text": "Yalnızca sitenin onsuz çalışamayacağı verileri topluyoruz, fazlasını değil:",
+    "items": [
+     "Katalog ziyaretçileri: isteğe ait teknik veriler — IP adresi, tarayıcı ve cihaz türü, sayfa adresi. Bu veriler barındırma sağlayıcısına otomatik olarak ulaşır ve sitenin çalışması ve korunması için gereklidir.",
+     "Site ziyaret sayacı: bir günde kaç farklı ziyaretçi ve sayfa görüntülemesi olduğu. Sunucu ziyaretçiyi, IP adresi ve tarayıcı dizesinden gizli bir anahtarla türetilen geri döndürülemez bir parmak izi aracılığıyla tanır ve parmak izi doğrudan, yalnızca farklı değerleri sayabilen olasılıksal bir sayaca (HyperLogLog) gider: ne parmak izinin kendisi ne de IP adresi saklanır. Bunun için çerezler ve tarayıcı depolaması kullanılmaz; yönetim paneli ve “canlandırma” sayfaları sayaca dahil edilmez. Sayaç ayrıca ziyaretçileri ülkeye göre sayar: ülkeyi barındırma sağlayıcısı (Vercel) IP adresinden belirler ve sayaca yalnızca ülke kodu girer — adresin kendisi saklanmaz.",
+     "İş birliği başvurusu: telefon numarası, belirlediğiniz kullanıcı adı ve şifre, isteğe bağlı olarak e-posta, adres ve mesaj. Gönderenin IP adresi de saklanır: aynı adresten günde en fazla iki başvuru kabul edilir; bu nedenle adres iki gün saklanır, ardından silinir.",
+     "İş ortağı hesabı: ad, kullanıcı adı, telefon, e-posta ve adres, fiyatlarınız ve sistemdeki rolünüz. Şifre yalnızca geri döndürülemez bir özet (hash) olarak saklanır — onu ne biz ne de veritabanına erişim elde edebilecek biri okuyabilir.",
+     "Siparişler: ürünler ve miktarları, tutarlar, notlar ve teslimat adresi, tarih ve siparişi fiilen kimin verdiği — sizin mi yoksa adınıza bir yöneticinin mi. Siparişteki değişikliklerin geçmişi saklanır.",
+     "Panele girişler: her etkin oturum için tarayıcı dizesi (User-Agent), oluşturulma ve son kullanılma tarihleri, oturuma bir ad verdiyseniz o ad. Belirteçlerin (token) kendileri özet (hash) olarak saklanır. Giriş yaptığınız her tarayıcı için device etiketinin özeti ve son giriş tarihi saklanır: yeni bir oturum önceki adını bu sayede geri alır.",
+     "E-posta doğrulama ve şifre kurtarma: adres, tek kullanımlık kodun özeti (hash), deneme sayısı ve geçerlilik süresi.",
+     "Artırılmış gerçeklik görüntüleyicisi: tarama sayacı; gösterimin aşamaları (sayfa açıldı, kameraya izin verildi, hediyeliğe doğrultuldu) ile birlikte dil, IP adresinden belirlenen ülke, cihaz ve tarayıcı türü; hatalara ilişkin teknik bilgiler. Aynı telefondan yapılan tekrar gösterimin yeni bir gösterim sayılmaması için sunucu, IP adresinden ve tarayıcı dizesinden gizli bir anahtarla geri döndürülemez bir parmak izi hesaplar. Bunun için tarayıcınızda hiçbir şey saklanmaz, IP adresinin kendisi de bu kayıtlarda tutulmaz."
+    ]
+   },
+   {
+    "id": "camera",
+    "title": "Artırılmış gerçeklikte kamera",
+    "text": "“Canlandırma” sayfası kameraya erişim izni ister — bu izin olmadan hediyelik tanınamaz. Kamera görüntüsü tamamen sizin cihazınızda, tarayıcının kendi araçlarıyla işlenir: sunucularımıza gönderilmez, kaydedilmez ve saklanmaz. Ne kareler ne fotoğraflar ne de hediyeliğin yanında kadraja girmiş herhangi bir şey bize ulaşır. İzni tarayıcı verir; bu izni istediğiniz zaman tarayıcının ayarlarından geri alabilirsiniz."
+   },
+   {
+    "id": "purposes",
+    "title": "Bunu neden ve hangi hukuki dayanakla yapıyoruz",
+    "text": "Her veri türünün belirli bir amacı vardır:",
+    "items": [
+     "Siteyi sunmak ve aşırı yüklenmeye ve şifre tahmin denemelerine karşı korumak — meşru menfaatimiz.",
+     "İş birliği başvurusunu değerlendirmek ve hesap oluşturmak — talebiniz üzerine sözleşme kurulmadan önce atılan adımlar.",
+     "Paneli işletmek, siparişleri kabul etmek ve yerine getirmek, hesaplaşmaları yürütmek — sizinle yapılan sözleşmenin ifası.",
+     "Başvuru veya sipariş hakkında sizinle iletişime geçmek — sözleşmenin ifası ve meşru menfaat.",
+     "Muhasebe açısından önemli teslimat bilgilerini saklamak — yasal yükümlülüklerin yerine getirilmesi.",
+     "Hangi “canlandırmaların” ilgi gördüğünü ve çalışıp çalışmadığını anlamak için taramaları saymak ve gösterimin nerede kesildiğini görmek — meşru menfaat. Bu kayıtlar ad ve iletişim bilgisi içermez; cihaz parmak izi de IP adresine geri dönüştürülemez.",
+     "Siteyi kaç kişinin kullandığını anlamak için site ziyaretlerini saymak — meşru menfaat. Sayaç ne ad ne IP adresi ne de parmak izlerinin kendisini içerir.",
+     "Sitede reklam, profilleme ve hakkınızda otomatik karar alma yoktur; sayfalarda reklam ağları da yoktur."
+    ]
+   },
+   {
+    "id": "cookies",
+    "title": "Çerezler ve yerel depolama",
+    "text": "Sitede üçüncü taraf analiz araçları ve reklam ağları yoktur: tek bir üçüncü taraf çerezi bile yerleştirmiyoruz; ziyaretleri ise sunucumuz çerez kullanmadan kendisi sayar — nasıl sayıldığı yukarıda açıklanmıştır. Tarayıcınızda saklanan her şey sitenin kendisi için gereklidir ve tümü tarayıcınızın araçlarıyla silinebilir — tarayıcı yalnızca dili, temayı ve sepeti unutur:",
+    "items": [
+     "session ve session_bind — panele girişiniz. Sayfa betikleri tarafından okunamaz; son işleminizden itibaren yedi gün, ancak girişten itibaren en fazla 30 gün geçerlidir; çıkış yaptığınızda silinir.",
+     "device — bir sonraki girişte oturuma verdiğiniz adın (“Evden”) geri getirilmesini sağlayan tarayıcı etiketi. Giriş yaptığınızda yerleştirilir, sayfa betikleri tarafından okunamaz, son girişten itibaren 400 güne kadar saklanır ve çıkış yaptığınızda silinmez; biz yalnızca özetini (hash) saklarız.",
+     "sd_auth — sayfaya giriş yaptığınızı (iş ortağı ya da çalışan olarak) bildiren bir ipucu; böylece üst bölüm doğru düğmeleri hemen gösterir. Şifre veya belirteç içermez, en fazla 30 gün geçerlidir, çıkış yaptığınızda silinir.",
+     "locale — site dili: menüden seçtiğiniz dil ya da adresinde dil bulunan bir bağlantıyla (örneğin /en/) veya arama sonuçlarından açtığınız sayfanın dili. Bir yıl saklanır, çıkış yaptığınızda silinmez.",
+     "theme — seçtiğiniz tema; tarayıcıda süresiz saklanır.",
+     "cart-storage ve cart-owner — sepet: siparişe ayırdıklarınız ve sepetin kime ait olduğu; bu cihazdan başka bir iş ortağı giriş yaparsa başkasının sepetini görmez. Tarayıcınızda kalır ve bize yalnızca siparişi verdiğinizde ulaşır; çıkış yaptığınızda silinir.",
+     "cookieConsent — ekranın altındaki bildirimi okuduğunuza dair bir işaret; böylece bildirim tekrar gösterilmez. Süresiz saklanır.",
+     "sd-logged-out ve sd-chunk-reload — sekmenin deposunda (sessionStorage) tutulan teknik işaretler: ilki sayfa yeniden yüklendikten sonra çıkış yaptığınıza dair mesajı gösterir, ikincisi site güncellendikten sonra sayfanın durmadan yeniden yüklenmesini önler. Sekme kapatıldığında kaybolurlar.",
+     "sd-staff-device — yalnızca çalışanlarımızın cihazlarında: onların ziyaretlerinin ziyaret sayacına girmemesi için bir işaret. Tarayıcı orada yönetim paneli ayarlarını da saklar — filtreler, okunmuş bildirimler, liste görünümü, etiket yazdırma ayarları. Bunların hiçbiri ziyaretçilere yerleştirilmez."
+    ]
+   },
+   {
+    "id": "sharing",
+    "title": "Verileri kimlerle paylaşıyoruz",
+    "text": "Verileri satmıyoruz ve başkalarının reklamları için aktarmıyoruz. Verileri yalnızca sitenin onlarsız çalışamayacağı hizmet sağlayıcılar, her biri kendi payına düşen kısmıyla görür:",
+    "items": [
+     "site barındırma hizmeti (Vercel Inc., ABD) — istekleri işler ve teknik kayıtlar tutar;",
+     "veritabanı (Neon Inc., sunucular Frankfurt'ta, AB) — hesapları, siparişleri ve başvuruları saklar;",
+     "Cloudflare R2 nesne depolama ve dağıtım ağı — ürün görselleri, artırılmış gerçeklik dosyaları ve yedekler;",
+     "alan adımızın e-posta sunucusu — doğrulama, giriş ve şifre kurtarma kodlarını içeren e-postalar, başvurunun onaylandığına dair bildirim, sipariş durumu bildirimleri ve çalışanlarımıza, bir iş ortağının siparişte yaptığı değişikliklere ilişkin bildirimler;",
+     "Telegram (Telegram FZ-LLC) — çalışma sohbetlerimize şunlar gelir: başvuranın telefonu, adresi, kullanıcı adı ve mesajıyla birlikte her yeni başvuruya ilişkin bildirim; her sipariş için iş ortağının adını, telefonunu ve adresini, teslimat adresini, yorumu, kalemleri ve tutarları içeren bir mesaj ve dosya; hizmet uyarıları ve site hata bildirimleri — örneğin birinin şifresini tahmin etmeye çalıştığı kullanıcı adı;",
+     "Upstash — şifre tahmin denemelerini, kodların toplu gönderilmesini, “canlandırma” adreslerinin deneme yoluyla bulunmasını ve sayaçların şişirilmesini sınırlamak için IP adresine, kullanıcı adına veya e-posta adresine bağlı istek sıklığı sayaçlarını kısa süreliğine saklar; ayrıca site ziyaret sayaçlarını saklar — günlük sayaçları 400 güne kadar, tüm zamanların sayacını süresiz; bunlardan ne IP adresleri ne de parmak izleri çıkarılabilir;",
+     "ayrıca veriler, bir kamu makamının gerekçeli talebi üzerine açıklanabilir."
+    ]
+   },
+   {
+    "id": "transfers",
+    "title": "Yurt dışına aktarım",
+    "text": "Bu hizmet sağlayıcıların bir kısmı Moldova Cumhuriyeti ve Avrupa Ekonomik Alanı dışında, başta ABD'de bulunmaktadır. Aktarım, bu sağlayıcıların standart sözleşme hükümlerine dayanır ve sitenin çalışması için gereklidir: kendi sunucularımız yoktur. Bugün hangi sağlayıcıların kullanıldığını tam olarak bilmeniz gerekirse bize yazın — yukarıdaki listeyi güncel tutuyoruz."
+   },
+   {
+    "id": "retention",
+    "title": "Verileri ne kadar süre saklıyoruz",
+    "text": "Veriler tam olarak gerektiği süre boyunca saklanır:",
+    "items": [
+     "iş ortağı hesabı ve içeriği — iş birliği devam ettiği sürece ve siz silinmesini isteyene kadar;",
+     "siparişler — muhasebe kurallarının gerektirdiği süre boyunca; silinen bir sipariş yedi gün boyunca çöp kutusunda kalır, ardından kalıcı olarak silinir;",
+     "iş birliği başvuruları — değerlendirilmemiş başvuru karar verilene kadar saklanır; onaylanan başvuru iş ortağının hesabıyla birlikte kalır; reddedilen başvuru retten 6 ay sonra silinir. Gönderenin IP adresi iki gün sonra, başvuruyla birlikte saklanan şifre özeti (hash) ise başvuru hakkında karar verilir verilmez silinir;",
+     "giriş oturumları — son işlemden itibaren yedi gün, ancak girişten itibaren en fazla 30 gün, ardından silinir; elle sonlandırılan oturum hemen geçersiz olur ve bir gün sonra silinir;",
+     "giriş cihazı etiketleri (device) — son girişten itibaren 400 güne kadar;",
+     "tek kullanımlık doğrulama kodları — 10 dakika geçerlidir; kullanılan kod hemen, kullanılmayan kod ise süresi dolduktan bir gün sonra silinir;",
+     "artırılmış gerçeklik görüntüleyicisinin olayları — 180 gün, ardından gösterim tanımlayıcıları olmadan günlük toplamlara dönüştürülür; benzersiz tarama sayacı için cihaz parmak izleri — 400 gün;",
+     "yönetim panelindeki işlem kaydı — iki yıl; bu kayıttaki site hataları ve güvenlik uyarıları — altı ay;",
+     "site ziyaret sayaçları — günlük olarak, 400 güne kadar; tüm zamanların benzersiz ziyaretçi sayacı süresiz saklanır, ancak yalnızca bir toplam sayıdır: ondan ne adresler ne de parmak izleri çıkarılabilir;",
+     "veritabanı yedekleri — her gece oluşturulur; son 7 günün yedekleri, son 5 haftanın her biri için birer yedek ve son 12 ayın her biri için birer yedek saklanır, daha eskileri otomatik olarak silinir. Gece kontrolünün şüpheli bulduğu bir yedek incelenmek üzere ayrı tutulur ve o da 12 ay sonra otomatik olarak silinir. Talebiniz üzerine silinen veriler, yedekler yenilendikçe bunlardan da kaybolur — en geç 12 ay sonra."
+    ]
+   },
+   {
+    "id": "security",
+    "title": "Verileri nasıl koruyoruz",
+    "text": "Site yalnızca HTTPS üzerinden çalışır. Şifreler bcrypt özeti, giriş belirteçleri SHA-256 özeti olarak saklanır; giriş çerezleri sayfa betikleri tarafından okunamaz ve üçüncü taraf sitelere gönderilmez. Yönetim paneline erişim rollere göre ayrılmıştır: sipariş yöneticisi ayarları görmez, sıradan bir iş ortağı ise yalnızca kendi fiyatlarını ve kendi siparişlerini görür. Giriş denemelerinin, kod gönderimlerinin ve başvuruların sıklığı sınırlandırılmıştır. Hiçbir sistem tam güvenlik garantisi vermez, bu nedenle çok şey size de bağlıdır: başka hiçbir yerde kullanmadığınız bir şifre kullanın ve gereksiz oturumları profil ayarlarınızdan sonlandırın."
+   },
+   {
+    "id": "rights",
+    "title": "Haklarınız",
+    "text": "Aşağıdaki haklarınızı istediğiniz zaman kullanabilirsiniz. Talebinizi info@suvenar.com adresine gönderin — 30 gün içinde yanıt veririz; verileri yabancı birine vermemek için hesabın size ait olduğunu doğrulamanızı isteyebiliriz:",
+    "items": [
+     "hakkınızda hangi verilere sahip olduğumuzu öğrenmek ve bunların bir kopyasını almak;",
+     "yanlışlıkları düzeltmek — verilerin bir kısmı doğrudan profil ayarlarınızdan düzenlenebilir;",
+     "artık sözleşmenin ifası için gerekli değilse ve yasa bizi bunları saklamakla yükümlü kılmıyorsa verilerinizin silinmesini talep etmek;",
+     "işleme meşru menfaatimize dayandığında işlemeyi kısıtlamak veya işlemeye itiraz etmek;",
+     "verilerinizi makine tarafından okunabilir bir biçimde almak;",
+     "bir denetim makamına şikâyette bulunmak — Moldova'da bu, Ulusal Kişisel Verileri Koruma Merkezi'dir (datepersonale.md), AB'de ise ülkenizin ilgili makamıdır."
+    ]
+   },
+   {
+    "id": "children",
+    "title": "Çocuklar",
+    "text": "Site yetişkinlere yöneliktir: toptan fiyatlı katalog ve panel şirketler ve girişimciler içindir; 18 yaşından küçük kişilere hesap açmıyoruz. Artırılmış gerçeklik görüntüleyicisi herkese açıktır ve ne kayıt ne de kullanan kişi hakkında herhangi bir bilgi ister. Bir çocuğun bize kendi verilerini verdiğini düşünüyorsanız bize yazın — bu verileri sileriz."
+   },
+   {
+    "id": "changes",
+    "title": "Politikadaki değişiklikler",
+    "text": "Politika, sitenin kendisi değiştiğinde güncellenir — örneğin yeni bir hizmet sağlayıcı veya yeni bir form eklendiğinde. Yeni sürüm, değişiklik tarihiyle birlikte burada yayımlanır. İş ortaklarını ilgilendiren önemli değişiklikleri panelde veya bize bildirdiğiniz iletişim bilgileri aracılığıyla duyururuz."
+   }
+  ]
+ },
+ "Terms": {
+  "meta": {
+   "description": "Suvenar web sitesinin kullanım koşulları: hediyelik kataloğu, iş ortağı paneli ve artırılmış gerçeklik görüntüleyicisi."
+  },
+  "title": "Kullanım Koşulları",
+  "introduction": "Suvenar web sitesinin işleyişine ilişkin kurallar: hediyelik vitrini, toptan alıcı paneli ve artırılmış gerçeklik görüntüleyicisi. Siteyi açarak ve kullanarak bu koşulları kabul etmiş olursunuz.",
+  "lastUpdated": "Son güncelleme",
+  "lastUpdatedDate": "19 Kasım 2026",
+  "translationNote": "Bu metin bir çeviridir. Farklılık olması hâlinde Rusça asıl metin esas alınır.",
+  "contact": "Koşullarla ilgili sorular: info@suvenar.com, +373 680 33 007",
+  "sections": [
+   {
+    "id": "about",
+    "title": "Site ve bu koşullar hakkında",
+    "text": "suvenar.com sitesi ve ar3d.io adresindeki artırılmış gerçeklik görüntüleyicisi Suvenar markasının sahibi S.R.L. Starion Digital (Moldova Cumhuriyeti) tarafından işletilmektedir — bundan sonra “biz”. Burada kendi ürettiğimiz hediyelikleri sergiliyor, toptan iş birliği başvurularını kabul ediyor, iş ortağı panelini ve hediyeliklerin “canlandırma” sayfalarını işletiyoruz. Bu koşullar sitenin tüm bölümleri için geçerlidir ve Gizlilik Politikası ile tamamlanır. Bu koşulları kabul etmiyorsanız lütfen siteyi kullanmayın."
+   },
+   {
+    "id": "catalog",
+    "title": "Katalog ve fiyatlar",
+    "text": "Katalog yalnızca bilgilendirme amaçlıdır ve kamuya yönelik bir teklif (icap) niteliği taşımaz. Ürün, fotoğrafından ve 3D önizlemesinden farklı olabilir: hediyelikler elde yapılır ve partiler renk tonu ve doku bakımından farklılık gösterir. Katalog içeriği, özellikler ve stok durumu önceden haber verilmeksizin değişir. Site üzerinden perakende satış yapılmaz: fiyatlar yalnızca panele giriş yaptıktan sonra görünür, her iş ortağı için ayrı belirlenir ve ticari bilgi niteliğindedir — bunları üçüncü kişilere iletmeyin."
+   },
+   {
+    "id": "partnerAccount",
+    "title": "İş ortağı erişimi",
+    "text": "Panel başvuru üzerine açılır: telefon numaranızı belirtir, bir kullanıcı adı ve şifre belirler, isterseniz e-posta ve adres eklersiniz. Başvuruları elle inceleriz ve gerekçe göstermeden reddetme hakkımız saklıdır. Kullanıcı adı ve şifre size aittir: bunları gizli tutun, birden fazla çalışan için tek bir hesap açmayın ve hesabınız altında yapılan her şeyin sorumluluğunu üstlenin. Giriş, son işleminizden itibaren yedi gün, ancak en fazla 30 gün geçerlidir; ardından yeniden giriş yapmanız gerekir; etkin oturumların listesi profil ayarlarınızda görünür ve bunlardan herhangi biri sonlandırılabilir. E-posta belirtilmişse tek kullanımlık bir kodla doğrulanır — şifre kurtarma da bu adrese gönderilir. Bu koşulların ihlali hâlinde erişim askıya alınabilir veya kapatılabilir."
+   },
+   {
+    "id": "orders",
+    "title": "Siparişler",
+    "text": "Panelde verilen sipariş, kurulmuş bir sözleşme değil, sizin satın alma teklifinizdir. Sipariş “yeni” durumunu alır ve bizim tarafımızdan onaylanmayı bekler; onaya kadar içerik, miktar ve tarihler netleştirilebilir, siparişin kendisi de taraflardan herhangi biri tarafından iptal edilebilir. Nihai tutar, onay anındaki fiyatlarınız üzerinden hesaplanır; KDV, uygulandığı durumlarda eklenir. Site ödeme kabul etmez: ödeme, teslimat, teslim alma ve iade doğrudan — telefonla, e-postayla veya Telegram üzerinden — kararlaştırılır."
+   },
+   {
+    "id": "ar",
+    "title": "Artırılmış gerçeklik",
+    "text": "QR kodlu bir hediyelik “canlandırma” sayfasını açar: tarayıcı kameraya erişim izni ister, siz kamerayı hediyeliğin kendisine doğrultursunuz ve hediyeliğin üzerinde bir video veya 3D model belirir. Kamera görüntüsü tamamen sizin cihazınızda işlenir — biz onu almıyor, kaydetmiyor ve saklamıyoruz. Güncel bir tarayıcı, internet bağlantısı ve yeterli ışık gerekir; bazı cihazlarda ve uygulama içi tarayıcılarda — örneğin mesajlaşma uygulamalarının içinde — artırılmış gerçeklik başlamayabilir. Görüntüleyicinin kesintisiz çalışacağını garanti etmiyoruz ve tek tek “canlandırmaları”, onları sipariş eden müşterinin isteği üzerine de dahil olmak üzere, değiştirebilir, devre dışı bırakabilir veya taşıyabiliriz."
+   },
+   {
+    "id": "content",
+    "title": "Materyaller üzerindeki haklar",
+    "text": "Sitedeki metinler, fotoğraflar, tasarım, logo, 3D modeller ve AR sahneleri bize aittir veya tarafımızdan hukuka uygun olarak kullanılmaktadır. Bunlar yazılı izin olmadan kopyalanamaz, yayımlanamaz, uyarlanamaz ve ticari amaçlarla kullanılamaz; sitenin sayfalarına serbestçe bağlantı verilebilir. Bir hediyeliğin veya “canlandırmanın” hazırlanması için bize materyal — fotoğraf, video, logo, müzik, model — gönderdiğinizde, buna hakkınız olduğunu onaylamış ve bu materyalleri siparişinizin yerine getirilmesi için gereken ölçüde saklamamıza, işlememize ve göstermemize izin vermiş olursunuz."
+   },
+   {
+    "id": "prohibited",
+    "title": "Neler yapılamaz",
+    "text": "Siteyi kullanırken şunları yapmamayı taahhüt edersiniz:",
+    "items": [
+     "sitenin çalışmasını engellemek: siteyi isteklerle aşırı yüklemek, güvenlik açıkları aramak ve bunlardan yararlanmak, erişim kısıtlamalarını aşmak;",
+     "başkalarının şifrelerini tahmin etmeye çalışmak, başkasının hesabını kullanmak, kendinizi başka bir kişi veya şirket olarak tanıtmak;",
+     "kataloğu, fiyatları ve görselleri otomatik araçlarla toplu olarak indirmek ve kendi hizmetlerinizde kullanmak;",
+     "üzerinde hakkınız bulunmayan materyalleri ve hukuka aykırı içerikleri yüklemek;",
+     "siteyi toplu ileti gönderimi, reklam ve her türlü yasa dışı amaç için kullanmak."
+    ]
+   },
+   {
+    "id": "liability",
+    "title": "Hizmetin erişilebilirliği ve sorumluluk",
+    "text": "Site “olduğu gibi” sunulmaktadır. Sitenin kesintisiz ve hatasız çalışması için çaba gösteriyoruz, ancak bunu taahhüt etmiyoruz: güncellemeler nedeniyle kesintiler ve barındırma hizmetinde ya da harici hizmetlerde arızalar yaşanabilir. Sitenin erişilemez olmasından, açıklamalardaki hatalardan veya artırılmış gerçekliğin belirli bir cihazda çalıştırılamamasından kaynaklanan kâr kaybı ve dolaylı zararlardan sorumlu değiliz; bağlantı verilen üçüncü taraf sitelerin içeriğinden de sorumlu değiliz. Bu, yasanın sorumluluğun sınırlandırılmasına izin vermediği durumlarda — özellikle kast ve ağır ihmal hâlinde — sorumluluğu sınırlamaz."
+   },
+   {
+    "id": "changes",
+    "title": "Koşullardaki değişiklikler",
+    "text": "Bu koşulları güncelleyebiliriz — örneğin sitede yeni bölümler eklendiğinde. Yeni sürüm, değişiklik tarihiyle birlikte bu sayfada yayımlanır ve yayımlandığı andan itibaren yürürlüğe girer. İş ortaklarını ilgilendiren önemli değişiklikleri ayrıca panelde veya bize bildirdiğiniz iletişim bilgileri aracılığıyla duyururuz. Güncellemeden sonra siteyi kullanmaya devam ederek yeni sürümü kabul etmiş olursunuz."
+   },
+   {
+    "id": "law",
+    "title": "Uygulanacak hukuk ve uyuşmazlıklar",
+    "text": "Bu koşullara Moldova Cumhuriyeti hukuku uygulanır. Uyuşmazlıkları müzakere yoluyla çözmeyi öneriyoruz: bize yazın, makul bir süre içinde yanıt veririz. Anlaşma sağlanamazsa uyuşmazlık, S.R.L. Starion Digital'in bulunduğu yerdeki mahkemede görülür. Bu koşulların herhangi bir hükmü geçersiz sayılırsa diğer hükümler yürürlükte kalmaya devam eder."
+   }
+  ]
+ },
+ "CookieBanner": {
+  "label": "Çerez bildirimi",
+  "message": "Site, tarayıcınızda yalnızca kendisi için gerekli olanları saklar: panele girişiniz, seçtiğiniz dil, tema ve sepetiniz. Burada analiz ve reklam çerezleri yoktur.",
+  "more": "Ayrıntılar",
+  "ok": "Anladım"
+ },
+ "NotFound": {
+  "title": "Sayfa bulunamadı",
+  "description": "Bağlantı eskimiş ya da adreste bir yazım hatası olabilir. Hediyelikler katalogda, mağazalar “Satış noktaları” sayfasında.",
+  "home_button": "Ana sayfa"
+ },
+ "Cart": {
+  "cart": "Sepet",
+  "empty": "Sepetiniz boş.",
+  "qty": "adet",
+  "comment_placeholder": "Sipariş notu (isteğe bağlı)",
+  "address_label": "Teslimat adresi (isteğe bağlı)",
+  "address_placeholder": "Şehir, sokak, bina",
+  "sending": "Gönderiliyor...",
+  "close": "Kapat",
+  "positions": "Toplam kalem",
+  "toast_error": "Eklenirken hata oluştu",
+  "success": "Sipariş başarıyla oluşturuldu",
+  "remove": "Çıkar",
+  "total_price": "Toplam tutar",
+  "submit": "Siparişi ver",
+  "comment_label": "Sipariş notu",
+  "order_failed": "Sipariş verilemedi. Lütfen tekrar deneyin.",
+  "in_progress": "Sipariş zaten gönderiliyor — lütfen birkaç saniye bekleyin.",
+  "error_unavailable": "Şu anda sipariş edilemez: {list}. Bu ürünleri sepetten çıkarın.",
+  "error_no_price": "Sizin için fiyat tanımlanmamış: {list}. Bize yazın ya da bu ürünleri çıkarın.",
+  "item_unavailable": "Şu anda mevcut değil",
+  "item_no_price": "Fiyat tanımlanmamış",
+  "qty_decrease": "Bir azalt",
+  "qty_increase": "Bir artır",
+  "prices_updated": "Sepetteki fiyatlar güncel fiyat listenize göre güncellendi",
+  "session_expired": "Oturumunuz sona erdi — tekrar giriş yapıp işlemi yineleyin"
+ },
+ "Partnership": {
+  "meta": {
+   "title": "İş ortaklığı",
+   "description": "Suvenar'ın iş ortağı olun: artırılmış gerçeklikli hediyeliklerde toptan fiyatlar ve siparişleriniz için kişisel panel."
+  },
+  "title": "İş ortaklığı başvurusu",
+  "description": "Hediyelik eşyalarımızı satmak ister misiniz? Başvurunuzu gönderin; size ulaşıp ürün çeşitlerini ve toptan fiyatları konuşalım.",
+  "phone_label": "Telefon numarası",
+  "phone_placeholder": "+XXX XXX XXX XX",
+  "email_label": "E-posta (isteğe bağlı)",
+  "email_placeholder": "you@example.com",
+  "address_label": "Adres (isteğe bağlı)",
+  "address_placeholder": "Şehir, sokak, bina",
+  "login_label": "İstediğiniz kullanıcı adı",
+  "login_placeholder": "firmam",
+  "password_label": "İstediğiniz şifre",
+  "password_placeholder": "En az 8 karakter",
+  "password_hint": "Bu bilgilerle sizin için bir hesap oluşturacağız",
+  "message_label": "Ek bilgiler (isteğe bağlı)",
+  "message_placeholder": "Şirketinizden, planladığınız sipariş hacimlerinden vb. bahsedin.",
+  "submit_button": "Başvuruyu gönder",
+  "sending": "Hazırlanıyor...",
+  "required_fields": "* Zorunlu alanlar",
+  "back": "Geri",
+  "success_title": "Başvuru gönderildi!",
+  "success_message": "Başvurunuz başarıyla gönderildi. En kısa sürede inceleyip sizinle iletişime geçeceğiz.",
+  "back_to_home": "Ana sayfaya dön",
+  "error_submit": "Başvuru gönderilirken hata oluştu",
+  "error_network": "Gönderim sırasında hata oluştu. Lütfen daha sonra tekrar deneyin.",
+  "email_not_verified": "Lütfen e-posta adresinizi e-postadaki kodla doğrulayın",
+  "code_sent": "Doğrulama kodu e-posta adresinize gönderildi",
+  "code_description": "Doğrulama kodunu {email} adresine gönderdik. Başvurunuzu göndermek için kodu girin."
+ },
+ "WhereToBuy": {
+  "meta": {
+   "title": "Suvenar hediyelikleri nereden satın alınır",
+   "description": "Suvenar AR magnetleri, tabakları ve kartpostalları Moldova'da {cities, plural, one {# şehirdeki} other {# şehirdeki}} {shops, plural, one {# mağazada} other {# mağazada}} satılıyor; aralarında Chișinău, Bălți, Comrat ve Soroca da var. Adresler ve harita bağlantıları."
+  },
+  "badge": "Satış noktaları",
+  "title": "Hediyeliklerimizi",
+  "title_accent": "nereden alabilirsiniz",
+  "subtitle": "Telefon kamerasında canlanan magnetler, tabaklar ve kartpostallar Moldova'nın her yerinde; turistik yerlerin yakınındaki hediyelik eşya dükkânlarında, alışveriş merkezlerinde ve Librarius kitapçılarında satılıyor.",
+  "stat_cities": "{count, plural, one {# şehir} other {# şehir}}",
+  "stat_shops": "{count, plural, one {# anlaşmalı mağaza} other {# anlaşmalı mağaza}}",
+  "stat_librarius": "{count, plural, one {# Librarius kitapçısı} other {# Librarius kitapçısı}}",
+  "cities_label": "Şehirler",
+  "kiosks": "Ayrıca ülke genelindeki Moldpresa gazete büfelerinde de bulabilirsiniz.",
+  "assortment": "Her mağazanın ürün yelpazesi farklıdır: belirli bir modeli arıyorsanız stok durumunu mağazaya sorun.",
+  "city_count": "{count, plural, one {# mağaza} other {# mağaza}}",
+  "home_title": "Moldova'nın {cities, plural, one {# şehrinde} other {# şehrinde}} {shops, plural, one {# mağaza} other {# mağaza}}",
+  "home_text": "Soroca ve Bender kalelerinin yanındaki hediyelik eşya dükkânları, Librarius kitapçıları, Chișinău havalimanı — size yakın bir mağaza bulun.",
+  "home_cta": "Mağaza bulun",
+  "on_map": "Haritada gör",
+  "route": "Yol tarifi",
+  "bookshop": "Kitapçı",
+  "nearest_title": "Size en yakın olanlar",
+  "nearest_text": "Size en yakın üç mağazayı göstereceğiz. Konumunuz cihazınızda kalır ve hiçbir yere gönderilmez.",
+  "nearest_button": "En yakınları bul",
+  "nearest_again": "Yenile",
+  "nearest_locating": "Konumunuz belirleniyor…",
+  "nearest_denied": "Tarayıcı konum erişimine izin vermedi. Site ayarlarından izin verin veya aşağıdan bir şehir seçin.",
+  "nearest_unavailable": "Konumunuz belirlenemedi. Tekrar deneyin veya aşağıdan bir şehir seçin.",
+  "nearest_unsupported": "Bu tarayıcı konum belirleyemiyor — aşağıdan bir şehir seçin.",
+  "nearest_far": "Görünüşe göre şu anda Moldova dışındasınız: en yakın mağaza {distance} uzaklıkta.",
+  "librarius_title": "Librarius kitapçıları",
+  "librarius_hours": "Çalışma saatleri: librarius.md",
+  "invite_title": "Hediyeliklerimizi satmak ister misiniz?",
+  "invite_text": "Mağazalara toptan fiyatlar ve siparişler için kişisel panel. Başvuru yapın, mağazanız bu listede yer alsın.",
+  "invite_cta": "İş ortağımız olun"
+ },
+ "ProductPage": {
+  "home": "Ana sayfa",
+  "breadcrumbs": "Gezinti yolu",
+  "kind_magnet": "Magnet",
+  "kind_plate": "Tabak",
+  "kind_card": "Kartpostal",
+  "kind_keychain": "Anahtarlık",
+  "kind_statue": "Heykelcik",
+  "meta_title": "{article} {name} — {kind}",
+  "meta_title_short": "{article} — {kind}",
+  "meta_description": "{kind} “{name}” ({article}) artırılmış gerçeklikle canlanır: telefonunuzun kamerasını doğrultun, resim hareketlensin. Moldova'daki hediyelik eşya mağazalarında ve kitapçılarda satılıyor.",
+  "collection": "“{name}” koleksiyonu",
+  "alive": "Telefon kamerasında canlanır — uygulama gerekmez.",
+  "buy_cta": "Satış noktaları",
+  "catalog_cta": "Katalogda aç",
+  "partner_title": "Hediyelik mi satıyorsunuz?",
+  "partner_text": "Anlaşmalı mağazalar için toptan fiyatlar ve kişisel panel.",
+  "partner_cta": "İş ortağımız olun",
+  "related": "“{name}” koleksiyonundan diğerleri",
+  "related_plain": "Bu bölümden diğerleri",
+  "all_link": "“{category}” bölümünün tamamı"
+ },
+ "ARViewer": {
+  "meta": {
+   "description": "Kamerayı Suvenar hediyeliğine doğrult; ekranda canlansın: video, 3D ve animasyon doğrudan üzerinde.",
+   "descriptionNeutral": "Kamerayı hediyeliğe doğrult; ekranda canlansın: video, 3D ve animasyon doğrudan üzerinde."
+  },
+  "close": "Kapat",
+  "intro": {
+   "subtitle": "Kamerayı hediyeliğin kendisine doğrult; ekranda canlanacak.",
+   "start": "Kamerayı aç",
+   "hint": "Kamera izni gerekiyor",
+   "subtitleGroup": "Kamerayı setteki herhangi bir hediyeliğe doğrult; ekranda canlanacak."
+  },
+  "loading": {
+   "camera": "Kamera izni isteniyor…",
+   "assets": "Yükleniyor… %{progress}"
+  },
+  "scanning": {
+   "target": "QR koda değil, hediyeliğin resmine doğrult",
+   "targetGroup": "QR koda değil, setteki herhangi bir hediyeliğin resmine doğrult",
+   "switching": "Başka bir hediyelik bulundu — açılıyor…"
+  },
+  "qr": {
+   "open": "QR tara",
+   "hint": "Çerçeveyi hediyeliğin QR koduna doğrult. Bulanıksa telefonu biraz uzaklaştır",
+   "notOurs": "Bu QR kod bir AR deneyimine gitmiyor",
+   "cameraError": "Kamera açılamadı"
+  },
+  "sound": {
+   "on": "Sesi aç",
+   "off": "Sesi kapat"
+  },
+  "audio": {
+   "language": "Seslendirme dili"
+  },
+  "socials": {
+   "toggle": "Sosyal medya ve iletişim"
+  },
+  "error": {
+   "title": "Olmadı",
+   "insecure": "AR yalnızca güvenli bağlantıda (https) çalışır. Bağlantıyı yeniden aç.",
+   "unsupported": "Bu tarayıcı AR için kamerayı desteklemiyor. Bağlantıyı Safari veya Chrome'da aç.",
+   "permission": "Kamera izni verilmedi. Tarayıcı ayarlarından izin ver ve sayfayı yenile.",
+   "noCamera": "Kamera bulunamadı. Cihazda çalışan bir kamera olduğundan emin ol.",
+   "cameraBusy": "Kamerayı başka bir uygulama kullanıyor. Onu kapat ve tekrar dene.",
+   "cameraStall": "Kamera başlamadı. Tekrar dene; işe yaramazsa kamerayı kullanan diğer uygulamaları kapat.",
+   "webgl": "Cihaz tarayıcıda 3D grafikleri desteklemiyor (WebGL).",
+   "asset": "AR içeriği yüklenemedi. Bağlantını kontrol edip tekrar dene.",
+   "unknown": "Bir şeyler ters gitti. Sayfayı yenilemeyi dene.",
+   "retry": "Tekrar dene",
+   "staleTarget": "Hediyelik güncellendi. Devam etmek için sayfayı yenile.",
+   "reload": "Sayfayı yenile",
+   "engine": "AR motoru ya da hedef yüklenemedi. Bağlantını kontrol edip tekrar dene."
+  },
+  "cta": {
+   "catalog": "Suvenar kataloğu",
+   "website": "Web sitesi"
+  },
+  "poweredBy": "AR: Suvenar",
+  "unavailable": {
+   "title": "AR deneyimi kullanılamıyor",
+   "text": "Bu bağlantı artık etkin değil veya mevcut değil.",
+   "home": "Ana sayfaya",
+   "website": "Siteye git"
+  },
+  "language": {
+   "label": "Arayüz dili"
+  },
+  "hint": {
+   "title": "Bu hediyeliği arıyoruz",
+   "titleGroup": "Bu hediyeliklerden birini arıyoruz",
+   "whole": "Hediyeliğin tamamı kadrajda olsun",
+   "distance": "Telefonu yaklaştır: 20–40 cm",
+   "light": "Daha fazla ışık, yansımasız",
+   "close": "İpucunu gizle",
+   "more": "{count} tane daha",
+   "less": "Daha az göster"
+  },
+  "end": {
+   "replay": "Tekrar izle"
+  },
+  "desktop": {
+   "title": "Telefonda aç",
+   "text": "Telefonunun kamerasını bu QR koda doğrult: hediyelik telefon kamerasında canlanır.",
+   "webcam": "Web kamerasıyla dene"
+  },
+  "inapp": {
+   "title": "Kamera {app} içinde açılmayabilir",
+   "text": "Bağlantıyı tarayıcıda aç: “⋯” menüsü → “Tarayıcıda aç”.",
+   "chrome": "Chrome'da aç",
+   "copy": "Bağlantıyı kopyala",
+   "copied": "Bağlantı kopyalandı"
+  },
+  "preview": {
+   "button": "Kamerasız izle",
+   "rotate": "Her yönden görmek için çevir",
+   "camera": "Kamerayı kullan",
+   "private": "Özel kontrol — müşteriler bunu henüz görmüyor"
+  },
+  "capture": {
+   "photo": "Fotoğraf çek",
+   "video": "Video çek",
+   "stop": "Kaydı durdur",
+   "share": "Paylaş",
+   "save": "Kaydet",
+   "close": "Kapat",
+   "failed": "Kare kaydedilemedi"
+  },
+  "legal": {
+   "privacy": "Gizlilik"
+  }
+ }
+}

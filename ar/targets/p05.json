@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/p05.png",
+  "metadata": null,
+  "name": "p05",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 1000,
+   "height": 1333,
+   "isRotated": false,
+   "originalWidth": 1000,
+   "originalHeight": 1333
+  },
+  "resources": {
+   "originalImage": "5793WA7J_original.png",
+   "croppedImage": "5793WA7J_cropped.png",
+   "thumbnailImage": "5793WA7J_thumbnail.png",
+   "luminanceImage": "5793WA7J_luminance.png"
+  },
+  "created": 1798544086485,
+  "updated": 1798544086485
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.25206301575393847,
+  "artworkWidth": 1,
+  "artworkHeight": 0.4951237809452363,
+  "targetWidth": 1000,
+  "targetHeight": 1333
+ }
+}

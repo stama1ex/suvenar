@@ -1,0 +1,83 @@
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
+
+/** Магнит, который крутят мышью или пальцем. Возвращает { setRunning, dispose }. */
+export async function createMagnetViewer(canvas, { model = 'models/m01.glb', zoom = false } = {}) {
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.toneMapping = THREE.NeutralToneMapping;
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 100);
+  camera.position.z = 5;
+  const key = new THREE.DirectionalLight(0xffffff, 2.2);
+  key.position.set(-4, 5, 4);
+  const fill = new THREE.DirectionalLight(0xffffff, 0.5);
+  fill.position.set(5, 1, 3);
+  scene.add(key, fill);
+
+  const draco = new DRACOLoader().setDecoderPath(asset('vendor/draco/'));
+  const [gltf, studio] = await Promise.all([
+    new GLTFLoader().setDRACOLoader(draco).loadAsync(asset(model)),
+    new HDRLoader().loadAsync(asset('models/studio-256.hdr')),
+  ]);
+  draco.dispose();
+  studio.mapping = THREE.EquirectangularReflectionMapping;
+  scene.environment = studio;
+  scene.environmentIntensity = 0.7;
+  scene.environmentRotation.set(0.35, -1.1, 0);
+  gltf.scene.scale.setScalar(3.2);
+  scene.add(gltf.scene);
+
+  const controls = new OrbitControls(camera, canvas);
+  Object.assign(controls, {
+    enablePan: false,
+    enableZoom: zoom,
+    enableDamping: true,
+    rotateSpeed: 0.7,
+    minDistance: 3,
+    maxDistance: 8,
+    minPolarAngle: Math.PI * 0.3,
+    maxPolarAngle: Math.PI * 0.7,
+  });
+  canvas.style.touchAction = 'pan-y'; // страница под магнитом должна листаться
+
+  const observer = new ResizeObserver(() => {
+    const { clientWidth, clientHeight } = canvas;
+    if (!clientWidth || !clientHeight) return;
+    renderer.setSize(clientWidth, clientHeight, false);
+    camera.aspect = clientWidth / clientHeight;
+    camera.updateProjectionMatrix();
+  });
+  observer.observe(canvas);
+
+  const draw = () => {
+    controls.update();
+    renderer.render(scene, camera);
+  };
+  const setRunning = (running) => renderer.setAnimationLoop(running ? draw : null);
+  setRunning(true);
+
+  return {
+    setRunning,
+    dispose() {
+      setRunning(false);
+      observer.disconnect();
+      controls.dispose();
+      studio.dispose();
+      gltf.scene.traverse((node) => {
+        node.geometry?.dispose();
+        for (const material of [node.material].flat().filter(Boolean)) {
+          for (const value of Object.values(material)) if (value?.isTexture) value.dispose();
+          material.dispose();
+        }
+      });
+      renderer.dispose();
+    },
+  };
+}

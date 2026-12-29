@@ -1,0 +1,2854 @@
+{
+ "cities": {
+  "chisinau": {
+   "ru": "Кишинёв",
+   "ro": "Chișinău",
+   "en": "Chișinău",
+   "de": "Chișinău",
+   "tr": "Kişinev"
+  },
+  "cricova": {
+   "ru": "Крикова",
+   "ro": "Cricova",
+   "en": "Cricova",
+   "de": "Cricova",
+   "tr": "Cricova"
+  },
+  "orhei": {
+   "ru": "Оргеев",
+   "ro": "Orhei",
+   "en": "Orhei",
+   "de": "Orhei",
+   "tr": "Orhei"
+  },
+  "orheiul-vechi": {
+   "ru": "Старый Оргеев",
+   "ro": "Orheiul Vechi",
+   "en": "Orheiul Vechi",
+   "de": "Orheiul Vechi",
+   "tr": "Orheiul Vechi"
+  },
+  "balti": {
+   "ru": "Бельцы",
+   "ro": "Bălți",
+   "en": "Bălți",
+   "de": "Bălți",
+   "tr": "Bălți"
+  },
+  "soroca": {
+   "ru": "Сороки",
+   "ro": "Soroca",
+   "en": "Soroca",
+   "de": "Soroca",
+   "tr": "Soroca"
+  },
+  "comrat": {
+   "ru": "Комрат",
+   "ro": "Comrat",
+   "en": "Comrat",
+   "de": "Comrat",
+   "tr": "Komrat"
+  },
+  "congaz": {
+   "ru": "Конгаз",
+   "ro": "Congaz",
+   "en": "Congaz",
+   "de": "Congaz",
+   "tr": "Kongaz"
+  },
+  "ceadir-lunga": {
+   "ru": "Чадыр-Лунга",
+   "ro": "Ceadîr-Lunga",
+   "en": "Ceadîr-Lunga",
+   "de": "Ceadîr-Lunga",
+   "tr": "Çadır-Lunga"
+  },
+  "vulcanesti": {
+   "ru": "Вулканешты",
+   "ro": "Vulcănești",
+   "en": "Vulcănești",
+   "de": "Vulcănești",
+   "tr": "Valkaneş"
+  },
+  "cahul": {
+   "ru": "Кагул",
+   "ro": "Cahul",
+   "en": "Cahul",
+   "de": "Cahul",
+   "tr": "Cahul"
+  },
+  "leova": {
+   "ru": "Леова",
+   "ro": "Leova",
+   "en": "Leova",
+   "de": "Leova",
+   "tr": "Leova"
+  },
+  "cimislia": {
+   "ru": "Чимишлия",
+   "ro": "Cimișlia",
+   "en": "Cimișlia",
+   "de": "Cimișlia",
+   "tr": "Cimișlia"
+  },
+  "hincesti": {
+   "ru": "Хынчешты",
+   "ro": "Hîncești",
+   "en": "Hîncești",
+   "de": "Hîncești",
+   "tr": "Hîncești"
+  },
+  "taraclia": {
+   "ru": "Тараклия",
+   "ro": "Taraclia",
+   "en": "Taraclia",
+   "de": "Taraclia",
+   "tr": "Taraclia"
+  },
+  "cantemir": {
+   "ru": "Кантемир",
+   "ro": "Cantemir",
+   "en": "Cantemir",
+   "de": "Cantemir",
+   "tr": "Cantemir"
+  },
+  "tiraspol": {
+   "ru": "Тирасполь",
+   "ro": "Tiraspol",
+   "en": "Tiraspol",
+   "de": "Tiraspol",
+   "tr": "Tiraspol"
+  },
+  "bender": {
+   "ru": "Бендеры",
+   "ro": "Bender",
+   "en": "Bender",
+   "de": "Bender",
+   "tr": "Bender"
+  },
+  "ialoveni": {
+   "ru": "Яловены",
+   "ro": "Ialoveni",
+   "en": "Ialoveni",
+   "de": "Ialoveni",
+   "tr": "Ialoveni"
+  },
+  "edinet": {
+   "ru": "Единцы",
+   "ro": "Edineț",
+   "en": "Edineț",
+   "de": "Edineț",
+   "tr": "Edineț"
+  },
+  "causeni": {
+   "ru": "Каушаны",
+   "ro": "Căușeni",
+   "en": "Căușeni",
+   "de": "Căușeni",
+   "tr": "Căușeni"
+  },
+  "anenii-noi": {
+   "ru": "Новые Анены",
+   "ro": "Anenii Noi",
+   "en": "Anenii Noi",
+   "de": "Anenii Noi",
+   "tr": "Anenii Noi"
+  },
+  "briceni": {
+   "ru": "Бричаны",
+   "ro": "Briceni",
+   "en": "Briceni",
+   "de": "Briceni",
+   "tr": "Briceni"
+  },
+  "ungheni": {
+   "ru": "Унгены",
+   "ro": "Ungheni",
+   "en": "Ungheni",
+   "de": "Ungheni",
+   "tr": "Ungheni"
+  },
+  "nisporeni": {
+   "ru": "Ниспорены",
+   "ro": "Nisporeni",
+   "en": "Nisporeni",
+   "de": "Nisporeni",
+   "tr": "Nisporeni"
+  },
+  "calarasi": {
+   "ru": "Калараш",
+   "ro": "Călărași",
+   "en": "Călărași",
+   "de": "Călărași",
+   "tr": "Călărași"
+  }
+ },
+ "shops": [
+  {
+   "city": "chisinau",
+   "name": "Fantezie",
+   "address": "bd. Ștefan cel Mare și Sfînt, 83",
+   "at": [
+    47.02286,
+    28.83459
+   ]
+  },
+  {
+   "city": "chisinau",
+   "name": "Souvenirs Folk & Art",
+   "address": "str. Pușkin, 30",
+   "at": [
+    47.02491,
+    28.83609
+   ]
+  },
+  {
+   "city": "chisinau",
+   "name": "Suvenire.md",
+   "note": {
+    "ru": "ТЦ UNIC, первый этаж",
+    "ro": "Centrul comercial UNIC, etajul 1",
+    "en": "UNIC shopping centre, ground floor",
+    "de": "Einkaufszentrum UNIC, Erdgeschoss",
+    "tr": "UNIC Alışveriş Merkezi, zemin kat"
+   },
+   "address": "bd. Ștefan cel Mare și Sfînt, 8",
+   "at": [
+    47.01709,
+    28.84608
+   ]
+  },
+  {
+   "city": "chisinau",
+   "name": "Bookville",
+   "note": {
+    "ru": "ТЦ Shopping MallDova, первый этаж",
+    "ro": "Shopping MallDova, etajul 1",
+    "en": "Shopping MallDova, ground floor",
+    "de": "Shopping MallDova, Erdgeschoss",
+    "tr": "Shopping MallDova, zemin kat"
+   },
+   "address": "str. Arborilor, 21",
+   "at": [
+    47.00443,
+    28.84063
+   ]
+  },
+  {
+   "city": "chisinau",
+   "name": "Birovits",
+   "address": "str. Mitropolit G. Bănulescu-Bodoni, 28/2",
+   "at": [
+    47.03046,
+    28.83857
+   ],
+   "map": "https://maps.app.goo.gl/nCkjmwqfJ9xMJwx46"
+  },
+  {
+   "city": "chisinau",
+   "name": {
+    "ru": "Аэропорт Кишинёва",
+    "ro": "Aeroportul Internațional Chișinău",
+    "en": "Chișinău International Airport",
+    "de": "Internationaler Flughafen Chișinău",
+    "tr": "Kişinev Uluslararası Havalimanı"
+   },
+   "note": {
+    "ru": "Магазин в зоне вылета",
+    "ro": "Magazin în zona de plecări",
+    "en": "Shop in the departures area",
+    "de": "Laden im Abflugbereich",
+    "tr": "Giden yolcu salonundaki mağaza"
+   },
+   "address": "bd. Dacia, 80/3",
+   "at": [
+    46.93543,
+    28.93547
+   ]
+  },
+  {
+   "city": "cricova",
+   "name": "Cricova-Vin",
+   "note": {
+    "ru": "Винодельня «Крикова»",
+    "ro": "Vinăria Cricova",
+    "en": "Cricova winery",
+    "de": "Weingut Cricova",
+    "tr": "Cricova şarap mahzenleri"
+   },
+   "address": "str. Chișinăului, 124",
+   "at": [
+    47.14858,
+    28.86037
+   ]
+  },
+  {
+   "city": "orhei",
+   "name": "Sarmax Strateg",
+   "address": "str. Chișinăului, 3",
+   "at": [
+    47.37031,
+    28.82091
+   ]
+  },
+  {
+   "city": "orheiul-vechi",
+   "name": {
+    "ru": "Сувенирный магазин",
+    "ro": "Magazin de suveniruri",
+    "en": "Souvenir shop",
+    "de": "Souvenirladen",
+    "tr": "Hediyelik eşya dükkânı"
+   },
+   "note": {
+    "ru": "У информационного центра",
+    "ro": "Lângă centrul de informare turistică",
+    "en": "Next to the visitor information centre",
+    "de": "Neben der Touristeninformation",
+    "tr": "Turist danışma merkezinin yanında"
+   },
+   "address": {
+    "ru": "с. Бутучены",
+    "ro": "s. Butuceni",
+    "en": "Butuceni village",
+    "de": "Dorf Butuceni",
+    "tr": "Butuceni köyü"
+   },
+   "at": [
+    47.30743,
+    28.96442
+   ],
+   "map": "https://maps.app.goo.gl/ikBsLNYqEffkwV2B8"
+  },
+  {
+   "city": "comrat",
+   "name": "Kolorit",
+   "address": "str. Gavriliuc, 15",
+   "at": [
+    46.3062,
+    28.65967
+   ]
+  },
+  {
+   "city": "comrat",
+   "name": "Kolor-IT (SMK Home)",
+   "address": "str. Lenin, 207",
+   "at": [
+    46.29619,
+    28.65603
+   ]
+  },
+  {
+   "city": "comrat",
+   "name": "Kiat",
+   "note": {
+    "ru": "Книжный магазин, рядом с отделением MICB",
+    "ro": "Librărie, lângă filiala MICB",
+    "en": "Bookshop next to the MICB bank branch",
+    "de": "Buchhandlung neben der Filiale der MICB-Bank",
+    "tr": "Kitapçı, MICB bankası şubesinin yanında"
+   },
+   "address": "str. Victoriei, 50",
+   "at": [
+    46.29935,
+    28.6577
+   ]
+  },
+  {
+   "city": "comrat",
+   "name": "Flor Company",
+   "note": {
+    "ru": "Канцтовары, в здании гостиницы",
+    "ro": "Papetărie, în clădirea hotelului",
+    "en": "Stationery shop in the hotel building",
+    "de": "Schreibwarenladen im Hotelgebäude",
+    "tr": "Kırtasiye, otel binasının içinde"
+   },
+   "address": "str. Victoriei, 107",
+   "at": [
+    46.29983,
+    28.65855
+   ]
+  },
+  {
+   "city": "comrat",
+   "name": {
+    "ru": "Канцмастер",
+    "ro": "Canț Master",
+    "en": "Canț Master",
+    "de": "Canț Master",
+    "tr": "Canț Master"
+   },
+   "note": {
+    "ru": "Канцтовары",
+    "ro": "Papetărie",
+    "en": "Stationery shop",
+    "de": "Schreibwarenladen",
+    "tr": "Kırtasiye"
+   },
+   "address": {
+    "ru": "Рынок «Южный»",
+    "ro": "Piața „Iujnîi”",
+    "en": "Yuzhny market",
+    "de": "Markt „Juschny“",
+    "tr": "“Yujnıy” pazarı"
+   },
+   "at": [
+    46.30038,
+    28.65545
+   ],
+   "query": "Канцмастер, Комрат"
+  },
+  {
+   "city": "comrat",
+   "name": "Vinuri de Comrat",
+   "address": "str. Vinzavodscaia, 1",
+   "at": [
+    46.30241,
+    28.67266
+   ]
+  },
+  {
+   "city": "congaz",
+   "name": "Gagauz Sofrasi",
+   "note": {
+    "ru": "Гостевой дом и отель",
+    "ro": "Pensiune și hotel",
+    "en": "Guest house and hotel",
+    "de": "Gästehaus und Hotel",
+    "tr": "Pansiyon ve otel"
+   },
+   "address": "str. Lenin, 141",
+   "at": [
+    46.09968,
+    28.59828
+   ]
+  },
+  {
+   "city": "ceadir-lunga",
+   "name": "Всё для дома",
+   "note": {
+    "ru": "Товары для дома",
+    "ro": "Articole de uz casnic",
+    "en": "Homeware store",
+    "de": "Haushaltswaren",
+    "tr": "Ev eşyaları mağazası"
+   },
+   "address": "str. Lomonosov, 16",
+   "at": [
+    46.05343,
+    28.83506
+   ],
+   "map": "https://maps.app.goo.gl/Cm4dmhBQMzckXw8e6"
+  },
+  {
+   "city": "ceadir-lunga",
+   "name": "Строй-Ком",
+   "note": {
+    "ru": "Стройматериалы",
+    "ro": "Materiale de construcție",
+    "en": "Building supplies",
+    "de": "Baustoffe",
+    "tr": "Yapı malzemeleri"
+   },
+   "address": "str. Lenin, 156",
+   "at": [
+    46.04951,
+    28.83783
+   ]
+  },
+  {
+   "city": "ceadir-lunga",
+   "name": {
+    "ru": "Сувенирный магазин",
+    "ro": "Magazin de suveniruri",
+    "en": "Souvenir shop",
+    "de": "Souvenirladen",
+    "tr": "Hediyelik eşya dükkânı"
+   },
+   "address": {
+    "ru": "Центральный рынок",
+    "ro": "Piața centrală",
+    "en": "Central market",
+    "de": "Zentralmarkt",
+    "tr": "Merkez pazarı"
+   },
+   "at": [
+    46.05559,
+    28.83388
+   ],
+   "query": "Центральный рынок, Чадыр-Лунга"
+  },
+  {
+   "city": "cahul",
+   "name": {
+    "ru": "Академия подарка",
+    "ro": "Akademia Podarka",
+    "en": "Akademia Podarka",
+    "de": "Akademia Podarka",
+    "tr": "Akademia Podarka"
+   },
+   "note": {
+    "ru": "Сувенирный магазин",
+    "ro": "Magazin de suveniruri",
+    "en": "Souvenir shop",
+    "de": "Souvenirladen",
+    "tr": "Hediyelik eşya dükkânı"
+   },
+   "address": "str. 31 August 1989",
+   "at": [
+    45.9048,
+    28.19292
+   ]
+  },
+  {
+   "city": "leova",
+   "name": "Divers",
+   "address": "str. Ștefan cel Mare, 64",
+   "at": [
+    46.48238,
+    28.25362
+   ]
+  },
+  {
+   "city": "balti",
+   "name": "Europa Home Store",
+   "address": "str. Academician Nicolai Filipp, 3",
+   "at": [
+    47.76123,
+    27.92653
+   ],
+   "map": "https://maps.app.goo.gl/mq6AMbqsstqAvgJh6"
+  },
+  {
+   "city": "cimislia",
+   "name": "Cadou",
+   "address": "str. Sf. Maria, 16",
+   "at": [
+    46.52226,
+    28.77972
+   ]
+  },
+  {
+   "city": "cimislia",
+   "name": "Piramida",
+   "note": {
+    "ru": "Торговый центр",
+    "ro": "Centru comercial",
+    "en": "Shopping centre",
+    "de": "Einkaufszentrum",
+    "tr": "Alışveriş merkezi"
+   },
+   "address": "str. Suveranității, 3A",
+   "at": [
+    46.52395,
+    28.78703
+   ]
+  },
+  {
+   "city": "hincesti",
+   "name": "KSK",
+   "note": {
+    "ru": "Торговый комплекс",
+    "ro": "Complex comercial",
+    "en": "Shopping complex",
+    "de": "Einkaufskomplex",
+    "tr": "Ticaret kompleksi"
+   },
+   "address": "str. Chiril Botnari, 5",
+   "at": [
+    46.8303,
+    28.60055
+   ]
+  },
+  {
+   "city": "hincesti",
+   "name": "Printly",
+   "address": "str. Mihalcea Hîncu, 143/4",
+   "at": [
+    46.82742,
+    28.59007
+   ]
+  },
+  {
+   "city": "taraclia",
+   "name": "Family Market",
+   "note": {
+    "ru": "Сувенирный магазин в торговом центре",
+    "ro": "Magazin de suveniruri în centrul comercial",
+    "en": "Souvenir shop inside the shopping centre",
+    "de": "Souvenirladen im Einkaufszentrum",
+    "tr": "Alışveriş merkezindeki hediyelik eşya dükkânı"
+   },
+   "address": "str. General Inzov, 14A",
+   "at": [
+    45.89711,
+    28.66584
+   ]
+  },
+  {
+   "city": "cantemir",
+   "name": "Vita Mall",
+   "note": {
+    "ru": "Сувенирный магазин в торговом центре",
+    "ro": "Magazin de suveniruri în centrul comercial",
+    "en": "Souvenir shop inside the shopping centre",
+    "de": "Souvenirladen im Einkaufszentrum",
+    "tr": "Alışveriş merkezindeki hediyelik eşya dükkânı"
+   },
+   "address": "str. Ștefan Vodă, 2",
+   "at": [
+    46.27678,
+    28.19771
+   ]
+  },
+  {
+   "city": "vulcanesti",
+   "name": "MAX",
+   "note": {
+    "ru": "Торговый центр",
+    "ro": "Centru comercial",
+    "en": "Shopping centre",
+    "de": "Einkaufszentrum",
+    "tr": "Alışveriş merkezi"
+   },
+   "address": "str. Frunze, 23",
+   "at": [
+    45.68687,
+    28.40353
+   ]
+  },
+  {
+   "city": "soroca",
+   "name": {
+    "ru": "Сорокская крепость",
+    "ro": "Cetatea Soroca",
+    "en": "Soroca Fortress",
+    "de": "Festung Soroca",
+    "tr": "Soroca Kalesi"
+   },
+   "address": "str. Independenței, 78",
+   "at": [
+    48.16128,
+    28.30526
+   ],
+   "map": "https://maps.app.goo.gl/x9R48Bhkzc1fRjNY9"
+  },
+  {
+   "city": "tiraspol",
+   "name": {
+    "ru": "МАК",
+    "ro": "MAK",
+    "en": "MAK",
+    "de": "MAK",
+    "tr": "MAK"
+   },
+   "address": {
+    "ru": "пер. Набережный, 1",
+    "ro": "str-la Naberejnîi, 1",
+    "en": "Naberezhny Lane, 1",
+    "de": "Nabereschny-Gasse 1",
+    "tr": "Naberejnıy Sokağı, 1"
+   },
+   "at": [
+    46.83532,
+    29.61319
+   ],
+   "query": "МАК, переулок Набережный 1, Тирасполь"
+  },
+  {
+   "city": "bender",
+   "name": {
+    "ru": "Бендерская крепость",
+    "ro": "Cetatea Tighina",
+    "en": "Bender Fortress",
+    "de": "Festung Bender",
+    "tr": "Bender Kalesi"
+   },
+   "note": {
+    "ru": "Сувенирный магазин на территории крепости",
+    "ro": "Magazin de suveniruri pe teritoriul cetății",
+    "en": "Souvenir shop on the fortress grounds",
+    "de": "Souvenirladen auf dem Festungsgelände",
+    "tr": "Kale alanındaki hediyelik eşya dükkânı"
+   },
+   "at": [
+    46.83736,
+    29.48741
+   ],
+   "query": "Бендерская крепость"
+  }
+ ],
+ "librarius": [
+  {
+   "city": "chisinau",
+   "address": "bd. Ștefan cel Mare și Sfînt, 8",
+   "note": "UNIC",
+   "at": [
+    47.01718,
+    28.84605
+   ],
+   "point": 2
+  },
+  {
+   "city": "chisinau",
+   "address": "bd. Mircea cel Bătrîn, 1",
+   "at": [
+    47.03803,
+    28.88899
+   ],
+   "point": 274
+  },
+  {
+   "city": "balti",
+   "address": "str. Ștefan cel Mare, 35",
+   "at": [
+    47.76329,
+    27.92974
+   ],
+   "point": 11
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Albișoara, 4",
+   "note": "Atrium",
+   "at": [
+    47.01496,
+    28.85595
+   ],
+   "point": 233
+  },
+  {
+   "city": "chisinau",
+   "address": "str. V. Dokuceaev, 13",
+   "at": [
+    47.00219,
+    28.81812
+   ],
+   "point": 238
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Tiraspol, 5",
+   "at": [
+    47.01349,
+    28.85584
+   ],
+   "point": 243
+  },
+  {
+   "city": "ialoveni",
+   "address": "str. Alexandru cel Bun, 84",
+   "at": [
+    46.94664,
+    28.77453
+   ],
+   "point": 246
+  },
+  {
+   "city": "edinet",
+   "address": "str. Independenței, 79",
+   "at": [
+    48.1687,
+    27.30743
+   ],
+   "point": 250
+  },
+  {
+   "city": "causeni",
+   "address": "str. M. Eminescu, 25, nr. 3",
+   "at": [
+    46.64154,
+    29.40895
+   ],
+   "point": 254
+  },
+  {
+   "city": "anenii-noi",
+   "address": "str. Concilierii Naționale, 1",
+   "at": [
+    46.88383,
+    29.23445
+   ],
+   "point": 261
+  },
+  {
+   "city": "balti",
+   "address": "str. N. Iorga, 5",
+   "note": "Evimall",
+   "at": [
+    47.76743,
+    27.94432
+   ],
+   "point": 273
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Zelinski, 11/1",
+   "at": [
+    46.99158,
+    28.86293
+   ],
+   "point": 4
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Mircea cel Bătrîn, 10",
+   "at": [
+    47.04133,
+    28.89032
+   ],
+   "point": 6
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Dacia, 47/6",
+   "at": [
+    46.97937,
+    28.86778
+   ],
+   "point": 232
+  },
+  {
+   "city": "chisinau",
+   "address": "bd. Moscova, 1/1",
+   "at": [
+    47.04517,
+    28.86122
+   ],
+   "point": 10
+  },
+  {
+   "city": "chisinau",
+   "address": "Calea Ieșilor, 5",
+   "at": [
+    47.03779,
+    28.80909
+   ],
+   "point": 236
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Ceucari, 2/6",
+   "at": [
+    47.05892,
+    28.84782
+   ],
+   "point": 239
+  },
+  {
+   "city": "chisinau",
+   "address": "str. A. Russo, 59/8",
+   "at": [
+    47.03877,
+    28.88425
+   ],
+   "point": 241
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Dacia, 30/1",
+   "at": [
+    46.98355,
+    28.86005
+   ],
+   "point": 247
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Ștefan cel Mare, 64",
+   "at": [
+    47.01865,
+    28.84172
+   ],
+   "point": 258
+  },
+  {
+   "city": "comrat",
+   "address": "str. Tretiacova, 17/b",
+   "note": {
+    "ru": "ТЦ «Южный», бутик № 3",
+    "ro": "Centrul comercial „Iujnîi”, buticul nr. 3",
+    "en": "Yuzhny shopping centre, unit 3",
+    "de": "Einkaufszentrum „Juschny“, Laden Nr. 3",
+    "tr": "“Yujnıy” alışveriş merkezi, 3 numaralı dükkân"
+   },
+   "at": [
+    46.30013,
+    28.65606
+   ],
+   "point": 255
+  },
+  {
+   "city": "briceni",
+   "address": "str. Independenței, 1/A, nr. 5",
+   "at": [
+    48.35848,
+    27.0901
+   ],
+   "point": 262
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Arborilor, 21",
+   "note": {
+    "ru": "Shopping MallDova, 4 этаж",
+    "ro": "Shopping MallDova, etajul 4",
+    "en": "Shopping MallDova, 4th floor",
+    "de": "Shopping MallDova, 3. Obergeschoss",
+    "tr": "Shopping MallDova, 3. kat"
+   },
+   "at": [
+    47.00432,
+    28.83757
+   ],
+   "point": 268
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Mihai Viteazul, 10/1",
+   "at": [
+    47.03754,
+    28.82623
+   ],
+   "point": 275
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Zelinski, 7",
+   "at": [
+    46.99237,
+    28.86484
+   ],
+   "point": 5
+  },
+  {
+   "city": "chisinau",
+   "address": "str. L. Tolstoi, 24/1, mag. nr. 1",
+   "at": [
+    47.01081,
+    28.84184
+   ],
+   "point": 1
+  },
+  {
+   "city": "ungheni",
+   "address": "str. Națională, 34",
+   "at": [
+    47.21197,
+    27.80617
+   ],
+   "point": 13
+  },
+  {
+   "city": "chisinau",
+   "address": "bd. Moscovei, 9/5",
+   "at": [
+    47.05005,
+    28.86306
+   ],
+   "point": 235
+  },
+  {
+   "city": "chisinau",
+   "address": "Piața Unirii Principatelor, 3",
+   "at": [
+    47.02696,
+    28.7947
+   ],
+   "point": 242
+  },
+  {
+   "city": "hincesti",
+   "address": "str. Chișinăului, 8",
+   "at": [
+    46.8309,
+    28.59109
+   ],
+   "point": 244
+  },
+  {
+   "city": "balti",
+   "address": "str. Ștefan cel Mare, 48",
+   "at": [
+    47.7615,
+    27.925
+   ],
+   "point": 248
+  },
+  {
+   "city": "nisporeni",
+   "address": "str. Suveranității, 11",
+   "at": [
+    47.08018,
+    28.18607
+   ],
+   "point": 252
+  },
+  {
+   "city": "chisinau",
+   "address": "str. M. Varlaam, 75",
+   "at": [
+    47.02399,
+    28.83744
+   ],
+   "point": 259
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Bogdan Voievod, 1",
+   "note": "Oasis Mall",
+   "at": [
+    47.0435,
+    28.85859
+   ],
+   "point": 266
+  },
+  {
+   "city": "chisinau",
+   "address": "bd. Dacia, 16/1",
+   "at": [
+    46.98942,
+    28.85172
+   ],
+   "point": 269
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Pușkin, 22",
+   "at": [
+    47.02191,
+    28.83182
+   ],
+   "point": 3
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Creangă, 78",
+   "at": [
+    47.02802,
+    28.79508
+   ],
+   "point": 8
+  },
+  {
+   "city": "chisinau",
+   "address": "str. Mircea cel Bătrîn, 24/6",
+   "at": [
+    47.04966,
+    28.89144
+   ],
+   "point": 7
+  },
+  {
+   "city": "orhei",
+   "address": "str. Vasile Lupu, 21b",
+   "at": [
+    47.37582,
+    28.82269
+   ],
+   "point": 231
+  },
+  {
+   "city": "chisinau",
+   "address": "str. C. Tănase, 6",
+   "at": [
+    47.02942,
+    28.83717
+   ],
+   "point": 237
+  },
+  {
+   "city": "chisinau",
+   "address": "bd. Ștefan cel Mare, 6",
+   "at": [
+    47.01514,
+    28.84728
+   ],
+   "point": 270
+  },
+  {
+   "city": "calarasi",
+   "address": "str. M. Eminescu, 23",
+   "at": [
+    47.24952,
+    28.31685
+   ],
+   "point": 245
+  },
+  {
+   "city": "cahul",
+   "address": "bd. Republicii, 22",
+   "at": [
+    45.90001,
+    28.19671
+   ],
+   "point": 249
+  },
+  {
+   "city": "soroca",
+   "address": "str. Ștefan cel Mare, 11A",
+   "at": [
+    48.1574,
+    28.29975
+   ],
+   "point": 253
+  },
+  {
+   "city": "orhei",
+   "address": "str. V. Lupu, 29",
+   "at": [
+    47.37725,
+    28.8233
+   ],
+   "point": 260
+  },
+  {
+   "city": "cimislia",
+   "address": "str. Suveranității, 4/B",
+   "at": [
+    46.52311,
+    28.78484
+   ],
+   "point": 267
+  },
+  {
+   "city": "chisinau",
+   "address": "str. N. Costin, 56",
+   "at": [
+    47.04337,
+    28.77072
+   ],
+   "point": 271
+  }
+ ],
+ "map": {
+  "width": 660,
+  "height": 800,
+  "border": "M8 69l11-18 10 10 8 0-1-19 7-1 2-5 20 10 15-2 1-11 30 10 23-19 11 7 17-16 18-3 0 7 4 1 27 3 14 11 11 15 26 6 4 8-4 10 3 2 15-6 2 10 4 3 14-7 11 0 1 12-7 7-1 7 6 1 10-10 5 5-3 7 10 15 7-21 4-2 40 8 6 5 5 20 14 19 12 6 22-13 7 6 4 16 11 6-10 20 10 9-7 10-2 26-12 21 7 21 5 5 3-4 5 0 12 17 8 4 4 14 7 7 9-3 4-11 13 3 4 17-6 6 0 25-12 6 7 14 9-8 6 7-8 30 24 10 10 12 16 1 8 12 6-1 4 18-3 31 3 10-2 6-7 1 1 6 12 10 6-1 1 8 11 10 10 0-9 13-28 0-16 9-5-15-15-19-2 11-8 1-2 12-5 4-6-2-7-11-10-3 0-13-4-3-15 18-12-14-4 19-14 10-3-5 4-7 0-25-4-9-42 21-4 13 4 21-2 16 14 14 0 6-13 24 3 22-37 12-1 30-12 6 0 9-16 4-3 12-8 3-7 12 7 6 4 14-7 5 2 10-5 5-36-6-10 8-3 8-10-25-14-9 8-8 11-2-2-33-8-16 2-24-7-24 1-15 10-28-6-13 4-2 0-7 8-5 2-16 10-22 0-10-5-7 4-34-21-51-7-35-9-15-4 1-12-5-16-17 1-4-8-4-13-34-17-7-11-18 1-22-18-8-8-22-22-22-5-13 4 0-1-9-12-16 6-3-8-6 0-10-8-8 3-5-5-5 3-6-8-8-5 2 3-7-12-11 0-13-13-4 5-6-6-2-4-8-5 5-2-6-16-12-8 1-13-6z",
+  "lines": [
+   [
+    396.33343133588045,
+    385.9852935055561,
+    383.58234490609004,
+    404.5924214362484
+   ],
+   [
+    396.33343133588045,
+    385.9852935055561,
+    398.53228229937395,
+    353.02342420408667
+   ],
+   [
+    383.58234490609004,
+    404.5924214362484,
+    352.12431417188384,
+    434.4960045593848
+   ],
+   [
+    398.53228229937395,
+    353.02342420408667,
+    416.6536824132046,
+    312.45823053107205
+   ],
+   [
+    416.6536824132046,
+    312.45823053107205,
+    391.90199203187285,
+    295.3409190302702
+   ],
+   [
+    396.33343133588045,
+    385.9852935055561,
+    463.68224245873597,
+    420.63208032578
+   ],
+   [
+    463.68224245873597,
+    420.63208032578,
+    507.73788275469525,
+    432.49902744561206
+   ],
+   [
+    507.73788275469525,
+    432.49902744561206,
+    529.643790552077,
+    433.0199779970298
+   ],
+   [
+    507.73788275469525,
+    432.49902744561206,
+    494.073249857712,
+    482.5051730235153
+   ],
+   [
+    352.12431417188384,
+    434.4960045593848,
+    385.20784291405806,
+    512.7492467031334
+   ],
+   [
+    385.20784291405806,
+    512.7492467031334,
+    363.53920806569596,
+    569.5597312410436
+   ],
+   [
+    363.53920806569596,
+    569.5597312410436,
+    352.8865566306207,
+    620.8788327255015
+   ],
+   [
+    352.8865566306207,
+    620.8788327255015,
+    394.2165850882177,
+    632.8394147483659
+   ],
+   [
+    394.2165850882177,
+    632.8394147483659,
+    364.6528400682981,
+    672.6087117456018
+   ],
+   [
+    364.6528400682981,
+    672.6087117456018,
+    318.9687990893574,
+    726.2972626918711
+   ],
+   [
+    318.9687990893574,
+    726.2972626918711,
+    282.618890153671,
+    671.256538623167
+   ],
+   [
+    363.53920806569596,
+    569.5597312410436,
+    283.1230848036427,
+    575.653174560621
+   ],
+   [
+    283.1230848036427,
+    575.653174560621,
+    292.8603984063753,
+    523.1495307509138
+   ],
+   [
+    391.90199203187285,
+    295.3409190302702,
+    303.87256687535535,
+    327.24658662552815
+   ],
+   [
+    303.87256687535535,
+    327.24658662552815,
+    281.09585657370536,
+    370.4905897516754
+   ],
+   [
+    281.09585657370536,
+    370.4905897516754,
+    214.93228229937463,
+    336.835651922485
+   ],
+   [
+    214.93228229937463,
+    336.835651922485,
+    236.74196642003446,
+    196.02769754824206
+   ],
+   [
+    236.74196642003446,
+    196.02769754824206,
+    301.37423449060947,
+    94.9077480508749
+   ],
+   [
+    236.74196642003446,
+    196.02769754824206,
+    128.07147410358596,
+    92.51750434436266
+   ],
+   [
+    128.07147410358596,
+    92.51750434436266,
+    90.22117245304494,
+    44.05378098732798
+   ]
+  ],
+  "labels": {
+   "ro": [
+    {
+     "id": "chisinau",
+     "name": "Chișinău",
+     "count": 35,
+     "x": 396.33343133588045,
+     "y": 385.9852935055561,
+     "r": 22.74823934929885,
+     "font": 44,
+     "side": "right",
+     "shift": 0,
+     "gap": 26.74823934929885
+    },
+    {
+     "id": "comrat",
+     "name": "Comrat",
+     "count": 7,
+     "x": 363.53920806569596,
+     "y": 569.5597312410436,
+     "r": 12.937253933193773,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 16.937253933193773
+    },
+    {
+     "id": "balti",
+     "name": "Bălți",
+     "count": 4,
+     "x": 236.74196642003446,
+     "y": 196.02769754824206,
+     "r": 11,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 15
+    },
+    {
+     "id": "orhei",
+     "name": "Orhei",
+     "count": 3,
+     "x": 391.90199203187285,
+     "y": 295.3409190302702,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": -0.3,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "hincesti",
+     "name": "Hîncești",
+     "count": 3,
+     "x": 352.12431417188384,
+     "y": 434.4960045593848,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "cimislia",
+     "name": "Cimișlia",
+     "count": 3,
+     "x": 385.20784291405806,
+     "y": 512.7492467031334,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "ceadir-lunga",
+     "name": "Ceadîr-Lunga",
+     "count": 3,
+     "x": 394.2165850882177,
+     "y": 632.8394147483659,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "soroca",
+     "name": "Soroca",
+     "count": 2,
+     "x": 301.37423449060947,
+     "y": 94.9077480508749,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "cahul",
+     "name": "Cahul",
+     "count": 2,
+     "x": 282.618890153671,
+     "y": 671.256538623167,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "briceni",
+     "name": "Briceni",
+     "count": 1,
+     "x": 90.22117245304494,
+     "y": 44.05378098732798,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "edinet",
+     "name": "Edineț",
+     "count": 1,
+     "x": 128.07147410358596,
+     "y": 92.51750434436266,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "orheiul-vechi",
+     "name": "Orheiul Vechi",
+     "count": 1,
+     "x": 416.6536824132046,
+     "y": 312.45823053107205,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "calarasi",
+     "name": "Călărași",
+     "count": 1,
+     "x": 303.87256687535535,
+     "y": 327.24658662552815,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ungheni",
+     "name": "Ungheni",
+     "count": 1,
+     "x": 214.93228229937463,
+     "y": 336.835651922485,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cricova",
+     "name": "Cricova",
+     "count": 1,
+     "x": 398.53228229937395,
+     "y": 353.02342420408667,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "nisporeni",
+     "name": "Nisporeni",
+     "count": 1,
+     "x": 281.09585657370536,
+     "y": 370.4905897516754,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ialoveni",
+     "name": "Ialoveni",
+     "count": 1,
+     "x": 383.58234490609004,
+     "y": 404.5924214362484,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "anenii-noi",
+     "name": "Anenii Noi",
+     "count": 1,
+     "x": 463.68224245873597,
+     "y": 420.63208032578,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0.3,
+     "gap": 12
+    },
+    {
+     "id": "bender",
+     "name": "Bender",
+     "count": 1,
+     "x": 507.73788275469525,
+     "y": 432.49902744561206,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0.9,
+     "gap": 9
+    },
+    {
+     "id": "tiraspol",
+     "name": "Tiraspol",
+     "count": 1,
+     "x": 529.643790552077,
+     "y": 433.0199779970298,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "causeni",
+     "name": "Căușeni",
+     "count": 1,
+     "x": 494.073249857712,
+     "y": 482.5051730235153,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "leova",
+     "name": "Leova",
+     "count": 1,
+     "x": 292.8603984063753,
+     "y": 523.1495307509138,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cantemir",
+     "name": "Cantemir",
+     "count": 1,
+     "x": 283.1230848036427,
+     "y": 575.653174560621,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "congaz",
+     "name": "Congaz",
+     "count": 1,
+     "x": 352.8865566306207,
+     "y": 620.8788327255015,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "taraclia",
+     "name": "Taraclia",
+     "count": 1,
+     "x": 364.6528400682981,
+     "y": 672.6087117456018,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "vulcanesti",
+     "name": "Vulcănești",
+     "count": 1,
+     "x": 318.9687990893574,
+     "y": 726.2972626918711,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    }
+   ],
+   "ru": [
+    {
+     "id": "chisinau",
+     "name": "Кишинёв",
+     "count": 35,
+     "x": 396.33343133588045,
+     "y": 385.9852935055561,
+     "r": 22.74823934929885,
+     "font": 44,
+     "side": "right",
+     "shift": 0,
+     "gap": 26.74823934929885
+    },
+    {
+     "id": "comrat",
+     "name": "Комрат",
+     "count": 7,
+     "x": 363.53920806569596,
+     "y": 569.5597312410436,
+     "r": 12.937253933193773,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 16.937253933193773
+    },
+    {
+     "id": "balti",
+     "name": "Бельцы",
+     "count": 4,
+     "x": 236.74196642003446,
+     "y": 196.02769754824206,
+     "r": 11,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 15
+    },
+    {
+     "id": "orhei",
+     "name": "Оргеев",
+     "count": 3,
+     "x": 391.90199203187285,
+     "y": 295.3409190302702,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": -0.3,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "hincesti",
+     "name": "Хынчешты",
+     "count": 3,
+     "x": 352.12431417188384,
+     "y": 434.4960045593848,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "cimislia",
+     "name": "Чимишлия",
+     "count": 3,
+     "x": 385.20784291405806,
+     "y": 512.7492467031334,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": -0.5,
+     "gap": 10.098076211353316
+    },
+    {
+     "id": "ceadir-lunga",
+     "name": "Чадыр-Лунга",
+     "count": 3,
+     "x": 394.2165850882177,
+     "y": 632.8394147483659,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "soroca",
+     "name": "Сороки",
+     "count": 2,
+     "x": 301.37423449060947,
+     "y": 94.9077480508749,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "cahul",
+     "name": "Кагул",
+     "count": 2,
+     "x": 282.618890153671,
+     "y": 671.256538623167,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "briceni",
+     "name": "Бричаны",
+     "count": 1,
+     "x": 90.22117245304494,
+     "y": 44.05378098732798,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "edinet",
+     "name": "Единцы",
+     "count": 1,
+     "x": 128.07147410358596,
+     "y": 92.51750434436266,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "orheiul-vechi",
+     "name": "Старый Оргеев",
+     "count": 1,
+     "x": 416.6536824132046,
+     "y": 312.45823053107205,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "calarasi",
+     "name": "Калараш",
+     "count": 1,
+     "x": 303.87256687535535,
+     "y": 327.24658662552815,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ungheni",
+     "name": "Унгены",
+     "count": 1,
+     "x": 214.93228229937463,
+     "y": 336.835651922485,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cricova",
+     "name": "Крикова",
+     "count": 1,
+     "x": 398.53228229937395,
+     "y": 353.02342420408667,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "nisporeni",
+     "name": "Ниспорены",
+     "count": 1,
+     "x": 281.09585657370536,
+     "y": 370.4905897516754,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ialoveni",
+     "name": "Яловены",
+     "count": 1,
+     "x": 383.58234490609004,
+     "y": 404.5924214362484,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "anenii-noi",
+     "name": "Новые Анены",
+     "count": 1,
+     "x": 463.68224245873597,
+     "y": 420.63208032578,
+     "r": 8,
+     "font": 20,
+     "side": "bottom",
+     "shift": -0.8,
+     "gap": 11.2
+    },
+    {
+     "id": "bender",
+     "name": "Бендеры",
+     "count": 1,
+     "x": 507.73788275469525,
+     "y": 432.49902744561206,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0.9,
+     "gap": 9
+    },
+    {
+     "id": "tiraspol",
+     "name": "Тирасполь",
+     "count": 1,
+     "x": 529.643790552077,
+     "y": 433.0199779970298,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "causeni",
+     "name": "Каушаны",
+     "count": 1,
+     "x": 494.073249857712,
+     "y": 482.5051730235153,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "leova",
+     "name": "Леова",
+     "count": 1,
+     "x": 292.8603984063753,
+     "y": 523.1495307509138,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cantemir",
+     "name": "Кантемир",
+     "count": 1,
+     "x": 283.1230848036427,
+     "y": 575.653174560621,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "congaz",
+     "name": "Конгаз",
+     "count": 1,
+     "x": 352.8865566306207,
+     "y": 620.8788327255015,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "taraclia",
+     "name": "Тараклия",
+     "count": 1,
+     "x": 364.6528400682981,
+     "y": 672.6087117456018,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "vulcanesti",
+     "name": "Вулканешты",
+     "count": 1,
+     "x": 318.9687990893574,
+     "y": 726.2972626918711,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    }
+   ],
+   "en": [
+    {
+     "id": "chisinau",
+     "name": "Chișinău",
+     "count": 35,
+     "x": 396.33343133588045,
+     "y": 385.9852935055561,
+     "r": 22.74823934929885,
+     "font": 44,
+     "side": "right",
+     "shift": 0,
+     "gap": 26.74823934929885
+    },
+    {
+     "id": "comrat",
+     "name": "Comrat",
+     "count": 7,
+     "x": 363.53920806569596,
+     "y": 569.5597312410436,
+     "r": 12.937253933193773,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 16.937253933193773
+    },
+    {
+     "id": "balti",
+     "name": "Bălți",
+     "count": 4,
+     "x": 236.74196642003446,
+     "y": 196.02769754824206,
+     "r": 11,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 15
+    },
+    {
+     "id": "orhei",
+     "name": "Orhei",
+     "count": 3,
+     "x": 391.90199203187285,
+     "y": 295.3409190302702,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": -0.3,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "hincesti",
+     "name": "Hîncești",
+     "count": 3,
+     "x": 352.12431417188384,
+     "y": 434.4960045593848,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "cimislia",
+     "name": "Cimișlia",
+     "count": 3,
+     "x": 385.20784291405806,
+     "y": 512.7492467031334,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "ceadir-lunga",
+     "name": "Ceadîr-Lunga",
+     "count": 3,
+     "x": 394.2165850882177,
+     "y": 632.8394147483659,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "soroca",
+     "name": "Soroca",
+     "count": 2,
+     "x": 301.37423449060947,
+     "y": 94.9077480508749,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "cahul",
+     "name": "Cahul",
+     "count": 2,
+     "x": 282.618890153671,
+     "y": 671.256538623167,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "briceni",
+     "name": "Briceni",
+     "count": 1,
+     "x": 90.22117245304494,
+     "y": 44.05378098732798,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "edinet",
+     "name": "Edineț",
+     "count": 1,
+     "x": 128.07147410358596,
+     "y": 92.51750434436266,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "orheiul-vechi",
+     "name": "Orheiul Vechi",
+     "count": 1,
+     "x": 416.6536824132046,
+     "y": 312.45823053107205,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "calarasi",
+     "name": "Călărași",
+     "count": 1,
+     "x": 303.87256687535535,
+     "y": 327.24658662552815,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ungheni",
+     "name": "Ungheni",
+     "count": 1,
+     "x": 214.93228229937463,
+     "y": 336.835651922485,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cricova",
+     "name": "Cricova",
+     "count": 1,
+     "x": 398.53228229937395,
+     "y": 353.02342420408667,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "nisporeni",
+     "name": "Nisporeni",
+     "count": 1,
+     "x": 281.09585657370536,
+     "y": 370.4905897516754,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ialoveni",
+     "name": "Ialoveni",
+     "count": 1,
+     "x": 383.58234490609004,
+     "y": 404.5924214362484,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "anenii-noi",
+     "name": "Anenii Noi",
+     "count": 1,
+     "x": 463.68224245873597,
+     "y": 420.63208032578,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0.3,
+     "gap": 12
+    },
+    {
+     "id": "bender",
+     "name": "Bender",
+     "count": 1,
+     "x": 507.73788275469525,
+     "y": 432.49902744561206,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0.9,
+     "gap": 9
+    },
+    {
+     "id": "tiraspol",
+     "name": "Tiraspol",
+     "count": 1,
+     "x": 529.643790552077,
+     "y": 433.0199779970298,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "causeni",
+     "name": "Căușeni",
+     "count": 1,
+     "x": 494.073249857712,
+     "y": 482.5051730235153,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "leova",
+     "name": "Leova",
+     "count": 1,
+     "x": 292.8603984063753,
+     "y": 523.1495307509138,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cantemir",
+     "name": "Cantemir",
+     "count": 1,
+     "x": 283.1230848036427,
+     "y": 575.653174560621,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "congaz",
+     "name": "Congaz",
+     "count": 1,
+     "x": 352.8865566306207,
+     "y": 620.8788327255015,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "taraclia",
+     "name": "Taraclia",
+     "count": 1,
+     "x": 364.6528400682981,
+     "y": 672.6087117456018,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "vulcanesti",
+     "name": "Vulcănești",
+     "count": 1,
+     "x": 318.9687990893574,
+     "y": 726.2972626918711,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    }
+   ],
+   "de": [
+    {
+     "id": "chisinau",
+     "name": "Chișinău",
+     "count": 35,
+     "x": 396.33343133588045,
+     "y": 385.9852935055561,
+     "r": 22.74823934929885,
+     "font": 44,
+     "side": "right",
+     "shift": 0,
+     "gap": 26.74823934929885
+    },
+    {
+     "id": "comrat",
+     "name": "Comrat",
+     "count": 7,
+     "x": 363.53920806569596,
+     "y": 569.5597312410436,
+     "r": 12.937253933193773,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 16.937253933193773
+    },
+    {
+     "id": "balti",
+     "name": "Bălți",
+     "count": 4,
+     "x": 236.74196642003446,
+     "y": 196.02769754824206,
+     "r": 11,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 15
+    },
+    {
+     "id": "orhei",
+     "name": "Orhei",
+     "count": 3,
+     "x": 391.90199203187285,
+     "y": 295.3409190302702,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": -0.3,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "hincesti",
+     "name": "Hîncești",
+     "count": 3,
+     "x": 352.12431417188384,
+     "y": 434.4960045593848,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "cimislia",
+     "name": "Cimișlia",
+     "count": 3,
+     "x": 385.20784291405806,
+     "y": 512.7492467031334,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "ceadir-lunga",
+     "name": "Ceadîr-Lunga",
+     "count": 3,
+     "x": 394.2165850882177,
+     "y": 632.8394147483659,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "soroca",
+     "name": "Soroca",
+     "count": 2,
+     "x": 301.37423449060947,
+     "y": 94.9077480508749,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "cahul",
+     "name": "Cahul",
+     "count": 2,
+     "x": 282.618890153671,
+     "y": 671.256538623167,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "briceni",
+     "name": "Briceni",
+     "count": 1,
+     "x": 90.22117245304494,
+     "y": 44.05378098732798,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "edinet",
+     "name": "Edineț",
+     "count": 1,
+     "x": 128.07147410358596,
+     "y": 92.51750434436266,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "orheiul-vechi",
+     "name": "Orheiul Vechi",
+     "count": 1,
+     "x": 416.6536824132046,
+     "y": 312.45823053107205,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "calarasi",
+     "name": "Călărași",
+     "count": 1,
+     "x": 303.87256687535535,
+     "y": 327.24658662552815,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ungheni",
+     "name": "Ungheni",
+     "count": 1,
+     "x": 214.93228229937463,
+     "y": 336.835651922485,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cricova",
+     "name": "Cricova",
+     "count": 1,
+     "x": 398.53228229937395,
+     "y": 353.02342420408667,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "nisporeni",
+     "name": "Nisporeni",
+     "count": 1,
+     "x": 281.09585657370536,
+     "y": 370.4905897516754,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ialoveni",
+     "name": "Ialoveni",
+     "count": 1,
+     "x": 383.58234490609004,
+     "y": 404.5924214362484,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "anenii-noi",
+     "name": "Anenii Noi",
+     "count": 1,
+     "x": 463.68224245873597,
+     "y": 420.63208032578,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0.3,
+     "gap": 12
+    },
+    {
+     "id": "bender",
+     "name": "Bender",
+     "count": 1,
+     "x": 507.73788275469525,
+     "y": 432.49902744561206,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0.9,
+     "gap": 9
+    },
+    {
+     "id": "tiraspol",
+     "name": "Tiraspol",
+     "count": 1,
+     "x": 529.643790552077,
+     "y": 433.0199779970298,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "causeni",
+     "name": "Căușeni",
+     "count": 1,
+     "x": 494.073249857712,
+     "y": 482.5051730235153,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "leova",
+     "name": "Leova",
+     "count": 1,
+     "x": 292.8603984063753,
+     "y": 523.1495307509138,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cantemir",
+     "name": "Cantemir",
+     "count": 1,
+     "x": 283.1230848036427,
+     "y": 575.653174560621,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "congaz",
+     "name": "Congaz",
+     "count": 1,
+     "x": 352.8865566306207,
+     "y": 620.8788327255015,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "taraclia",
+     "name": "Taraclia",
+     "count": 1,
+     "x": 364.6528400682981,
+     "y": 672.6087117456018,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "vulcanesti",
+     "name": "Vulcănești",
+     "count": 1,
+     "x": 318.9687990893574,
+     "y": 726.2972626918711,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    }
+   ],
+   "tr": [
+    {
+     "id": "chisinau",
+     "name": "Kişinev",
+     "count": 35,
+     "x": 396.33343133588045,
+     "y": 385.9852935055561,
+     "r": 22.74823934929885,
+     "font": 44,
+     "side": "right",
+     "shift": 0,
+     "gap": 26.74823934929885
+    },
+    {
+     "id": "comrat",
+     "name": "Komrat",
+     "count": 7,
+     "x": 363.53920806569596,
+     "y": 569.5597312410436,
+     "r": 12.937253933193773,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 16.937253933193773
+    },
+    {
+     "id": "balti",
+     "name": "Bălți",
+     "count": 4,
+     "x": 236.74196642003446,
+     "y": 196.02769754824206,
+     "r": 11,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 15
+    },
+    {
+     "id": "orhei",
+     "name": "Orhei",
+     "count": 3,
+     "x": 391.90199203187285,
+     "y": 295.3409190302702,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": -0.3,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "hincesti",
+     "name": "Hîncești",
+     "count": 3,
+     "x": 352.12431417188384,
+     "y": 434.4960045593848,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "left",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "cimislia",
+     "name": "Cimișlia",
+     "count": 3,
+     "x": 385.20784291405806,
+     "y": 512.7492467031334,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "ceadir-lunga",
+     "name": "Çadır-Lunga",
+     "count": 3,
+     "x": 394.2165850882177,
+     "y": 632.8394147483659,
+     "r": 10.196152422706632,
+     "font": 27,
+     "side": "right",
+     "shift": 0,
+     "gap": 14.196152422706632
+    },
+    {
+     "id": "soroca",
+     "name": "Soroca",
+     "count": 2,
+     "x": 301.37423449060947,
+     "y": 94.9077480508749,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "cahul",
+     "name": "Cahul",
+     "count": 2,
+     "x": 282.618890153671,
+     "y": 671.256538623167,
+     "r": 9.242640687119286,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 13.242640687119286
+    },
+    {
+     "id": "briceni",
+     "name": "Briceni",
+     "count": 1,
+     "x": 90.22117245304494,
+     "y": 44.05378098732798,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "edinet",
+     "name": "Edineț",
+     "count": 1,
+     "x": 128.07147410358596,
+     "y": 92.51750434436266,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "orheiul-vechi",
+     "name": "Orheiul Vechi",
+     "count": 1,
+     "x": 416.6536824132046,
+     "y": 312.45823053107205,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "calarasi",
+     "name": "Călărași",
+     "count": 1,
+     "x": 303.87256687535535,
+     "y": 327.24658662552815,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ungheni",
+     "name": "Ungheni",
+     "count": 1,
+     "x": 214.93228229937463,
+     "y": 336.835651922485,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cricova",
+     "name": "Cricova",
+     "count": 1,
+     "x": 398.53228229937395,
+     "y": 353.02342420408667,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "nisporeni",
+     "name": "Nisporeni",
+     "count": 1,
+     "x": 281.09585657370536,
+     "y": 370.4905897516754,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "ialoveni",
+     "name": "Ialoveni",
+     "count": 1,
+     "x": 383.58234490609004,
+     "y": 404.5924214362484,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "anenii-noi",
+     "name": "Anenii Noi",
+     "count": 1,
+     "x": 463.68224245873597,
+     "y": 420.63208032578,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0.3,
+     "gap": 12
+    },
+    {
+     "id": "bender",
+     "name": "Bender",
+     "count": 1,
+     "x": 507.73788275469525,
+     "y": 432.49902744561206,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0.9,
+     "gap": 9
+    },
+    {
+     "id": "tiraspol",
+     "name": "Tiraspol",
+     "count": 1,
+     "x": 529.643790552077,
+     "y": 433.0199779970298,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": -0.3,
+     "gap": 12
+    },
+    {
+     "id": "causeni",
+     "name": "Căușeni",
+     "count": 1,
+     "x": 494.073249857712,
+     "y": 482.5051730235153,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "leova",
+     "name": "Leova",
+     "count": 1,
+     "x": 292.8603984063753,
+     "y": 523.1495307509138,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "cantemir",
+     "name": "Cantemir",
+     "count": 1,
+     "x": 283.1230848036427,
+     "y": 575.653174560621,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "congaz",
+     "name": "Kongaz",
+     "count": 1,
+     "x": 352.8865566306207,
+     "y": 620.8788327255015,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "taraclia",
+     "name": "Taraclia",
+     "count": 1,
+     "x": 364.6528400682981,
+     "y": 672.6087117456018,
+     "r": 8,
+     "font": 20,
+     "side": "right",
+     "shift": 0,
+     "gap": 12
+    },
+    {
+     "id": "vulcanesti",
+     "name": "Valkaneş",
+     "count": 1,
+     "x": 318.9687990893574,
+     "y": 726.2972626918711,
+     "r": 8,
+     "font": 20,
+     "side": "left",
+     "shift": 0,
+     "gap": 12
+    }
+   ]
+  }
+ }
+}

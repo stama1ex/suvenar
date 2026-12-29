@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/m01.png",
+  "metadata": null,
+  "name": "m01",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 1000,
+   "height": 1333,
+   "isRotated": false,
+   "originalWidth": 1000,
+   "originalHeight": 1333
+  },
+  "resources": {
+   "originalImage": "xgFU_original.png",
+   "croppedImage": "xgFU_cropped.png",
+   "thumbnailImage": "xgFU_thumbnail.png",
+   "luminanceImage": "xgFU_luminance.png"
+  },
+  "created": 1798544083329,
+  "updated": 1798544083329
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.16279069767441862,
+  "artworkWidth": 1,
+  "artworkHeight": 0.673668417104276,
+  "targetWidth": 1000,
+  "targetHeight": 1333
+ }
+}

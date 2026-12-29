@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/m45.png",
+  "metadata": null,
+  "name": "m45",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 1000,
+   "height": 1333,
+   "isRotated": false,
+   "originalWidth": 1000,
+   "originalHeight": 1333
+  },
+  "resources": {
+   "originalImage": "BmJ4_original.png",
+   "croppedImage": "BmJ4_cropped.png",
+   "thumbnailImage": "BmJ4_thumbnail.png",
+   "luminanceImage": "BmJ4_luminance.png"
+  },
+  "created": 1798544084281,
+  "updated": 1798544084281
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.2220555138784696,
+  "artworkWidth": 1,
+  "artworkHeight": 0.5551387846961741,
+  "targetWidth": 1000,
+  "targetHeight": 1333
+ }
+}

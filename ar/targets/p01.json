@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/p01.png",
+  "metadata": null,
+  "name": "p01",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 1000,
+   "height": 1333,
+   "isRotated": false,
+   "originalWidth": 1000,
+   "originalHeight": 1333
+  },
+  "resources": {
+   "originalImage": "FPEYE6QS_original.png",
+   "croppedImage": "FPEYE6QS_cropped.png",
+   "thumbnailImage": "FPEYE6QS_thumbnail.png",
+   "luminanceImage": "FPEYE6QS_luminance.png"
+  },
+  "created": 1798544085666,
+  "updated": 1798544085666
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.25206301575393847,
+  "artworkWidth": 1,
+  "artworkHeight": 0.4951237809452363,
+  "targetWidth": 1000,
+  "targetHeight": 1333
+ }
+}

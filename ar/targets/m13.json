@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/m13.png",
+  "metadata": null,
+  "name": "m13",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 776,
+   "height": 1035,
+   "isRotated": false,
+   "originalWidth": 776,
+   "originalHeight": 1035
+  },
+  "resources": {
+   "originalImage": "m13_original.png",
+   "croppedImage": "m13_cropped.png",
+   "thumbnailImage": "m13_thumbnail.png",
+   "luminanceImage": "m13_luminance.png"
+  },
+  "created": 1798544084359,
+  "updated": 1798544084359
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.01642512077294686,
+  "artworkWidth": 1,
+  "artworkHeight": 0.966183574879227,
+  "targetWidth": 776,
+  "targetHeight": 1035
+ }
+}

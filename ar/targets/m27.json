@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/m27.png",
+  "metadata": null,
+  "name": "m27",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 1000,
+   "height": 1333,
+   "isRotated": false,
+   "originalWidth": 1000,
+   "originalHeight": 1333
+  },
+  "resources": {
+   "originalImage": "PZRq_original.png",
+   "croppedImage": "PZRq_cropped.png",
+   "thumbnailImage": "PZRq_thumbnail.png",
+   "luminanceImage": "PZRq_luminance.png"
+  },
+  "created": 1798544084411,
+  "updated": 1798544084411
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.2115528882220555,
+  "artworkWidth": 1,
+  "artworkHeight": 0.5761440360090022,
+  "targetWidth": 1000,
+  "targetHeight": 1333
+ }
+}

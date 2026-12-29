@@ -1,0 +1,33 @@
+{
+ "target": {
+  "imagePath": "ar/targets/m80.png",
+  "metadata": null,
+  "name": "m80",
+  "type": "PLANAR",
+  "properties": {
+   "left": 0,
+   "top": 0,
+   "width": 870,
+   "height": 1160,
+   "isRotated": false,
+   "originalWidth": 870,
+   "originalHeight": 1160
+  },
+  "resources": {
+   "originalImage": "Dq9f_original.png",
+   "croppedImage": "Dq9f_cropped.png",
+   "thumbnailImage": "Dq9f_thumbnail.png",
+   "luminanceImage": "Dq9f_luminance.png"
+  },
+  "created": 1798544083369,
+  "updated": 1798544083369
+ },
+ "layout": {
+  "artworkLeft": 0,
+  "artworkTop": 0.06896551724137931,
+  "artworkWidth": 1,
+  "artworkHeight": 0.8620689655172413,
+  "targetWidth": 870,
+  "targetHeight": 1160
+ }
+}

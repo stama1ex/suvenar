@@ -22,15 +22,17 @@ function setProperty(element, name, value) {
   }
 }
 
+/** То же для элементов внутри <svg>. */
+export function svg(tag, attributes = {}, ...children) {
+  const element = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [name, value] of Object.entries(attributes)) element.setAttribute(name, value);
+  element.append(...children.flat());
+  return element;
+}
+
 /** Иконка из общего файла img/icons.svg. */
 export function icon(name, className = 'icon') {
-  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
-  const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-  svg.setAttribute('class', className);
-  svg.setAttribute('aria-hidden', 'true');
-  use.setAttribute('href', `img/icons.svg#${name}`);
-  svg.append(use);
-  return svg;
+  return svg('svg', { class: className, 'aria-hidden': 'true' }, svg('use', { href: `img/icons.svg#${name}` }));
 }
 
 /** Ссылка на чужой сайт: новая вкладка, без передачи адреса нашей страницы. */

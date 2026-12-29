@@ -97,7 +97,7 @@ iframe {
   outline-offset: 3px;
 }
 
-[hidden] {
+:root [hidden] {
   display: none;
 }
 

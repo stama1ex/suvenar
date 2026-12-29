@@ -1,0 +1,134 @@
+/* Контакты: имя основателя крупно, фото на поле фирменного цвета, контакты крупными ссылками. */
+.person {
+  position: relative;
+  container-type: inline-size;
+  overflow: hidden;
+}
+
+.person__stage {
+  position: relative;
+  display: grid;
+}
+
+.person__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(1.25rem, 2.2vw, 2.25rem);
+  padding: clamp(2.25rem, 6vw, 6rem) var(--gutter) clamp(2rem, 4vw, 4rem);
+}
+
+.person__name {
+  font-size: min(clamp(5rem, 25vw, 9rem), calc(var(--col) / var(--word-em)));
+  line-height: 0.86;
+}
+
+.person__field {
+  display: grid;
+  align-items: end;
+  justify-items: center;
+  min-width: 0;
+  overflow: hidden;
+  background: radial-gradient(circle, color-mix(in oklch, var(--primary-foreground) 26%, transparent) 1px, transparent 1.5px) 0 0 / 24px 24px var(--primary);
+}
+
+.person__field img {
+  width: min(92%, 27rem);
+  height: auto;
+  margin-top: 2.25rem;
+}
+
+.contact-links {
+  display: grid;
+  gap: 1.75rem 2.5rem;
+}
+
+.contact-links dt {
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+  color: var(--muted-foreground);
+}
+
+.contact-links dd {
+  font-family: var(--font-poster);
+  font-size: clamp(2rem, 1.5rem + 1.7vw, 3.25rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.005em;
+  overflow-wrap: anywhere;
+}
+
+/* Подчёркивание выезжает слева. */
+.contact-links a {
+  padding-bottom: 0.2em;
+  background: linear-gradient(var(--primary), var(--primary)) 0 100% / 0 2px no-repeat;
+  transition: background-size 240ms ease-out, color 180ms ease;
+}
+
+.contact-links a:focus-visible {
+  background-size: 100% 2px;
+}
+
+.contact-map {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: clamp(18rem, 40vw, 28rem);
+  border-radius: var(--radius);
+}
+
+.big-rows li {
+  padding-block: 1.2rem;
+  font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.75rem);
+  line-height: 0.95;
+}
+
+.big-rows li + li {
+  border-top: 1px solid var(--border);
+}
+
+.big-rows li:first-child {
+  padding-top: 0;
+}
+
+@media (min-width: 768px) {
+  .contact-links {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .person__stage {
+    grid-template-columns: minmax(0, 1fr) 43cqw;
+    min-height: min(48rem, calc(100svh - var(--header-height)));
+  }
+
+  .person__copy {
+    justify-content: center;
+    padding-right: 3rem;
+    padding-left: max(var(--gutter), calc(50cqw - 45rem + var(--gutter)));
+  }
+
+  .person__name {
+    font-size: min(calc(48cqw / var(--word-em)), 34svh, 17rem);
+  }
+
+  .person__field img {
+    width: auto;
+    max-width: 94%;
+    height: min(44rem, calc(100svh - var(--header-height) - 3.5rem));
+    object-fit: contain;
+    object-position: bottom;
+  }
+}
+
+@media (hover: hover) {
+  .contact-links a:hover {
+    color: var(--primary);
+    background-size: 100% 2px;
+  }
+}

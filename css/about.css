@@ -1,0 +1,133 @@
+/* О нас: числа, как рождается сувенир, почему он оживает, основатель. */
+.about-magnet {
+  justify-self: center;
+  width: min(100%, 30rem);
+  height: auto;
+  rotate: 4deg;
+  filter: drop-shadow(0 2rem 3rem rgb(0 0 0 / 0.35));
+}
+
+.stats--wide {
+  grid-template-columns: repeat(2, 1fr);
+  padding-block: clamp(2rem, 4.2vw, 4.25rem);
+  border-top: 1px solid var(--border);
+}
+
+.stats--wide dd {
+  font-size: clamp(4rem, 11vw, 11rem);
+}
+
+.stats--wide dt {
+  font-size: 1rem;
+}
+
+.about-steps {
+  counter-reset: step;
+}
+
+.about-steps li {
+  display: grid;
+  gap: 0.75rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--border);
+  counter-increment: step;
+}
+
+.about-steps li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.about-steps h3 {
+  font-size: clamp(2rem, 1.5rem + 1.7vw, 3.25rem);
+}
+
+.about-steps h3::before {
+  content: counter(step) ' ';
+  color: var(--primary);
+}
+
+.about-alive {
+  color: var(--foreground);
+  background: var(--background);
+}
+
+.about-alive__row {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  padding-block: clamp(2.5rem, 6vw, 6rem);
+}
+
+.about-alive__copy {
+  display: grid;
+  gap: 1.5rem;
+  justify-items: start;
+}
+
+.about-alive__title {
+  font-size: min(clamp(3.5rem, 9vw, 9rem), calc(var(--col) / var(--word-em)));
+  line-height: 0.86;
+}
+
+.about-alive video {
+  justify-self: center;
+  width: min(70vw, 20rem);
+  height: auto;
+  aspect-ratio: 1 / 2;
+  border-radius: 2rem;
+  background: var(--card);
+}
+
+.founder {
+  display: grid;
+  gap: 2rem;
+}
+
+.founder .person__field {
+  border-radius: var(--radius);
+}
+
+.founder .person__field img {
+  width: min(88%, 27rem);
+  height: auto;
+}
+
+.founder__copy {
+  display: grid;
+  gap: 1rem;
+  align-content: end;
+  justify-items: start;
+}
+
+.founder__name {
+  font-size: clamp(3rem, 6vw, 6rem);
+  line-height: 0.86;
+}
+
+@media (min-width: 768px) {
+  .stats--wide {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .founder {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-steps li {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 2.5rem;
+    align-items: baseline;
+  }
+
+  .about-alive__row {
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 4rem;
+  }
+
+  .about-alive__title {
+    font-size: min(8.4vw, 9rem, calc(52vw / var(--word-em)));
+  }
+}

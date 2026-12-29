@@ -115,4 +115,11 @@
   <symbol id="photo" viewBox="0 0 24 24">
     <path fill="currentColor" d="M21 19V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2zM8.5 13.5 11 16.5l3.5-4.5 4.5 6H5z"/>
   </symbol>
+  <symbol id="clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="12" cy="12" r="9.5"/>
+    <path d="M12 6.5V12l3.5 2"/>
+  </symbol>
+  <symbol id="arrow-out" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7.5 7.5h9v9M7 17L16.5 7.5"/>
+  </symbol>
 </svg>

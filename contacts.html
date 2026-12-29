@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="Site.meta.contacts.title">Contacte | Suvenar</title>
+  <meta name="description" content="Telefon, email, Telegram și Instagram Suvenar. Scrieți-ne pentru colaborări, consultanță AR/VR și suveniruri la comandă." data-i18n-attr="content:Site.meta.contacts.description">
+  <meta name="keywords" content="contact Suvenar, telefon, email, Telegram, Instagram, adresă, Moldova" data-i18n-attr="content:Site.meta.contacts.keywords">
+  <link rel="canonical" href="https://www.suvenar.com/ro/contacts">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Suvenar">
+  <meta property="og:title" content="Contacte | Suvenar" data-i18n-attr="content:Site.meta.contacts.title">
+  <meta property="og:description" content="Telefon, email, Telegram și Instagram Suvenar. Scrieți-ne pentru colaborări, consultanță AR/VR și suveniruri la comandă." data-i18n-attr="content:Site.meta.contacts.description">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta name="theme-color" content="#0f0f1a">
+  <link rel="icon" href="img/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/icons/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="img/icons/apple-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/menus.css">
+  <link rel="stylesheet" href="css/souvenir-tiles.css">
+  <link rel="stylesheet" href="css/channel.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/person.css">
+  <script src="js/boot.js"></script>
+</head>
+<body data-page="contacts">
+  <a class="skip-link" href="#main" data-i18n="Header.skip_to_content">Salt la conținut</a>
+
+  <!-- Простая навигация для браузера без JavaScript. Полную шапку строит js/layout/header.js. -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" aria-hidden="true"><use href="img/icons.svg#brand-mark"></use></svg>
+        <svg class="brand__word" role="img" aria-label="Suvenar"><use href="img/icons.svg#brand-word"></use></svg>
+      </a>
+      <noscript>
+        <nav class="plain-nav">
+          <a href="catalog.html">Suveniruri</a>
+          <a href="where-to-buy.html">Unde cumpărați</a>
+          <a href="about.html">Despre noi</a>
+          <a href="partnership.html">Parteneri</a>
+          <a href="contacts.html">Contacte</a>
+        </nav>
+      </noscript>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="person">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="person__stage">
+        <div class="person__copy appear">
+          <h1 class="headline person__name" data-i18n="ContactsPage.title" data-fit="word" style="--word-em: 2.60">Iuri Stamat</h1>
+          <p class="page-text" data-i18n="ContactsPage.description">Fondator și lider al Suvenar. Contactați-mă pentru colaborări, consultanță și servicii.</p>
+        </div>
+        <div class="person__field">
+          <img src="img/stamat-yuri.webp" alt="Iuri Stamat" data-i18n-attr="alt:ContactsPage.title" width="800" height="844">
+        </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="split split--first">
+        <h2 class="headline split__title" data-i18n="ContactsPage.contact_title">Luați legătura</h2>
+        <dl class="contact-links">
+          <div><dt data-i18n="Site.contacts.phone">Telefon</dt><dd><a href="tel:+37368033007">+373 680 33 007</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:info@suvenar.com">info@suvenar.com</a></dd></div>
+          <div><dt>Telegram</dt><dd><a href="https://t.me/Starion_digital" target="_blank" rel="noopener noreferrer">@Starion_digital</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/starion_digital" target="_blank" rel="noopener noreferrer">@starion_digital</a></dd></div>
+          <div><dt>YouTube</dt><dd><a href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer">@suvenar_com</a></dd></div>
+          <div><dt data-i18n="Site.contacts.address">Adresă</dt><dd class="contact-address" data-i18n="Site.contacts.country">Republica Moldova</dd></div>
+        </dl>
+      </section>
+      <section class="split contact-place" hidden>
+        <h2 class="headline split__title" data-i18n="Site.contacts.map">Pe hartă</h2>
+        <div class="contact-map"></div>
+      </section>
+      <section class="split">
+        <h2 class="headline split__title" data-i18n="ContactsPage.services_title">Servicii</h2>
+        <ul class="big-rows">
+          <li class="headline" data-i18n="ContactsPage.services.ar_souvenirs">Suveniruri AR personalizate</li>
+          <li class="headline" data-i18n="ContactsPage.services.ar_vr_consulting">Consultanță AR/VR</li>
+          <li class="headline" data-i18n="ContactsPage.services.souvenir_design">Design și dezvoltare de suveniruri</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <!-- Простой подвал для браузера без JavaScript. Полный строит js/layout/footer.js. -->
+  <footer class="site-footer">
+    <div class="container plain-footer">
+      <p>
+        <a href="tel:+37368033007">+373 680 33 007</a>
+        <a href="mailto:info@suvenar.com">info@suvenar.com</a>
+        <a href="https://www.instagram.com/starion_digital" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </p>
+      <p>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">Despre noi</a>
+        <a href="contacts.html">Contacte</a>
+        <a href="terms.html">Condiții de utilizare</a>
+        <a href="privacy.html">Politica de confidențialitate</a>
+      </p>
+      <p>Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/pages/contacts.js"></script>
+</body>
+</html>

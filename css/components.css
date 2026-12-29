@@ -156,7 +156,7 @@
   display: grid;
   grid-template-columns: repeat(3, auto);
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: 1.5rem clamp(0.75rem, 3.5vw, 1.5rem);
 }
 
 .stats > div {
@@ -185,6 +185,10 @@
   padding-block: clamp(2rem, 4.2vw, 4.25rem);
   border-top: 1px solid var(--border);
   scroll-margin-top: var(--header-height);
+}
+
+.split--first {
+  border-top: 0;
 }
 
 .split__title {

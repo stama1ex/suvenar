@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-i18n="Site.meta.about.title">Despre noi | Suvenar</title>
+  <meta name="description" content="Suvenar face suveniruri din Moldova care prind viață în camera telefonului. Aflați cum se naște un suvenir și de ce se mișcă." data-i18n-attr="content:Site.meta.about.description">
+  <meta name="keywords" content="despre Suvenar, Starion Digital, producător de suveniruri, realitate augmentată Moldova" data-i18n-attr="content:Site.meta.about.keywords">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Suvenar">
+  <meta property="og:title" content="Despre noi | Suvenar" data-i18n-attr="content:Site.meta.about.title">
+  <meta property="og:description" content="Suvenar face suveniruri din Moldova care prind viață în camera telefonului. Aflați cum se naște un suvenir și de ce se mișcă." data-i18n-attr="content:Site.meta.about.description">
+  <meta property="og:image" content="img/og-image.jpg">
+  <meta name="theme-color" content="#0f0f1a">
+  <link rel="icon" href="img/icons/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/icons/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="img/icons/apple-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/menus.css">
+  <link rel="stylesheet" href="css/souvenir-tiles.css">
+  <link rel="stylesheet" href="css/channel.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/person.css">
+  <link rel="stylesheet" href="css/about.css">
+  <script src="js/boot.js"></script>
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main" data-i18n="Header.skip_to_content">Salt la conținut</a>
+
+  <!-- Простая навигация для браузера без JavaScript. Полную шапку строит js/layout/header.js. -->
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a href="index.html" class="brand">
+        <svg class="brand__mark" aria-hidden="true"><use href="img/icons.svg#brand-mark"></use></svg>
+        <svg class="brand__word" role="img" aria-label="Suvenar"><use href="img/icons.svg#brand-word"></use></svg>
+      </a>
+      <noscript>
+        <nav class="plain-nav">
+          <a href="catalog.html">Suveniruri</a>
+          <a href="where-to-buy.html">Unde cumpărați</a>
+          <a href="about.html">Despre noi</a>
+          <a href="partnership.html">Parteneri</a>
+          <a href="contacts.html">Contacte</a>
+        </nav>
+      </noscript>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="cover">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="container page-head page-head--aside appear">
+        <div class="page-head__copy">
+          <h1 class="headline page-title" data-i18n="Site.about.title" data-fit="word" style="--word-em: 2.60">Despre noi</h1>
+          <p class="page-text" data-i18n="Site.about.intro">Suvenar este un brand al S.R.L. Starion Digital din Republica Moldova. Facem suveniruri proprii: magneți, farfurii, felicitări, brelocuri și statuete. Aproape toate prind viață în camera telefonului.</p>
+        </div>
+        <img class="about-magnet" src="img/examples/m01-front.webp" alt="" width="640" height="580">
+      </div>
+    </section>
+
+    <div class="container">
+      <dl class="stats stats--wide">
+        <div><dt data-i18n="Site.about.models">modele în catalog</dt><dd class="headline tabular" data-count="models">145</dd></div>
+        <div><dt data-i18n="Site.about.sections">tipuri de suveniruri</dt><dd class="headline tabular" data-count="sections">5</dd></div>
+        <div><dt data-i18n="Site.about.shops">puncte de vânzare</dt><dd class="headline tabular" data-count="shops">79</dd></div>
+        <div><dt data-i18n="Site.about.cities">localități din Moldova</dt><dd class="headline tabular" data-count="cities">26</dd></div>
+      </dl>
+      <section class="split">
+        <h2 class="headline split__title split__head" data-i18n="Site.about.born_title">Cum se naște un suvenir</h2>
+        <ol class="about-steps">
+          <li><h3 class="headline" data-i18n="Site.about.born_1_title">Alegem subiectul</h3><p class="split__text" data-i18n="Site.about.born_1">Un loc sau un simbol: Chișinău, Orheiul Vechi, Cricova, Soroca, Comrat, barza cu struguri.</p></li>
+          <li><h3 class="headline" data-i18n="Site.about.born_2_title">Potrivim materialul</h3><p class="split__text" data-i18n="Site.about.born_2">Magneții sunt din lemn, marmură sau metal, farfuriile din marmură sau lemn, brelocurile din lemn.</p></li>
+          <li><h3 class="headline" data-i18n="Site.about.born_3_title">Lucrăm manual</h3><p class="split__text" data-i18n="Site.about.born_3">De aceea loturile diferă puțin ca nuanță și textură.</p></li>
+          <li><h3 class="headline" data-i18n="Site.about.born_4_title">Adăugăm codul QR</h3><p class="split__text" data-i18n="Site.about.born_4">Codul leagă obiectul de scena lui 3D. Se deschide în browser, fără aplicație.</p></li>
+        </ol>
+      </section>
+    </div>
+
+    <section class="stage about-alive">
+      <div class="container about-alive__row">
+        <div class="about-alive__copy">
+          <h2 class="headline about-alive__title" data-i18n="Site.about.alive_title" data-fit="word" style="--word-em: 2.60">De ce prinde viață</h2>
+          <p class="split__text" data-i18n="Site.about.alive_1">Telefonul recunoaște desenul de pe suvenir și așază scena 3D exact deasupra lui. Mișcați telefonul, iar scena rămâne pe loc, ca un obiect real.</p>
+          <p class="split__text" data-i18n="Site.about.alive_2">Imaginea de la cameră este prelucrată pe telefon și nu ajunge la noi.</p>
+          <a class="button" href="ar.html" data-i18n="Site.about.alive_button">Însuflețiți un suvenir</a>
+        </div>
+        <video poster="img/alive/m01.webp" width="480" height="960" muted loop playsinline preload="none" aria-label="Magnetul M01 prinde viață pe ecranul telefonului" data-i18n-attr="aria-label:Site.about.video_label"></video>
+      </div>
+    </section>
+
+    <div class="container">
+      <section class="split split--first">
+        <h2 class="headline split__title" data-i18n="Site.about.founder_title">Fondatorul</h2>
+        <div class="founder">
+          <div class="person__field">
+            <img src="img/stamat-yuri.webp" alt="Iuri Stamat" data-i18n-attr="alt:ContactsPage.title" width="800" height="844" loading="lazy">
+          </div>
+          <div class="founder__copy">
+            <p class="headline founder__name" data-i18n="ContactsPage.title">Iuri Stamat</p>
+            <p class="split__text" data-i18n="Site.about.founder_text">Fondator și lider al Suvenar.</p>
+            <p class="button-row">
+              <a class="button" href="contacts.html" data-i18n="Site.about.founder_contact">Contacte</a>
+              <a class="button button--ghost" href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer" data-i18n="Site.about.founder_youtube">Canalul de YouTube</a>
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Простой подвал для браузера без JavaScript. Полный строит js/layout/footer.js. -->
+  <footer class="site-footer">
+    <div class="container plain-footer">
+      <p>
+        <a href="tel:+37368033007">+373 680 33 007</a>
+        <a href="mailto:info@suvenar.com">info@suvenar.com</a>
+        <a href="https://www.instagram.com/starion_digital" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </p>
+      <p>
+        <a href="catalog.html">Catalog</a>
+        <a href="about.html">Despre noi</a>
+        <a href="contacts.html">Contacte</a>
+        <a href="terms.html">Condiții de utilizare</a>
+        <a href="privacy.html">Politica de confidențialitate</a>
+      </p>
+      <p>Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/pages/about.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+/* Где купить: карта-созвездие, ближайшие магазины, указатель городов и списки. */
+.shop-map {
+  position: relative;
+  container-type: inline-size;
+  justify-self: center;
+  width: min(100%, 43rem, max(31rem, calc((100svh - 7rem) * 0.825)));
+  aspect-ratio: 660 / 800;
+}
+
+.shop-map__sky {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.shop-map__sky circle {
+  fill: color-mix(in oklch, var(--primary) 42%, transparent);
+}
+
+.shop-map__border {
+  fill: color-mix(in oklch, var(--primary) 5%, transparent);
+  stroke: color-mix(in oklch, var(--primary) 70%, transparent);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.shop-map__sky line {
+  stroke: color-mix(in oklch, var(--foreground) 30%, transparent);
+}
+
+.shop-map__star {
+  fill: var(--primary);
+}
+
+.shop-map__city {
+  position: absolute;
+}
+
+/* cqw — проценты ширины карты, поэтому подписи растут вместе с ней. */
+.shop-map__city a {
+  position: absolute;
+  display: flex;
+  align-items: baseline;
+  gap: 0.25em;
+  font-family: var(--font-poster);
+  font-size: calc(var(--font) * 1cqw);
+  font-weight: 900;
+  line-height: 0.8;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-transform: uppercase;
+  text-shadow: 0 0 2px var(--background), 1px 1px 1px var(--background), -1px -1px 1px var(--background), 0 0 6px var(--background), 0 0 6px var(--background);
+  transition: color 180ms ease;
+}
+
+.shop-map__city span {
+  font-size: 0.72em;
+  color: var(--primary);
+}
+
+.shop-map__city--right a,
+.shop-map__city--left a {
+  translate: 0 calc(-50% + var(--shift) * 1em);
+}
+
+.shop-map__city--top a,
+.shop-map__city--bottom a {
+  translate: calc(-50% + var(--shift) * 1em) 0;
+}
+
+.shop-map__city--right a {
+  left: calc(var(--gap) * 1cqw);
+}
+
+.shop-map__city--left a {
+  right: calc(var(--gap) * 1cqw);
+}
+
+.shop-map__city--top a {
+  bottom: calc(var(--gap) * 1cqw);
+}
+
+.shop-map__city--bottom a {
+  top: calc(var(--gap) * 1cqw);
+}
+
+/* На маленькой карте подписаны только города, где магазинов несколько. */
+@container (max-width: 460px) {
+  .shop-map__city a {
+    font-size: calc(var(--font) * 1.3cqw);
+  }
+
+  .is-small a {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .shop-map__sky {
+      view-timeline: --sky block;
+    }
+
+    .shop-map__border {
+      stroke-dasharray: 1;
+      animation: draw-border linear both;
+      animation-timeline: --sky;
+      animation-range: entry 20% cover 46%;
+    }
+
+    .shop-map__sky line {
+      animation: show-line linear both;
+      animation-timeline: --sky;
+      animation-range: entry 45% cover 50%;
+    }
+  }
+}
+
+@keyframes draw-border {
+  from {
+    stroke-dashoffset: 1;
+  }
+
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes show-line {
+  from {
+    stroke: transparent;
+  }
+}
+
+.page-head .stats {
+  width: 100%;
+  max-width: 34rem;
+}
+
+.nearest .button {
+  margin-top: 1.25rem;
+}
+
+.nearest__note {
+  max-width: 40rem;
+  margin-top: 1.5rem;
+  font-size: 1.0625rem;
+}
+
+.nearest__list {
+  display: grid;
+  margin-top: 2.25rem;
+}
+
+.nearest__list li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.nearest__distance {
+  margin-bottom: 0.5rem;
+  font-size: clamp(3rem, 4.4vw, 4.5rem);
+  line-height: 0.8;
+  color: var(--primary);
+}
+
+.nearest__name {
+  font-size: 1.125rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+.nearest__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-top: auto;
+  padding-top: 0.6rem;
+}
+
+.nearest__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+@media (min-width: 768px) {
+  .nearest__list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+@media (hover: hover) {
+  .shop-map__city a:hover {
+    color: var(--primary);
+  }
+}

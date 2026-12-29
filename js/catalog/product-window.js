@@ -5,7 +5,7 @@ import { pick, t } from '../lib/i18n.js';
 import { reducedMotion } from '../lib/motion.js';
 import { addToList } from './add-to-list.js';
 import { flipPicture } from './flip.js';
-import { productLabel, productLink } from './product-cell.js';
+import { largePhoto, productLink } from './product-cell.js';
 
 const SWIPE = 60; // пикселей в сторону, чтобы перейти к соседнему сувениру
 
@@ -54,13 +54,7 @@ function windowContent(product, groupName) {
 
 /** Фото слегка наклоняется вслед за мышью. */
 function tiltPicture(product) {
-  const { src, thumb, w, h: height } = product.image;
-  // Пока грузится большое фото, видна миниатюра из сетки.
-  const image = h('img', {
-    class: 'product-window__photo', src, alt: productLabel(product), width: w, height,
-    style: { 'background-image': `url("${thumb}")` },
-  });
-  image.addEventListener('load', () => image.style.removeProperty('background-image'));
+  const image = largePhoto(product, 'product-window__photo');
   const frame = h('div', { class: 'product-window__tilt' }, image);
   frame.addEventListener('pointermove', ({ clientX, clientY, pointerType }) => {
     if (pointerType !== 'mouse' || reducedMotion()) return;

@@ -6,7 +6,7 @@
 
 /* Пока товары в пути, место под них занято: иначе подвал прыгает. */
 .catalog-results:not(:has(.product-grid, button)) {
-  min-height: 100svh;
+  min-height: 200svh;
 }
 
 .catalog-message {

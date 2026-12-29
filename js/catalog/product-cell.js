@@ -37,6 +37,21 @@ const photo = ({ thumb, w, h: height }, className) => h('img', {
   decoding: 'async',
 });
 
+/** Большое фото. Сначала на его месте миниатюра: она легче и появляется раньше. */
+export function largePhoto(product, className) {
+  const { src, thumb, w, h: height } = product.image;
+  const image = h('img', { class: className, src: thumb, alt: productLabel(product), width: w, height, fetchpriority: 'high' });
+  image.addEventListener('load', async () => {
+    try {
+      await h('img', { src }).decode();
+      image.src = src;
+    } catch {
+      // большое фото не загрузилось — остаётся миниатюра
+    }
+  }, { once: true });
+  return image;
+}
+
 /** У брелока видны сразу обе стороны, как у настоящего на кольце. */
 const bothSides = ({ image, back }) => h('div', { class: 'product-sides' },
   photo(back, 'product-sides__back'),

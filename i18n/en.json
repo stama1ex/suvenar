@@ -421,6 +421,7 @@
       "in_list": "In your list: {qty}",
       "open_list": "Open the list",
       "partner_text": "Send a request and we will discuss the range and wholesale prices.",
+      "error_title": "The souvenir did not load",
       "missing_title": "Souvenir not found",
       "missing_text": "The link may be outdated or the article number has a typo. All models are in the catalogue."
     },

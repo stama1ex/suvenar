@@ -8,10 +8,18 @@ import { pick, t } from '../lib/i18n.js';
 import { setPageInfo } from '../lib/page-info.js';
 import { watchItems } from '../lib/store.js';
 import { addToList } from '../catalog/add-to-list.js';
-import { followPointer, productCell, productLabel, showQuantities } from '../catalog/product-cell.js';
+import { followPointer, largePhoto, productCell, showQuantities } from '../catalog/product-cell.js';
 
 const RELATED = 10;
 const main = document.querySelector('main');
+const number = new URLSearchParams(location.search).get('id');
+const findProduct = (items) => items.find((item) => item.number === number);
+
+// Миниатюру просим сразу, не дожидаясь переводов: так фото появляется раньше.
+loadProducts().then(({ items }) => {
+  const product = findProduct(items);
+  if (product) new Image().src = product.image.thumb;
+}).catch(() => {}); // об ошибке посетителю скажет start()
 
 await ready;
 await start();
@@ -19,12 +27,12 @@ await start();
 async function start() {
   try {
     const { items, groups } = await loadProducts();
-    const product = items.find(({ number }) => number === new URLSearchParams(location.search).get('id'));
+    const product = findProduct(items);
     if (product) showProduct(product, groups[product.group], items);
     else showMessage(t('Site.product.missing_title'), t('Site.product.missing_text'));
   } catch (error) {
     console.error(error);
-    showMessage(t('Site.product.missing_title'), t('Site.catalog.error'));
+    showMessage(t('Site.product.error_title'), t('Site.catalog.error'));
   }
   fitHeadlines(main);
 }
@@ -57,13 +65,12 @@ function breadcrumbs(section, product) {
 }
 
 function hero(product, kind, collection) {
-  const { src, thumb, w, h: height } = product.image;
   const alive = product.section !== 'statues';
   return h('div', { class: 'product-hero' },
     h('p', { class: 'headline product-hero__number', 'aria-hidden': 'true', dataset: { fit: 'line' } }, product.number),
     h('div', { class: 'product-hero__art' },
-      h('img', { class: 'product-hero__shadow', src: thumb, alt: '' }),
-      h('img', { class: 'product-hero__photo', src, alt: productLabel(product), width: w, height, fetchpriority: 'high' })),
+      h('img', { class: 'product-hero__shadow', src: product.image.thumb, alt: '' }),
+      largePhoto(product, 'product-hero__photo')),
     h('div', { class: 'product-hero__copy' },
       h('h1', { class: 'headline product-hero__name', dataset: { fit: 'word' } },
         h('span', { class: 'visually-hidden' }, `${product.number} `), pick(product.name)),

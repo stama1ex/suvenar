@@ -77,7 +77,6 @@
 
 .product-window__photo {
   object-fit: contain;
-  background: center / contain no-repeat;
   transition: transform 300ms ease-out;
 }
 

@@ -21,6 +21,7 @@ export function createProductWindow(onStep) {
   document.body.append(dialog);
 
   const show = (product, groupName, direction = 0) => {
+    if (content.contains(document.activeElement)) dialog.focus(); // ссылка под фокусом сейчас исчезнет
     content.replaceChildren(...windowContent(product, groupName));
     content.scrollTop = 0;
     if (direction && !reducedMotion()) {

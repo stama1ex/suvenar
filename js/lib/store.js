@@ -14,7 +14,9 @@ function read() {
   }
 }
 
-const isValid = (item) => typeof item?.number === 'string' && Number.isInteger(item.qty) && item.qty >= 1 && item.qty <= MAX_QTY;
+function isValid(item) {
+  return typeof item?.number === 'string' && Number.isInteger(item.qty) && item.qty >= 1 && item.qty <= MAX_QTY;
+}
 
 function save(next) {
   items = next;

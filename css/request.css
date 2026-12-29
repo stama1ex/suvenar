@@ -1,0 +1,88 @@
+/* «Мой список»: строки с сувенирами слева, форма справа. */
+
+.request-empty {
+  padding-bottom: clamp(4rem, 8vw, 8rem);
+}
+
+.request-total {
+  margin-bottom: 1rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  outline: none;
+}
+
+.request-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding-block: 0.9rem;
+  border-top: 1px solid var(--border);
+}
+
+.request-item:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.request-item__link {
+  display: flex;
+  flex: 1 1 12rem;
+  align-items: center;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.request-item__link img {
+  width: 5rem;
+  height: 5rem;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.request-item__number {
+  display: block;
+  font-size: 2rem;
+  transition: color 200ms ease;
+}
+
+.request-item__link:hover .request-item__number {
+  color: var(--primary);
+}
+
+.request-item__name {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.9375rem;
+  line-height: 1.3;
+}
+
+.request-item .quantity {
+  height: 2.75rem;
+}
+
+.request-item__remove:hover {
+  color: var(--danger);
+}
+
+.request-more {
+  display: inline-block;
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 479.98px) {
+  .request-item .quantity {
+    margin-left: 6rem;
+  }
+
+  .request-item__remove {
+    margin-left: auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  .request__grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(3rem, 6vw, 6rem);
+    align-items: start;
+  }
+}

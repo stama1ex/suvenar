@@ -772,6 +772,38 @@
       "partner_text": "Senden Sie eine Anfrage, und wir besprechen Sortiment und Großhandelspreise.",
       "missing_title": "Souvenir nicht gefunden",
       "missing_text": "Vielleicht ist der Link veraltet oder die Artikelnummer falsch. Alle Modelle finden Sie im Katalog."
+    },
+    "benefits": {
+      "prices": "Wir besprechen sie persönlich nach Ihrer Anfrage.",
+      "list_title": "Liste aus dem Katalog",
+      "list": "Souvenirs im Katalog wählen und mit einer Anfrage senden. Ohne Anmeldung."
+    },
+    "form": {
+      "name": "Name",
+      "consent": "Ich akzeptiere die",
+      "consent_link": "Datenschutzerklärung",
+      "error_name": "Geben Sie Ihren Namen ein, mindestens 2 Buchstaben.",
+      "error_phone": "Prüfen Sie die Nummer: nur Ziffern, Leerzeichen und + ( ) -",
+      "error_email": "Prüfen Sie die E-Mail-Adresse, zum Beispiel name@example.com.",
+      "error_consent": "Ohne Zustimmung können wir die Anfrage nicht annehmen.",
+      "too_fast": "Zu schnell. Warten Sie ein paar Sekunden und drücken Sie erneut.",
+      "sending": "Wird gesendet…",
+      "failed": "Die Anfrage wurde nicht gesendet. Ihre Angaben sind noch im Formular. Versuchen Sie es erneut oder kontaktieren Sie uns so:",
+      "letter": "Fertige E-Mail öffnen",
+      "subject_order": "Souvenir-Anfrage",
+      "subject_partner": "Partnerschaftsanfrage"
+    },
+    "request": {
+      "intro": "Wählen Sie die Mengen und senden Sie die Anfrage. Ein Manager meldet sich und nennt Ihnen die Kosten.",
+      "empty": "Ihre Liste ist leer. Öffnen Sie den Katalog und fügen Sie Souvenirs hinzu, die Ihnen gefallen.",
+      "pieces": "{count} Stück",
+      "remove": "Von der Liste entfernen",
+      "more": "Weitere Souvenirs hinzufügen",
+      "form_title": "Wie wir Sie erreichen",
+      "price_note": "Auf der Website stehen keine Preise: Die Kosten hängen von der Menge ab, der Manager nennt sie Ihnen.",
+      "message_label": "Kommentar (optional)",
+      "message_placeholder": "Zum Beispiel, wann Sie die Souvenirs brauchen",
+      "sent": "Ein Manager meldet sich bei Ihnen und nennt die Kosten."
     }
   }
 }

@@ -770,6 +770,38 @@
       "partner_text": "Send a request and we will discuss the range and wholesale prices.",
       "missing_title": "Souvenir not found",
       "missing_text": "The link may be outdated or the article number has a typo. All models are in the catalogue."
+    },
+    "benefits": {
+      "prices": "We discuss them with you in person after your request.",
+      "list_title": "A list from the catalogue",
+      "list": "Pick souvenirs in the catalogue and send them in one request. No sign-up."
+    },
+    "form": {
+      "name": "Name",
+      "consent": "I accept the",
+      "consent_link": "privacy policy",
+      "error_name": "Enter your name, at least 2 letters.",
+      "error_phone": "Check the number: digits, spaces and + ( ) - only",
+      "error_email": "Check the email address, for example name@example.com.",
+      "error_consent": "We cannot accept the request without your consent.",
+      "too_fast": "That was too fast. Wait a few seconds and press again.",
+      "sending": "Sending…",
+      "failed": "The request was not sent. Your details are still in the form. Try again or reach us another way:",
+      "letter": "Open a ready-made email",
+      "subject_order": "Souvenir request",
+      "subject_partner": "Partnership request"
+    },
+    "request": {
+      "intro": "Set the quantities and send a request. A manager will contact you with the cost.",
+      "empty": "Your list is empty. Open the catalogue and add the souvenirs you like.",
+      "pieces": "{count, plural, one {# piece} other {# pieces}}",
+      "remove": "Remove from the list",
+      "more": "Add more souvenirs",
+      "form_title": "How to reach you",
+      "price_note": "There are no prices on the site: the cost depends on the quantity and a manager will tell you.",
+      "message_label": "Comment (optional)",
+      "message_placeholder": "For example, when you need the souvenirs",
+      "sent": "A manager will contact you with the cost."
     }
   }
 }

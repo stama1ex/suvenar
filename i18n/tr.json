@@ -772,6 +772,38 @@
       "partner_text": "Başvurunuzu gönderin, ürünleri ve toptan fiyatları konuşalım.",
       "missing_title": "Hediyelik bulunamadı",
       "missing_text": "Bağlantı eskimiş ya da ürün kodu hatalı olabilir. Tüm modeller katalogda."
+    },
+    "benefits": {
+      "prices": "Başvurunuzdan sonra sizinle birebir görüşürüz.",
+      "list_title": "Katalogdan liste",
+      "list": "Katalogdan hediyelikleri seçip tek başvuruyla gönderin. Üyelik gerekmez."
+    },
+    "form": {
+      "name": "Ad",
+      "consent": "Kabul ediyorum:",
+      "consent_link": "gizlilik politikası",
+      "error_name": "Adınızı yazın, en az 2 harf.",
+      "error_phone": "Numarayı kontrol edin: yalnızca rakam, boşluk ve + ( ) -",
+      "error_email": "E-posta adresini kontrol edin, örneğin ad@example.com.",
+      "error_consent": "Onayınız olmadan başvuruyu alamayız.",
+      "too_fast": "Çok hızlı oldu. Birkaç saniye bekleyip tekrar basın.",
+      "sending": "Gönderiliyor…",
+      "failed": "Başvuru gönderilemedi. Bilgileriniz formda duruyor. Tekrar deneyin veya bize başka yoldan ulaşın:",
+      "letter": "Hazır e-postayı aç",
+      "subject_order": "Hediyelik başvurusu",
+      "subject_partner": "Ortaklık başvurusu"
+    },
+    "request": {
+      "intro": "Adetleri seçip başvurunuzu gönderin. Yöneticimiz sizi arayıp tutarı söyler.",
+      "empty": "Listeniz boş. Kataloğu açıp beğendiğiniz hediyelikleri ekleyin.",
+      "pieces": "{count} adet",
+      "remove": "Listeden çıkar",
+      "more": "Başka hediyelik ekle",
+      "form_title": "Size nasıl ulaşalım",
+      "price_note": "Sitede fiyat yok: tutar adede göre değişir, yöneticimiz söyler.",
+      "message_label": "Yorum (isteğe bağlı)",
+      "message_placeholder": "Örneğin hediyeliklere ne zaman ihtiyacınız var",
+      "sent": "Yöneticimiz sizi arayıp tutarı söyleyecek."
     }
   }
 }

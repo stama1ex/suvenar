@@ -753,7 +753,7 @@
         "keywords": "Suvenar, pagină negăsită"
       }
     },
-    "lost_catalog": "Deschide catalogul",
+    "lost_catalog": "Deschideți catalogul",
     "catalog": {
       "groups": "Colecții",
       "loading": "Se încarcă suvenirurile…",
@@ -770,6 +770,38 @@
       "partner_text": "Trimiteți o cerere și discutăm sortimentul și prețurile en-gros.",
       "missing_title": "Nu am găsit suvenirul",
       "missing_text": "Poate linkul e vechi sau articolul are o greșeală. Toate modelele sunt în catalog."
+    },
+    "benefits": {
+      "prices": "Le discutăm personal după cererea dumneavoastră.",
+      "list_title": "Lista din catalog",
+      "list": "Alegeți suvenirurile în catalog și trimiteți-le cu o singură cerere. Fără înregistrare."
+    },
+    "form": {
+      "name": "Nume",
+      "consent": "Sunt de acord cu",
+      "consent_link": "politica de confidențialitate",
+      "error_name": "Scrieți numele, cel puțin 2 litere.",
+      "error_phone": "Verificați numărul: doar cifre, spații și semnele + ( ) -",
+      "error_email": "Verificați adresa de email, de exemplu nume@exemplu.com.",
+      "error_consent": "Fără acord nu putem primi cererea.",
+      "too_fast": "Prea repede. Așteptați câteva secunde și apăsați din nou.",
+      "sending": "Se trimite…",
+      "failed": "Cererea nu s-a trimis. Datele au rămas în formular. Încercați din nou sau scrieți-ne altfel:",
+      "letter": "Deschideți un email gata scris",
+      "subject_order": "Cerere de suveniruri",
+      "subject_partner": "Cerere de parteneriat"
+    },
+    "request": {
+      "intro": "Alegeți cantitatea și trimiteți cererea. Managerul vă contactează și vă spune costul.",
+      "empty": "Lista e goală. Deschideți catalogul și adăugați suvenirurile care vă plac.",
+      "pieces": "{count, plural, one {# bucată} few {# bucăți} other {# de bucăți}}",
+      "remove": "Eliminați din listă",
+      "more": "Adăugați alte suveniruri",
+      "form_title": "Cum vă contactăm",
+      "price_note": "Pe site nu sunt prețuri: costul depinde de cantitate și vi-l spune managerul.",
+      "message_label": "Comentariu (opțional)",
+      "message_placeholder": "De exemplu, când aveți nevoie de suveniruri",
+      "sent": "Managerul vă va contacta și vă va spune costul."
     }
   }
 }

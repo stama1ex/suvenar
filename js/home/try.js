@@ -16,7 +16,12 @@ export function startTry(section) {
   const stage = section.querySelector('.try__stage');
   const tabs = [...section.querySelectorAll('[role="tab"]')];
   const hasMouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const viewer = createViewer({ picture: 'img/examples/m01-front.webp', model: 'models/m01.glb' });
+  const nudge = section.querySelector('.try__nudge');
+  const viewer = createViewer({
+    picture: 'img/examples/m01-front.webp',
+    model: 'models/m01.glb',
+    onSway: (turn) => nudge.style.setProperty('--turn', turn.toFixed(3)), // курсор ходит вместе с магнитом
+  });
   section.querySelector('#try-model').prepend(viewer.element);
   let mode = '';
   let near = false;
@@ -65,7 +70,7 @@ export function startTry(section) {
     viewer.setRunning(visible);
     stage.classList.toggle('is-active', visible);
   });
-  if (hasMouse) showNudge(viewer.element, section.querySelector('.try__nudge'));
+  if (hasMouse) showNudge(viewer.element, nudge);
 }
 
 /** Дуга с курсором: один раз подсказывает, что магнит можно тянуть. Уходит после касания. */

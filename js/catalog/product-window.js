@@ -1,6 +1,7 @@
 // Окно товара в каталоге. Оно одно на страницу: при переходе к соседу меняется содержимое.
 import { closeButton, prepareDialog } from '../lib/dialog.js';
 import { h } from '../lib/dom.js';
+import { tick } from '../lib/haptics.js';
 import { pick, t } from '../lib/i18n.js';
 import { reducedMotion } from '../lib/motion.js';
 import { addToList } from './add-to-list.js';
@@ -16,7 +17,7 @@ export function createProductWindow(onStep) {
     class: 'window product-window', 'aria-labelledby': 'product-title', autofocus: true, tabindex: '-1',
   }, content);
   dialog.append(closeButton(dialog));
-  prepareDialog(dialog, { swipe: 'down' });
+  prepareDialog(dialog, { swipe: true });
   listenForSteps(dialog, onStep);
   document.body.append(dialog);
 
@@ -75,14 +76,27 @@ function listenForSteps(dialog, onStep) {
     if (key === 'ArrowLeft') onStep(-1);
   });
   let start = null;
+  let step = 0; // куда перейдём, если палец отпустят сейчас
+  const stepTo = ({ clientX, clientY }) => {
+    const x = clientX - start.clientX;
+    const y = clientY - start.clientY;
+    if (Math.abs(x) <= SWIPE || Math.abs(x) <= 2 * Math.abs(y)) return 0;
+    return x < 0 ? 1 : -1;
+  };
   dialog.addEventListener('touchstart', ({ touches }) => {
     start = touches.length === 1 ? touches[0] : null;
+    step = 0;
+  }, { passive: true });
+  dialog.addEventListener('touchmove', ({ touches }) => {
+    if (!start) return;
+    const next = stepTo(touches[0]);
+    if (next && !step) tick();
+    step = next;
   }, { passive: true });
   dialog.addEventListener('touchend', ({ changedTouches: [end] }) => {
     if (!start) return;
-    const x = end.clientX - start.clientX;
-    const y = end.clientY - start.clientY;
-    if (Math.abs(x) > SWIPE && Math.abs(x) > 2 * Math.abs(y)) onStep(x < 0 ? 1 : -1);
+    const last = stepTo(end);
+    if (last) onStep(last);
     start = null;
   });
 }

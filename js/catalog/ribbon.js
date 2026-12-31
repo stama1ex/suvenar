@@ -1,9 +1,10 @@
 // Соседи по коллекции лентой. Это обычный прокручиваемый список ссылок, а линзу поверх него рисует js/prism/ribbon.js.
 import { h, icon } from '../lib/dom.js';
+import { hapticTap, hasSwitch, tick } from '../lib/haptics.js';
 import { pick, t } from '../lib/i18n.js';
 import { reducedMotion } from '../lib/motion.js';
 import { watchVisible } from '../lib/video.js';
-import { prismAllowed } from '../prism/canvas.js';
+import { whenPrismAllowed } from '../prism/canvas.js';
 import { productLabel, productLink } from './product-cell.js';
 
 const STEP = 3200; // мс: лента шагает сама, пока её не тронули, один круг
@@ -16,7 +17,10 @@ export function createRibbon(products) {
   const view = h('div', { class: 'ribbon__view' }, track);
   const number = h('span', { class: 'headline' });
   const name = h('span');
-  const arrow = (iconName, label, by) => h('button', { type: 'button', class: 'ribbon__arrow', 'aria-label': t(label), onclick: () => go(by) }, icon(iconName));
+  const arrow = (iconName, label, by) => hapticTap(
+    h('button', { type: 'button', class: 'ribbon__arrow', 'aria-label': t(label), onclick: () => go(by) }, icon(iconName)),
+    { onlyIphone: true }, // на Android щёлкает сама лента
+  );
   const element = h('div', { class: 'ribbon' }, view,
     h('div', { class: 'ribbon__foot' },
       arrow('arrow-left', 'ProductPage.related_prev', -1),
@@ -26,6 +30,7 @@ export function createRibbon(products) {
   let size = 0; // шаг ленты в пикселях
   let touched = false;
   let prism = null;
+  let shown = 0; // номер сувенира посередине
   const place = () => Math.round(track.scrollLeft / size);
 
   function go(by) {
@@ -33,7 +38,10 @@ export function createRibbon(products) {
   }
 
   function showCaption() {
-    const product = products[size ? ((place() % count) + count) % count : 0];
+    const middle = size ? ((place() % count) + count) % count : 0;
+    if (middle !== shown && touched && !hasSwitch) tick(); // пока лента шагает сама, телефон молчит; на айфоне щёлкает belt.js
+    shown = middle;
+    const product = products[middle];
     number.textContent = product.number;
     name.textContent = pick(product.name);
   }
@@ -65,10 +73,15 @@ export function createRibbon(products) {
       track.scrollLeft = current * size;
     }).observe(track);
     dragWithMouse(track, () => size);
+    if (hasSwitch) {
+      import('./ribbon-swipe.js')
+        .then(({ swipeRibbon }) => swipeRibbon(view, track, () => size, count))
+        .catch((error) => console.warn(error)); // листать будет сам Safari, только без щелчков
+    }
   }
 
   async function openPrism(attempt = 0) {
-    if (!prismAllowed() || attempt > 2) return;
+    if (attempt > 2) return;
     // Сувенир посередине крупнее. Миниатюры хватает обычному экрану, на плотном нужна большая картинка.
     const shown = track.querySelector('img').getBoundingClientRect().width * 1.24 * Math.min(devicePixelRatio, 1.7);
     const sharp = shown > THUMB * 1.2;
@@ -108,12 +121,14 @@ export function createRibbon(products) {
   });
 
   showCaption();
-  const stopWatching = watchVisible(view, async (near) => {
+  const stopWatching = watchVisible(view, (near) => {
     if (!near) return;
     stopWatching();
     closeCircle();
-    await openPrism();
-    if (prism) walk();
+    whenPrismAllowed(async () => {
+      await openPrism();
+      if (prism) walk();
+    });
   }, '60% 0px');
   return element;
 }

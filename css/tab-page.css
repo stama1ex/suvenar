@@ -1,0 +1,24 @@
+/* Страницы «Сувениры» и «Меню» из нижнего меню: короткий заголовок, и под ним сразу дело. */
+
+.tab-page {
+  position: relative;
+  padding-block: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* Заголовок в одну строку: --word-em — его ширина. */
+.tab-page__title {
+  margin-bottom: clamp(1rem, 2.4vw, 2.5rem);
+  font-size: min(clamp(2.25rem, 7vw, 7rem), calc(var(--col) / var(--word-em)));
+  line-height: 1;
+  white-space: nowrap;
+}
+
+@media (min-width: 1024px) {
+  .tab-page {
+    padding-block: 3rem 5rem;
+  }
+
+  .tab-page .souvenir-tiles {
+    grid-auto-rows: 13rem;
+  }
+}

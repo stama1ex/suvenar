@@ -7,7 +7,7 @@ import { reducedMotion } from '../lib/motion.js';
 import { savesData } from '../lib/network.js';
 import { watchVisible } from '../lib/video.js';
 import { productLabel } from '../catalog/product-cell.js';
-import { prismAllowed } from '../prism/canvas.js';
+import { whenPrismAllowed } from '../prism/canvas.js';
 import { Lens } from './lens.js';
 import { controlLens } from './lens-pointer.js';
 import { sceneElement } from './scene.js';
@@ -115,17 +115,27 @@ export async function startShowcase(root) {
   }, { threshold: 0.5 });
 
   let near = false;
-  watchVisible(stage, async (isNear) => { // шейдеры собираем заранее, вдали от сцены память видеокарты отдаём
+  let allowed = false;
+  watchVisible(stage, (isNear) => { // шейдеры собираем заранее, вдали от сцены память видеокарты отдаём
     near = isNear;
-    if (!near) {
+    if (near) {
+      preparePrism();
+    } else {
       prism?.close();
       prism = null;
-    } else if (!prism && prismAllowed()) {
-      const opened = await openPrism();
-      if (near && !prism) prism = opened;
-      else opened?.close();
     }
   }, '60% 0px');
+  whenPrismAllowed(() => {
+    allowed = true;
+    preparePrism();
+  });
+
+  async function preparePrism() {
+    if (!near || !allowed || prism) return;
+    const opened = await openPrism();
+    if (near && !prism) prism = opened;
+    else opened?.close();
+  }
 
   async function openPrism() {
     try {

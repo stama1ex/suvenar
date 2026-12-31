@@ -96,13 +96,13 @@
     "categories": "Souvenirs",
     "contacts": "Contacts",
     "contact_call": "Call us",
-    "contact_telegram": "Message us on Telegram",
-    "contact_email": "Email us",
     "language": "Language",
     "partners": "For partners",
     "where_to_buy": "Where to buy",
     "models_count": "{count, plural, one {# design} other {# designs}}",
     "menu_how": "How it works",
+    "menu_email": "Email",
+    "menu_theme": "Theme",
     "tab_home": "Home",
     "tab_where": "Stores",
     "bottom_nav": "Site sections",
@@ -358,6 +358,11 @@
         "description": "A souvenir from Moldova with augmented reality: photo, collection and the shops that sell it.",
         "keywords": "Moldova souvenir, augmented reality magnet, gift from Moldova, Suvenar"
       },
+      "souvenirs": {
+        "title": "Souvenirs | Suvenar",
+        "description": "Which souvenirs are you looking for? Pick a kind and we’ll show every model.",
+        "keywords": "Moldova souvenirs, magnets, plates, postcards, keychains, statuettes"
+      },
       "shops": {
         "title": "Where to buy our souvenirs | Suvenar",
         "description": "A map of shops in Moldova that sell Suvenar souvenirs: Chișinău, Bălți, Comrat, Soroca and other towns.",
@@ -382,6 +387,11 @@
         "title": "My souvenir list | Suvenar",
         "description": "The souvenirs you picked and a request to Suvenar: a manager will contact you with the price.",
         "keywords": "souvenir request, order Moldova magnets, souvenir list, Suvenar"
+      },
+      "menu": {
+        "title": "Menu | Suvenar",
+        "description": "Site pages, contacts, language and theme.",
+        "keywords": "Suvenar, menu, contacts"
       },
       "ar": {
         "title": "Bring a souvenir to life | Suvenar",

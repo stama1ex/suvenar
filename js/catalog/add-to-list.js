@@ -1,4 +1,5 @@
 import { h, icon } from '../lib/dom.js';
+import { hapticTap } from '../lib/haptics.js';
 import { t } from '../lib/i18n.js';
 import { addItem, clampQty, quantityOf } from '../lib/store.js';
 
@@ -17,12 +18,12 @@ export function quantityField(value, onChange) {
     input.value = clampQty(next);
     onChange(Number(input.value));
   };
-  const step = (iconName, label, delta) => h('button', {
+  const step = (iconName, label, delta) => hapticTap(h('button', {
     type: 'button',
     class: 'quantity__step',
     'aria-label': t(label),
     onclick: () => change(Number(input.value) + delta),
-  }, icon(iconName));
+  }, icon(iconName)));
 
   input.addEventListener('change', () => change(input.value));
   return h('div', { class: 'quantity' },
@@ -34,12 +35,13 @@ export function quantityField(value, onChange) {
 /** Количество, кнопка «Добавить в список» и строка о том, сколько уже добавлено. */
 export function addToList(product) {
   let quantity = 1;
-  const button = h('button', { type: 'button', class: 'button add-to-list__button' });
+  const label = h('span');
+  const button = hapticTap(h('button', { type: 'button', class: 'button add-to-list__button' }, label));
   const status = h('p', { class: 'add-to-list__status', role: 'status' });
 
   const update = () => {
     const listed = quantityOf(product.number);
-    button.textContent = t(listed ? 'Site.product.add_more' : 'Site.product.add');
+    label.textContent = t(listed ? 'Site.product.add_more' : 'Site.product.add');
     status.replaceChildren(...(listed ? [
       icon('check'),
       h('span', {}, t('Site.product.in_list', { qty: listed })),

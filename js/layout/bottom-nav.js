@@ -1,66 +1,52 @@
-// Нижняя панель телефона и окна, которые она открывает: выбор сувениров и меню.
-import { h, icon } from '../lib/dom.js';
-import { closeDialog, openDialog, prepareDialog } from '../lib/dialog.js';
-import { emValue, lineEm } from '../lib/headline.js';
-import { t } from '../lib/i18n.js';
-import { currentPage, requestCount } from './header.js';
-import { hideOnScroll } from './hide-on-scroll.js';
-import { mobileMenu } from './mobile-menu.js';
-import { souvenirTiles } from './souvenir-tiles.js';
+// Нижнее меню телефона. Разметка и ссылки лежат в HTML, здесь — счётчик списка, переходы и стекло.
+import { isPhoneLayout, reducedMotion } from '../lib/motion.js';
+import { requestCount } from './header.js';
 
-export function renderBottomNav() {
-  const nav = h('nav', { class: 'bottom-nav', 'aria-label': t('Header.bottom_nav') },
-    h('div', { class: 'bottom-nav__tabs' },
-      tabLink('index.html', 'home', t('Header.tab_home'), currentPage === 'home'),
-      tabButton('grid', t('Header.categories'), souvenirPicker, currentPage === 'catalog'),
-      tabLink('where-to-buy.html', 'pin', t('Header.tab_where'), currentPage === 'where-to-buy'),
-      tabLink('request.html', 'list', t('Site.nav.list'), currentPage === 'request', requestCount()),
-      tabButton('menu', t('Header.menu'), mobileMenu)));
-  document.body.append(nav);
-  hideOnScroll(nav);
+const nav = document.querySelector('.bottom-nav');
+const tabs = [...nav.querySelectorAll('.bottom-nav__tab')];
+const openTab = tabs.find((tab) => tab.ariaCurrent);
+
+export function startBottomNav() {
+  nav.querySelector('[data-icon="list"] .bottom-nav__icon').append(requestCount());
+  nav.addEventListener('click', onClick);
+  // «Назад» возвращает страницу такой, какой её оставили: снова зажигаем её вкладку.
+  addEventListener('pageshow', ({ persisted }) => persisted && light(openTab));
+  whenQuiet(startGlass);
 }
 
-const tabFace = (iconName, label, badge) => [
-  h('span', { class: 'bottom-nav__icon' }, icon(iconName), badge),
-  h('span', { class: 'bottom-nav__label' }, label),
-];
-
-function tabLink(href, iconName, label, active, badge) {
-  const link = h('a', { href, class: 'bottom-nav__tab', 'aria-current': active && 'page' }, tabFace(iconName, label, badge));
-  link.addEventListener('click', (event) => {
-    if (!active) return;
-    event.preventDefault(); // мы уже здесь: возвращаемся наверх
+function onClick(event) {
+  const tab = event.target.closest('.bottom-nav__tab');
+  if (!tab || event.metaKey || event.ctrlKey || event.shiftKey) return;
+  if (tab.ariaCurrent === 'page') { // мы уже здесь: возвращаемся наверх
+    event.preventDefault();
     scrollTo({ top: 0 });
-  });
-  return link;
+  } else {
+    light(tab); // вкладка загорается сразу, не дожидаясь новой страницы
+  }
 }
 
-/** Окно строится при первом нажатии. */
-function tabButton(iconName, label, build, active = false) {
-  let dialog = null;
-  const button = h('button', {
-    type: 'button',
-    class: 'bottom-nav__tab',
-    'aria-haspopup': 'dialog',
-    'aria-current': active && 'true',
-  }, tabFace(iconName, label));
-  button.addEventListener('click', () => {
-    if (!dialog) {
-      dialog = build();
-      document.body.append(dialog);
-    }
-    openDialog(dialog);
-  });
-  return button;
+function light(tab) {
+  for (const other of tabs) other.toggleAttribute('data-active', other === tab);
 }
 
-function souvenirPicker() {
-  const title = t('Header.picker_title');
-  const dialog = h('dialog', { class: 'sheet', 'aria-labelledby': 'picker-title', autofocus: true, tabindex: -1, style: { '--title-em': emValue(lineEm(title)) } });
-  dialog.append(
-    h('button', { type: 'button', class: 'sheet__handle', 'aria-label': t('ARViewer.close'), onclick: () => closeDialog(dialog) }),
-    h('h2', { id: 'picker-title', class: 'headline sheet__title' }, title),
-    h('div', { class: 'dialog__scroll' }, souvenirTiles()),
-  );
-  return prepareDialog(dialog, { swipe: 'down' });
+/** Стекло — украшение: ждём, пока страница загрузится и освободится. */
+function whenQuiet(action) {
+  const wait = () => (window.requestIdleCallback ? requestIdleCallback(action, { timeout: 2000 }) : setTimeout(action, 300));
+  if (document.readyState === 'complete') wait();
+  else addEventListener('load', wait, { once: true });
+}
+
+/** Без WebGL2, с отключённой анимацией или на широком экране остаются обычные ссылки. */
+async function startGlass() {
+  if (!window.WebGL2RenderingContext || reducedMotion()) return;
+  if (!isPhoneLayout()) {
+    matchMedia('(max-width: 1023.98px)').addEventListener('change', startGlass, { once: true });
+    return;
+  }
+  try {
+    const { startNavGlass } = await import('../glass/nav-glass.js');
+    await startNavGlass(nav);
+  } catch (error) {
+    console.warn('Стекло меню:', error);
+  }
 }

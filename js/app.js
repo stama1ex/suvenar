@@ -1,7 +1,7 @@
 // Общее начало каждой страницы: переводы, шапка, нижняя панель, подвал, размеры заголовков.
 import { fitHeadlines, loadHeadlineFont } from './lib/headline.js';
 import { loadTexts, translate } from './lib/i18n.js';
-import { renderBottomNav } from './layout/bottom-nav.js';
+import { startBottomNav } from './layout/bottom-nav.js';
 import { renderFooter } from './layout/footer.js';
 import { renderHeader } from './layout/header.js';
 
@@ -14,7 +14,7 @@ async function start() {
     translate();
     renderHeader(document.querySelector('.site-header'));
     renderFooter(document.querySelector('.site-footer'));
-    renderBottomNav();
+    startBottomNav();
     fitHeadlines();
   } finally {
     document.documentElement.classList.remove('is-translating');

@@ -4,6 +4,8 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { reducedMotion } from '../lib/motion.js';
+import { createSway } from './sway.js';
+import { warmUp } from './warm-up.js';
 
 const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
 const DISTANCE = 5;
@@ -12,10 +14,11 @@ const STILL_AT = 12; // секунда, на которой оживление �
 /**
  * Сувенир, который крутят мышью или пальцем. Возвращает { setRunning, dispose }.
  * from — откуда смотрим сначала, tilt — пределы наклона в долях π, light — яркость света,
- * portraitFit — сколько места по ширине нужно модели в узком окне.
+ * portraitFit — сколько места по ширине нужно модели в узком окне,
+ * onSway — модель покачивается сама, пока её не повернут, и сообщает свой поворот.
  */
 export async function createMagnetViewer(canvas, {
-  model = 'models/m01.glb', scale = 3.2, zoom = false, from = [0, 0, 1], tilt = [0.3, 0.7], portraitFit = 3.9, light = 1,
+  model = 'models/m01.glb', scale = 3.2, zoom = false, from = [0, 0, 1], tilt = [0.3, 0.7], portraitFit = 3.9, light = 1, onSway = null,
 } = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
@@ -70,14 +73,18 @@ export async function createMagnetViewer(canvas, {
   });
   observer.observe(canvas);
 
+  const sway = onSway && !reducedMotion() && createSway(camera, canvas, onSway);
   const clock = new THREE.Timer();
   const draw = (now) => {
     clock.update(now);
-    if (!reducedMotion()) mixer.update(clock.getDelta());
+    const seconds = clock.getDelta();
+    if (!reducedMotion()) mixer.update(seconds);
+    if (sway) sway.step(seconds);
     controls.update();
     renderer.render(scene, camera);
   };
   const setRunning = (running) => renderer.setAnimationLoop(running ? draw : null);
+  await warmUp(renderer, scene, camera);
   setRunning(true);
 
   return {
@@ -85,6 +92,7 @@ export async function createMagnetViewer(canvas, {
     dispose() {
       setRunning(false);
       observer.disconnect();
+      if (sway) sway.dispose();
       controls.dispose();
       studio.dispose();
       gltf.scene.traverse((node) => {

@@ -1,6 +1,7 @@
 // Слои экрана AR: загрузка, поиск, показ, ошибка. Здесь только разметка, поведение — в screen.js.
 import { LANGUAGES } from '../config.js';
 import { h, icon } from '../lib/dom.js';
+import { hapticTap } from '../lib/haptics.js';
 import { t } from '../lib/i18n.js';
 
 const text = (key, values) => t(`ARViewer.${key}`, values);
@@ -67,7 +68,7 @@ export function showLayer(items, actions) {
         toggleLanguages();
       },
     }, name)));
-  const shutter = h('button', { type: 'button', class: 'ar-shutter', 'aria-label': text('capture.photo'), onclick: actions.onPhoto });
+  const shutter = hapticTap(h('button', { type: 'button', class: 'ar-shutter', 'aria-label': text('capture.photo'), onclick: actions.onPhoto }));
 
   function toggleLanguages(open = languages.hidden) {
     languages.hidden = !open;

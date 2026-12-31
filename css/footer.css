@@ -3,7 +3,7 @@
 .site-footer {
   position: relative;
   overflow: clip;
-  padding-bottom: var(--bottom-nav-height);
+  padding-bottom: calc(var(--bottom-nav-clear) + 1rem);
   border-top: 1px solid var(--border);
 }
 
@@ -140,6 +140,10 @@
 }
 
 @media (min-width: 1024px) {
+  .site-footer {
+    padding-bottom: 0;
+  }
+
   .site-footer__brand {
     display: none;
   }

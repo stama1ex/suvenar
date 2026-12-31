@@ -98,6 +98,7 @@
   display: block;
 }
 
+/* Подсказка «потяни»: дуга и курсор, который ведёт вдоль неё магнит. --turn — поворот магнита от −1 до 1. */
 .try__nudge {
   position: absolute;
   top: 50%;
@@ -112,13 +113,14 @@
   opacity: 0;
   translate: -50% -30%;
   scale: 0.92;
-  transition: opacity 400ms ease, scale 600ms var(--ease);
+  transition: opacity 400ms ease, scale 600ms cubic-bezier(0.32, 0.72, 0, 1);
   pointer-events: none;
 }
 
 .try__nudge.is-shown {
   opacity: 1;
   scale: 1;
+  transition-delay: 350ms;
 }
 
 .try__nudge > svg {
@@ -138,7 +140,10 @@
 }
 
 .try__nudge i {
+  position: relative;
   margin-top: -0.4rem;
+  translate: calc(var(--turn, 0) * 30px) calc(var(--turn, 0) * var(--turn, 0) * -6px);
+  filter: drop-shadow(0 2px 4px rgb(0 0 0 / 0.5));
 }
 
 .try__nudge i svg {
@@ -149,22 +154,41 @@
   stroke-width: 1.5;
 }
 
-.try__nudge.is-shown i {
-  animation: try-drag 2.4s ease-in-out 0.6s infinite;
+/* Кружок под курсором: он «нажал» и держит магнит. */
+.try__nudge i::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--primary);
+  border-radius: 50%;
+  opacity: 0;
 }
 
-@keyframes try-drag {
-  32% {
-    translate: 30px -6px;
+.try__nudge.is-shown i::before {
+  animation: try-press 300ms ease 0.6s both;
+}
+
+.try__nudge.is-shown path:first-child:nth-last-child(2) {
+  animation: try-dash 1.2s linear infinite;
+}
+
+@keyframes try-press {
+  from {
+    opacity: 0;
+    scale: 0.4;
   }
 
-  62% {
-    translate: -30px -6px;
+  to {
+    opacity: 1;
   }
+}
 
-  82%,
-  100% {
-    translate: 0 0;
+@keyframes try-dash {
+  to {
+    stroke-dashoffset: -18;
   }
 }
 

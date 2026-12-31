@@ -1,0 +1,215 @@
+/* Нижнее меню телефона и планшета: стеклянная панель, как в iOS 26. Каплю под пальцем ведёт js/glass/nav-glass.js. */
+
+.bottom-nav {
+  --nav-width: min(100vw - 40px, 27rem);
+  --nav-spread: 6px; /* подложка шире своей вкладки с каждой стороны */
+  --nav-glass: rgb(252 251 255 / 0.74);
+  --nav-line: rgb(60 50 100 / 0.14);
+  --nav-edge: rgb(255 255 255 / 0.95);
+  --nav-light: rgb(255 255 255 / 0.4);
+  --nav-bent: rgb(60 50 100 / 0.3); /* рамка панели под каплей, её рисует шейдер */
+  --nav-accent: oklch(0.47 0.18 288);
+  --nav-pill: rgb(48 38 92 / 0.1);
+  position: fixed;
+  z-index: 40;
+  bottom: var(--bottom-nav-gap);
+  left: 50%;
+  width: var(--nav-width);
+  height: 62px;
+  margin-left: calc(var(--nav-width) / -2);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+:is(.dark, .mono) .bottom-nav {
+  --nav-glass: rgb(47 45 61 / 0.78);
+  --nav-line: rgb(255 255 255 / 0.1);
+  --nav-edge: rgb(255 255 255 / 0.32);
+  --nav-light: rgb(255 255 255 / 0.11);
+  --nav-bent: rgb(255 255 255 / 0.42);
+  --nav-accent: var(--primary);
+  --nav-pill: rgb(7 6 15 / 0.52);
+}
+
+.mono .bottom-nav {
+  --nav-glass: rgb(46 46 46 / 0.78);
+  --nav-pill: rgb(0 0 0 / 0.52);
+}
+
+@media (min-width: 1024px) {
+  .bottom-nav {
+    display: none;
+  }
+}
+
+/* Слои снизу вверх: страница под стеклом, её изогнутый край на холсте, дымка. */
+.bottom-nav__glass,
+.bottom-nav__glass::before,
+.bottom-nav__glass::after,
+.bottom-nav__rim,
+.bottom-nav__stage,
+.bottom-nav__light {
+  position: absolute;
+  inset: 0;
+  border-radius: 31px;
+}
+
+.bottom-nav__glass::before {
+  content: '';
+  -webkit-backdrop-filter: blur(0.6px) saturate(1.7);
+  backdrop-filter: blur(0.6px) saturate(1.7);
+}
+
+.bottom-nav__rim {
+  width: 100%;
+  height: 100%;
+  filter: blur(0.24px) saturate(1.7);
+}
+
+.bottom-nav__glass::after {
+  content: '';
+  background: var(--nav-glass);
+  box-shadow:
+    inset 0 0 0 0.5px var(--nav-line),
+    inset 0 1px 0.5px -0.25px var(--nav-edge),
+    inset 0 -1px 0.5px -0.5px var(--nav-edge),
+    0 10px 30px -8px rgb(0 0 0 / 0.35),
+    0 2px 6px rgb(0 0 0 / 0.12);
+}
+
+.bottom-nav__stage {
+  pointer-events: none;
+}
+
+/* Под пальцем панель чуть светлеет. */
+.bottom-nav__light {
+  background: var(--nav-light);
+  opacity: 0;
+}
+
+.bottom-nav__tabs {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  display: flex;
+  padding: 4px calc(4px + var(--nav-spread));
+}
+
+.bottom-nav__tab {
+  position: relative;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 0;
+  border-radius: 27px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+}
+
+/* Подложка открытой вкладки. */
+.bottom-nav__tab::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 calc(var(--nav-spread) * -1);
+  border-radius: 27px;
+  background: var(--nav-pill);
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+
+.bottom-nav:not(.is-awake) .bottom-nav__tab[data-active] {
+  color: var(--nav-accent);
+}
+
+.bottom-nav:not(.is-awake) .bottom-nav__tab[data-active]::before {
+  opacity: 1;
+}
+
+.bottom-nav.has-glass .bottom-nav__tab::before {
+  transition: none; /* капля ложится ровно на подложку, и они меняются местами */
+}
+
+.bottom-nav__tab:focus-visible {
+  outline: none;
+}
+
+.bottom-nav__tab:focus-visible::after {
+  content: '';
+  position: absolute;
+  inset: 0 calc(var(--nav-spread) * -1);
+  border-radius: 27px;
+  box-shadow: inset 0 0 0 2px var(--ring);
+}
+
+.bottom-nav__icon {
+  position: relative;
+  display: block;
+}
+
+.bottom-nav__icon .icon {
+  display: block;
+  width: 22px;
+  height: 22px;
+  stroke-width: 2;
+}
+
+.bottom-nav__icon .count-badge {
+  top: -7px;
+  left: 12px;
+  min-width: 16px;
+  line-height: 16px;
+  box-shadow: none;
+}
+
+.bottom-nav__label {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Капля. Холсты шире панели на 26px с каждой стороны: капля выше её. */
+.bottom-nav__drop,
+.bottom-nav__canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+.bottom-nav__canvas {
+  inset: -26px;
+  width: calc(100% + 52px);
+  max-width: none;
+  height: calc(100% + 52px);
+}
+
+.bottom-nav.is-awake :is(.bottom-nav__drop, .bottom-nav__canvas) {
+  visibility: visible;
+}
+
+.bottom-nav__drop::before,
+.bottom-nav__drop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+/* В покое капля — подложка вкладки, под пальцем — прозрачное стекло с тенью. */
+.bottom-nav__drop::before {
+  background: var(--nav-pill);
+  opacity: calc(1 - var(--wake, 0));
+}
+
+.bottom-nav__drop::after {
+  box-shadow: 0 8px 22px -8px rgb(0 0 0 / 0.35), 0 1px 3px rgb(0 0 0 / 0.16);
+  opacity: var(--wake, 0);
+}

@@ -1,7 +1,10 @@
 // Окна на <dialog>: фокус внутри и Esc берёт на себя браузер. Здесь — плавное закрытие,
 // закрытие нажатием мимо, кнопкой «Назад» и свайпом.
 import { h, icon } from './dom.js';
+import { tick } from './haptics.js';
 import { t } from './i18n.js';
+
+const SWIPE_FAR = 110; // px: дальше отпущенное окно закрывается
 
 // После обновления страницы окно закрыто, а его шаг в истории остался: убираем пометку.
 if (history.state?.dialog) history.replaceState(null, '', location.href);
@@ -35,8 +38,8 @@ window.addEventListener('popstate', ({ state }) => {
   document.querySelectorAll('dialog[open]').forEach(hide);
 });
 
-/** Готовит окно. swipe: 'right' или 'down' — в какую сторону его смахивают. */
-export function prepareDialog(dialog, { swipe } = {}) {
+/** Готовит окно. swipe — его можно смахнуть вниз. */
+export function prepareDialog(dialog, { swipe = false } = {}) {
   dialog.addEventListener('cancel', (event) => {
     event.preventDefault();
     closeDialog(dialog);
@@ -54,7 +57,7 @@ export function prepareDialog(dialog, { swipe } = {}) {
     event.preventDefault();
     followLink(dialog, link.href);
   });
-  if (swipe) addSwipe(dialog, swipe);
+  if (swipe) addSwipe(dialog);
   return dialog;
 }
 
@@ -79,37 +82,37 @@ export function closeButton(dialog) {
   }, icon('close'));
 }
 
-function addSwipe(dialog, direction) {
-  const horizontal = direction === 'right';
+/** Окно тянут пальцем вниз. Дотянули до закрытия — телефон щёлкает. */
+function addSwipe(dialog) {
   let start = null;
 
   dialog.addEventListener('touchstart', ({ touches }) => {
-    const scrolled = !horizontal && dialog.querySelector('.dialog__scroll')?.scrollTop > 0;
+    const scrolled = dialog.querySelector('.dialog__scroll')?.scrollTop > 0;
     const free = touches.length === 1 && !scrolled && !touches[0].target.closest('canvas, input, textarea');
     start = free ? { x: touches[0].clientX, y: touches[0].clientY, time: Date.now(), active: false, travel: 0 } : null;
   }, { passive: true });
 
   dialog.addEventListener('touchmove', ({ touches }) => {
     if (!start) return;
-    const dx = touches[0].clientX - start.x;
-    const dy = touches[0].clientY - start.y;
-    const [along, across] = horizontal ? [dx, dy] : [dy, dx];
+    const across = touches[0].clientX - start.x;
+    const down = touches[0].clientY - start.y;
     if (!start.active) {
-      if (Math.abs(across) > 8 || along < -8) start = null; // это прокрутка, а не закрытие
-      else if (along > 8) start.active = true;
+      if (Math.abs(across) > 8 || down < -8) start = null; // это прокрутка, а не закрытие
+      else if (down > 8) start.active = true;
       return;
     }
-    start.travel = Math.max(0, along);
+    if (down > SWIPE_FAR && start.travel <= SWIPE_FAR) tick();
+    start.travel = Math.max(0, down);
     dialog.style.transition = 'none';
-    dialog.style.translate = horizontal ? `${start.travel}px 0` : `0 ${start.travel}px`;
+    dialog.style.translate = `0 ${start.travel}px`;
   }, { passive: true });
 
   dialog.addEventListener('touchend', () => {
     if (!start?.active) return;
-    const size = horizontal ? dialog.offsetWidth : dialog.offsetHeight;
-    const quick = start.travel > 24 && start.travel / (Date.now() - start.time) > 0.35;
+    const { travel, time } = start;
+    const quick = travel > 30 && travel / (Date.now() - time) > 0.5;
     dialog.style.removeProperty('transition');
-    if (start.travel > size / 3 || quick) closeDialog(dialog);
+    if (travel > SWIPE_FAR || quick) closeDialog(dialog);
     else dialog.style.removeProperty('translate');
     start = null;
   });

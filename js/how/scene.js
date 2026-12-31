@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { shownTheme } from '../lib/theme.js';
 import { freeCanvas } from '../lib/webgl.js';
 import { addStudioLight, disposeScene, loadModels, materialsOf } from '../three/models.js';
+import { warmUp } from '../three/warm-up.js';
 import { createLivingPrint } from './living-print.js';
 import { CODE, createOverlay } from './overlay.js';
 import { FIELD, magnetPose, neighbourPose, placeCamera, viewAt } from './poses.js';
@@ -47,7 +48,7 @@ export async function createScene(stage, view, paint) {
   const sparks = createSparks();
   const overlay = createOverlay(stage);
   scene.add(magnet, trio, sparks.points);
-  await renderer.compileAsync(scene, camera); // шейдеры готовы заранее, первый кадр без рывка
+  await warmUp(renderer, scene, camera);
 
   let s = null; // где сцена сейчас: она плавно догоняет прокрутку view.s
   let last = 0;

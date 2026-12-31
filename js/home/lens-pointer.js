@@ -1,4 +1,6 @@
 // Как линзой управляют: мышь ведёт её за собой, палец тянет, нажатие на сувенир подзывает.
+import { hapticRail } from '../lib/haptic-rail.js';
+import { tick } from '../lib/haptics.js';
 import { clamp } from '../lib/motion.js';
 import { BEZEL, TALL } from './lens-view.js';
 import { spotAt } from './lens-math.js';
@@ -12,6 +14,7 @@ export function controlLens(lens, stage) {
   let pause = 0;
   // Палец на телефоне: from — где встал, at — где был последний раз, dx и dy — от него до середины телефона.
   let grip = null;
+  let felt = null; // сувенир под телефоном: сменился — щелчок
 
   const place = ({ clientX, clientY }) => {
     const box = stage.getBoundingClientRect();
@@ -45,11 +48,15 @@ export function controlLens(lens, stage) {
       if (moved(event, grip.from) < SLACK) return;
       const [centreX, centreY] = lens.centre();
       Object.assign(grip, { from: null, dx: centreX - x, dy: centreY - y });
+      felt = lens.found;
       if (!dragged) lens.body.setPointerCapture(event.pointerId);
       dragged = true;
     }
     const top = y + grip.dy;
     lens.follow(x + grip.dx, top, true);
+    const { under } = lens.goal;
+    if (under !== null && under !== felt) tick();
+    felt = under;
     // Дальше края сцены палец листает страницу, иначе на телефоне в ней можно застрять.
     const beyond = Math.min(top, 0) + Math.max(top - lens.size.height, 0);
     if (beyond) scrollBy({ top: -beyond, behavior: 'instant' });
@@ -98,6 +105,7 @@ export function controlLens(lens, stage) {
     if (pointer === 'mouse' || index < 0 || index === lens.goal.index) return;
     event.preventDefault(); // палец подозвал линзу, страницу откроет второе нажатие
     lens.clips.retry();
+    tick();
     lens.travel(index);
     lens.hold(false);
   });
@@ -110,6 +118,8 @@ export function controlLens(lens, stage) {
     lens.hold(true);
   });
   stage.addEventListener('focusout', release);
+
+  hapticRail(lens.body, { onTap: () => lens.link.click() });
 }
 
 /** Остановились между сувенирами — на ближайший. */

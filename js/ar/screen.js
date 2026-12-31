@@ -2,6 +2,7 @@
 // Камера и просмотр без камеры сообщают о себе одинаковыми событиями, поэтому экран у них общий.
 // Их файлы и three.js загружаются только по нажатию.
 import { h } from '../lib/dom.js';
+import { tick } from '../lib/haptics.js';
 import { t } from '../lib/i18n.js';
 import { freeCanvas } from '../lib/webgl.js';
 import { keepAwake } from './awake.js';
@@ -34,6 +35,7 @@ export function createScreen(items) {
   let again = openCamera; // что повторить по кнопке «Ещё раз»
   let message = '';
   let wantsPhoto = false;
+  const seen = new Set(); // какие сувениры камера уже находила
   let timers = [];
 
   /** Останавливает прошлый показ, готовит чистый холст и запускает новый. */
@@ -100,6 +102,7 @@ export function createScreen(items) {
       refresh();
       setState('shown');
       if (element.dataset.mode === 'preview') hintRotation();
+      else feel(detail);
     }
     if (name === 'rendered' && wantsPhoto) {
       wantsPhoto = false; // холст можно прочитать только сразу после отрисовки
@@ -111,6 +114,13 @@ export function createScreen(items) {
       failure.show(detail, isCamera && detail !== 'webgl');
       setState('error');
     }
+  }
+
+  /** Ожил — щелчок, но раз на сувенир: рука дрогнет, и камера находит его снова и снова. */
+  function feel(item) {
+    if (seen.has(item.id)) return;
+    seen.add(item.id);
+    tick();
   }
 
   function search() {

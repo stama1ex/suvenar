@@ -3,7 +3,7 @@ import { h } from '../lib/dom.js';
 import { reducedMotion } from '../lib/motion.js';
 import { savesData } from '../lib/network.js';
 import { addSources, firstFrame, playQuietly } from '../lib/video.js';
-import { prismAllowed } from '../prism/canvas.js';
+import { whenPrismAllowed } from '../prism/canvas.js';
 
 const LOOP_FROM = 2.2; // секунда ролика, с которой повторяется петля: сувенир уже ожил
 const WAVE_FROM = 1.36; // до неё в ролике своё кольцо от QR-кода, с волной оно лишнее
@@ -17,15 +17,17 @@ export class LensClips {
   }
 
   /** Волна нужна, только когда витрину увидели: её код и шейдер ждут до этого. */
-  async loadWave() {
-    if (this.waveAsked || !prismAllowed()) return;
+  loadWave() {
+    if (this.waveAsked) return;
     this.waveAsked = true;
-    try {
-      const { openWave } = await import('../prism/wave.js');
-      this.wave = await openWave(this.element, () => { this.wave = null; });
-    } catch (error) {
-      console.warn(error); // останется кольцо из самого ролика
-    }
+    whenPrismAllowed(async () => {
+      try {
+        const { openWave } = await import('../prism/wave.js');
+        this.wave = await openWave(this.element, () => { this.wave = null; });
+      } catch (error) {
+        console.warn(error); // останется кольцо из самого ролика
+      }
+    });
   }
 
   open(items) {

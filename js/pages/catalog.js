@@ -18,7 +18,7 @@ const address = new URLSearchParams(location.search);
 const section = SECTIONS.find(({ type }) => type === address.get('type')) ?? SECTIONS[0];
 const state = { group: address.get('group'), query: address.get('q') ?? '' };
 const results = document.querySelector('.catalog-results');
-document.body.dataset.section = section.type; // меню подсветит раздел
+document.body.dataset.section = section.type; // по нему css/catalog-extra.css меняет вид раздела
 
 await ready;
 renderHead();

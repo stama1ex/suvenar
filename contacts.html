@@ -25,6 +25,7 @@
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/bottom-nav.css">
   <link rel="stylesheet" href="css/menus.css">
   <link rel="stylesheet" href="css/souvenir-tiles.css">
   <link rel="stylesheet" href="css/channel.css">
@@ -114,6 +115,34 @@
       <p>Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.</p>
     </div>
   </footer>
+
+  <!-- Нижнее меню телефона и планшета: обычные ссылки. Стекло и каплю добавляет js/layout/bottom-nav.js. -->
+  <nav class="bottom-nav" aria-label="Secțiunile site-ului" data-i18n-attr="aria-label:Header.bottom_nav">
+    <div class="bottom-nav__glass"></div>
+    <div class="bottom-nav__stage" aria-hidden="true"></div>
+    <div class="bottom-nav__tabs">
+      <a href="index.html" class="bottom-nav__tab" data-icon="home" draggable="false">
+        <span class="bottom-nav__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#home"></use></svg></span>
+        <span class="bottom-nav__label" data-i18n="Header.tab_home">Acasă</span>
+      </a>
+      <a href="souvenirs.html" class="bottom-nav__tab" data-icon="grid" draggable="false">
+        <span class="bottom-nav__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#grid"></use></svg></span>
+        <span class="bottom-nav__label" data-i18n="Header.categories">Suveniruri</span>
+      </a>
+      <a href="where-to-buy.html" class="bottom-nav__tab" data-icon="pin" draggable="false">
+        <span class="bottom-nav__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#pin"></use></svg></span>
+        <span class="bottom-nav__label" data-i18n="Header.tab_where">Magazine</span>
+      </a>
+      <a href="request.html" class="bottom-nav__tab" data-icon="list" draggable="false">
+        <span class="bottom-nav__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#list"></use></svg></span>
+        <span class="bottom-nav__label" data-i18n="Site.nav.list">Listă</span>
+      </a>
+      <a href="menu.html" class="bottom-nav__tab" aria-current="true" data-active data-icon="menu" draggable="false">
+        <span class="bottom-nav__icon"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#menu"></use></svg></span>
+        <span class="bottom-nav__label" data-i18n="Header.menu">Meniu</span>
+      </a>
+    </div>
+  </nav>
 
   <script type="module" src="js/app.js"></script>
   <script type="module" src="js/pages/contacts.js"></script>

@@ -27,7 +27,7 @@ browserul primește exact fișierele din acest folder. Nu există server propriu
 |---|---|
 | `*.html` | câte un fișier pentru fiecare pagină |
 | `css/` | stilurile; culorile și dimensiunile comune sunt în `tokens.css` |
-| `js/` | codul: `pages/` pentru fiecare pagină, `layout/` antet și subsol, `lib/` funcții comune, `catalog/`, `home/`, `how/`, `shops/`, `request/`, `three/`, `ar/` |
+| `js/` | codul: `pages/` pentru fiecare pagină, `layout/` antet și subsol, `lib/` funcții comune, `catalog/`, `home/`, `how/`, `shops/`, `request/`, `three/`, `prism/`, `glass/`, `ar/` |
 | `data/` | produsele, magazinele, scenele și suvenirurile AR, în format JSON |
 | `i18n/` | textele interfeței în cele trei limbi |
 | `img/`, `video/`, `fonts/` | imagini WebP, filme scurte, două fonturi |

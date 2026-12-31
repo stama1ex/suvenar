@@ -1,6 +1,7 @@
 // Форма заявки. Одна и та же на страницах «Мой список» и «Партнёрство».
 import { CONTACTS } from '../config.js';
 import { h, icon, outerLink } from '../lib/dom.js';
+import { doneTick } from '../lib/haptics.js';
 import { lang, t } from '../lib/i18n.js';
 import { requestLetter, sendRequest } from './send.js';
 
@@ -103,4 +104,5 @@ export function showSent(main, text) {
           h('a', { class: 'button button--ghost', href: 'catalog.html' }, t('Site.lost_catalog')))))));
   scrollTo({ top: 0, behavior: 'instant' });
   title.focus();
+  doneTick();
 }

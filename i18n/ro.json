@@ -96,13 +96,13 @@
     "categories": "Suveniruri",
     "contacts": "Contacte",
     "contact_call": "Sunați-ne",
-    "contact_telegram": "Scrieți-ne pe Telegram",
-    "contact_email": "Scrieți-ne pe e-mail",
     "language": "Limbă",
     "partners": "Parteneri",
     "where_to_buy": "Unde cumpărați",
     "models_count": "{count, plural, one {# model} few {# modele} other {# de modele}}",
     "menu_how": "Cum funcționează",
+    "menu_email": "E-mail",
+    "menu_theme": "Temă",
     "tab_home": "Acasă",
     "tab_where": "Magazine",
     "bottom_nav": "Secțiunile site-ului",
@@ -358,6 +358,11 @@
         "description": "Suvenir din Moldova cu realitate augmentată: fotografie, colecție și magazinele în care îl găsiți.",
         "keywords": "suvenir Moldova, magnet cu realitate augmentată, cadou din Moldova, Suvenar"
       },
+      "souvenirs": {
+        "title": "Suveniruri | Suvenar",
+        "description": "Ce suveniruri vă interesează? Alegeți tipul — vă arătăm toate modelele.",
+        "keywords": "suveniruri Moldova, magneți, farfurii, cărți poștale, brelocuri, statuete"
+      },
       "shops": {
         "title": "Unde cumpărați suvenirurile | Suvenar",
         "description": "Harta magazinelor din Moldova unde găsiți suvenirurile Suvenar: Chișinău, Bălți, Comrat, Soroca și alte localități.",
@@ -382,6 +387,11 @@
         "title": "Lista mea de suveniruri | Suvenar",
         "description": "Suvenirurile alese și cererea către Suvenar: un manager vă contactează și vă spune prețul.",
         "keywords": "cerere suveniruri, comandă magneți Moldova, listă de suveniruri, Suvenar"
+      },
+      "menu": {
+        "title": "Meniu | Suvenar",
+        "description": "Paginile site-ului, contactele, limba și tema.",
+        "keywords": "Suvenar, meniu, contacte"
       },
       "ar": {
         "title": "Însuflețiți suvenirul | Suvenar",

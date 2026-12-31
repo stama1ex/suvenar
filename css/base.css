@@ -26,6 +26,15 @@ html.is-translating body {
   visibility: hidden;
 }
 
+/* Нижнее меню при переходе не пропадает: ждут только подписи на другом языке. */
+html.is-translating .bottom-nav {
+  visibility: visible;
+}
+
+html.is-translating:not([lang='ro']) .bottom-nav__label {
+  visibility: hidden;
+}
+
 body {
   font-family: var(--font-text);
   line-height: 1.5;

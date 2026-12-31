@@ -9,7 +9,7 @@ import { savesData } from '../lib/network.js';
 const MAX_POINTS = 2.2e6; // на огромном экране размытому краю лишняя резкость ни к чему
 
 /** Один треугольник, который накрывает весь холст. */
-const WHOLE_CANVAS = `#version 300 es
+export const WHOLE_CANVAS = `#version 300 es
 void main() {
   gl_Position = vec4(gl_VertexID == 1 ? 3.0 : -1.0, gl_VertexID == 2 ? 3.0 : -1.0, 0.0, 1.0);
 }`;
@@ -44,7 +44,25 @@ vec3 glint(vec3 color, float power) {
 }
 `;
 
-export const prismAllowed = () => Boolean(window.WebGL2RenderingContext) && !reducedMotion() && !savesData();
+const prismAllowed = () => Boolean(window.WebGL2RenderingContext) && !reducedMotion() && !savesData();
+
+/**
+ * Зовёт callback, когда призму можно включать. Первые секунды браузер иногда считает сеть слабой,
+ * поэтому при отказе ждём его новой оценки. Включённую призму обратно не выключаем.
+ */
+export function whenPrismAllowed(callback) {
+  if (prismAllowed()) {
+    callback();
+    return;
+  }
+  const { connection } = navigator;
+  const check = () => {
+    if (!prismAllowed()) return;
+    connection.removeEventListener('change', check);
+    callback();
+  };
+  connection?.addEventListener?.('change', check);
+}
 
 /** Уступает место странице: долгая работа с видеокартой идёт кусочками. */
 export const breathe = (ms = 0) => new Promise((resolve) => { setTimeout(resolve, ms); });
@@ -100,8 +118,8 @@ export class PrismCanvas {
 
   readTheme() {
     const style = getComputedStyle(this.canvas);
-    const paper = toRgb(style.getPropertyValue('--background'));
-    const ink = toRgb(style.getPropertyValue('--primary'));
+    const paper = colorOf(style.getPropertyValue('--background')).slice(0, 3);
+    const ink = colorOf(style.getPropertyValue('--primary')).slice(0, 3);
     this.set({ paper, ink, night: paper[0] + paper[1] + paper[2] < 1.5 ? 1 : 0 });
   }
 
@@ -140,12 +158,12 @@ export class PrismCanvas {
   }
 }
 
-/** Цвет из CSS в числа от 0 до 1. Любую запись, и oklch тоже, понимает сам холст. */
-function toRgb(color) {
+/** Цвет из CSS в четыре числа от 0 до 1. Любую запись, и oklch тоже, понимает сам холст. */
+export function colorOf(color) {
   const context = h('canvas', { width: 1, height: 1 }).getContext('2d', { willReadFrequently: true });
   context.fillStyle = color;
   context.fillRect(0, 0, 1, 1);
-  return [...context.getImageData(0, 0, 1, 1).data.slice(0, 3)].map((value) => value / 255);
+  return [...context.getImageData(0, 0, 1, 1).data].map((value) => value / 255);
 }
 
 /** Пачка картинок одной текстурой: номер картинки — третья координата. */

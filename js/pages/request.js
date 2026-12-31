@@ -1,17 +1,17 @@
-// «Мой список»: выбранные сувениры и форма заявки.
+// «Корзина»: выбранные сувениры и форма заявки.
 import { ready } from '../app.js';
 import { loadProducts } from '../lib/data.js';
 import { h, icon } from '../lib/dom.js';
 import { fitHeadlines } from '../lib/headline.js';
 import { pick, t } from '../lib/i18n.js';
 import { clearItems, getItems, keepKnown, setQuantity, watchItems } from '../lib/store.js';
-import { quantityField } from '../catalog/add-to-list.js';
+import { quantityField } from '../catalog/add-to-cart.js';
 import { productLink } from '../catalog/product-cell.js';
 import { prepareForm, showSent } from '../request/form.js';
 
 const main = document.querySelector('main');
 const list = document.querySelector('.request-list');
-const rows = new Map(); // артикул → строка списка
+const rows = new Map(); // артикул → строка корзины
 let products = new Map();
 let sent = false;
 
@@ -21,7 +21,7 @@ prepareForm(document.querySelector('.form'), {
   getItems,
   onSent() {
     sent = true;
-    clearItems(); // список очищается только после ответа базы
+    clearItems(); // корзина очищается только после ответа базы
     showSent(main, t('Site.request.sent'));
     fitHeadlines(main);
   },
@@ -34,7 +34,7 @@ async function start() {
     products = new Map(items.map((item) => [item.number, item]));
     keepKnown(items);
   } catch (error) {
-    console.error(error); // без каталога список показываем артикулами
+    console.error(error); // без каталога корзину показываем артикулами
   }
   watchItems(render);
 }

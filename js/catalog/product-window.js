@@ -4,7 +4,7 @@ import { h } from '../lib/dom.js';
 import { tick } from '../lib/haptics.js';
 import { pick, t } from '../lib/i18n.js';
 import { reducedMotion } from '../lib/motion.js';
-import { addToList } from './add-to-list.js';
+import { addToCart } from './add-to-cart.js';
 import { flipPicture } from './flip.js';
 import { largePhoto, productLink } from './product-cell.js';
 
@@ -45,7 +45,7 @@ function windowContent(product, groupName) {
     h('div', { class: 'product-window__art' }, picture),
     h('div', { class: 'product-window__body' },
       thumbs,
-      h('div', { class: 'product-window__block' }, addToList(product)),
+      h('div', { class: 'product-window__block' }, addToCart(product)),
       h('div', { class: 'product-window__block' },
         h('h3', {}, t('Catalog.buy_title')),
         h('p', { class: 'muted product-window__hint' }, t('Catalog.buy_text')),

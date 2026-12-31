@@ -7,7 +7,7 @@ import { fitHeadlines } from '../lib/headline.js';
 import { pick, t } from '../lib/i18n.js';
 import { setPageInfo } from '../lib/page-info.js';
 import { watchItems } from '../lib/store.js';
-import { addToList } from '../catalog/add-to-list.js';
+import { addToCart } from '../catalog/add-to-cart.js';
 import { createRibbon } from '../catalog/ribbon.js';
 import { followPointer, largePhoto, productCell, showQuantities } from '../catalog/product-cell.js';
 
@@ -78,7 +78,7 @@ function hero(product, kind, collection) {
         h('span', { class: 'visually-hidden' }, `${product.number} `), pick(product.name)),
       h('p', { class: 'product-hero__kind muted' }, `${kind}, ${t('ProductPage.collection', { name: collection })}`),
       alive && h('p', { class: 'product-hero__alive' }, t('ProductPage.alive')),
-      addToList(product),
+      addToCart(product),
       h('div', { class: 'button-row' },
         h('a', { class: 'button button--ghost', href: 'where-to-buy.html' }, t('ProductPage.buy_cta')),
         h('a', { class: 'button button--ghost', href: `${catalogLink(product.section)}&item=${encodeURIComponent(product.number)}` },

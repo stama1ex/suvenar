@@ -10,7 +10,7 @@ Adresa site-ului: https://tja.suvenar.com
 ## Ce poate face vizitatorul
 
 - caută un suvenir în catalog (145 de modele, 5 categorii), cu sau fără diacritice;
-- adună suvenirurile într-o listă și trimite o cerere, fără cont și fără parolă;
+- adună suvenirurile în coș și trimite o cerere, fără cont și fără parolă;
 - găsește magazinul cel mai apropiat (79 de puncte de vânzare în 26 de localități);
 - rotește un magnet în 3D și vede cum funcționează realitatea augmentată;
 - îndreaptă camera spre unul dintre cele zece suveniruri din set și îl vede prinzând viață;
@@ -88,5 +88,5 @@ panoul Supabase și, dacă este oprit, reporniți-l.
 
 ## Confidențialitate
 
-Site-ul nu folosește cookie-uri, publicitate sau contoare de vizite. Limba, tema și lista de suveniruri rămân în
+Site-ul nu folosește cookie-uri, publicitate sau contoare de vizite. Limba, tema și coșul de suveniruri rămân în
 browserul vizitatorului. Imaginea camerei și poziția sunt prelucrate pe dispozitiv și nu sunt trimise.

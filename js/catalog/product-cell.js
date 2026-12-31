@@ -57,7 +57,7 @@ const bothSides = ({ image, back }) => h('div', { class: 'product-sides' },
   photo(back, 'product-sides__back'),
   photo(image, 'product-sides__front'));
 
-/** Показывает на клетках, сколько штук уже в списке. */
+/** Показывает на клетках, сколько штук уже в корзине. */
 export function showQuantities(grid) {
   for (const cell of grid.querySelectorAll('.product-cell')) {
     const quantity = quantityOf(cell.dataset.number);

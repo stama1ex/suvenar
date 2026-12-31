@@ -104,7 +104,7 @@ main:empty {
   text-wrap: pretty;
 }
 
-.product-hero .add-to-list {
+.product-hero .add-to-cart {
   width: min(100%, 30rem);
 }
 

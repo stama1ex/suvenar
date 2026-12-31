@@ -1,4 +1,4 @@
-/* Количество и кнопка «Добавить в список»: окно товара, страница товара, список. */
+/* Количество и кнопка «Добавить в корзину»: окно товара, страница товара, корзина. */
 
 .quantity {
   display: inline-flex;
@@ -32,19 +32,19 @@
   display: none;
 }
 
-.add-to-list {
+.add-to-cart {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
 }
 
-.add-to-list__button {
+.add-to-cart__button {
   flex: 1;
   padding-inline: 0.75rem;
   white-space: nowrap;
 }
 
-.add-to-list__status {
+.add-to-cart__status {
   display: flex;
   align-items: center;
   gap: 0.5rem;
@@ -53,16 +53,16 @@
   font-weight: 600;
 }
 
-.add-to-list__status:empty {
+.add-to-cart__status:empty {
   display: none;
 }
 
-.add-to-list__status .icon {
+.add-to-cart__status .icon {
   width: 1rem;
   height: 1rem;
   color: var(--primary);
 }
 
-.add-to-list__status .text-link {
+.add-to-cart__status .text-link {
   margin-left: auto;
 }

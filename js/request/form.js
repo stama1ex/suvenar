@@ -1,4 +1,4 @@
-// Форма заявки. Одна и та же на страницах «Мой список» и «Партнёрство».
+// Форма заявки. Одна и та же на страницах «Корзина» и «Партнёрство».
 import { CONTACTS } from '../config.js';
 import { h, icon, outerLink } from '../lib/dom.js';
 import { doneTick } from '../lib/haptics.js';

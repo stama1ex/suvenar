@@ -42,7 +42,7 @@ export function renderHeader(header) {
           class: 'bar-button',
           title: t('Site.nav.request'),
           'aria-current': currentPage === 'request' && 'page',
-        }, icon('list'), h('span', { class: 'bar-button__label' }, t('Site.nav.request')), requestCount()),
+        }, icon('cart'), h('span', { class: 'bar-button__label' }, t('Site.nav.request')), requestCount()),
         themeMenu(),
         languageMenu())),
     panel,

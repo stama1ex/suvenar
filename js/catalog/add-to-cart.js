@@ -32,12 +32,12 @@ export function quantityField(value, onChange) {
     step('plus', 'Catalog.qty_increase', 1));
 }
 
-/** Количество, кнопка «Добавить в список» и строка о том, сколько уже добавлено. */
-export function addToList(product) {
+/** Количество, кнопка «Добавить в корзину» и строка о том, сколько уже добавлено. */
+export function addToCart(product) {
   let quantity = 1;
   const label = h('span');
-  const button = hapticTap(h('button', { type: 'button', class: 'button add-to-list__button' }, label));
-  const status = h('p', { class: 'add-to-list__status', role: 'status' });
+  const button = hapticTap(h('button', { type: 'button', class: 'button add-to-cart__button' }, label));
+  const status = h('p', { class: 'add-to-cart__status', role: 'status' });
 
   const update = () => {
     const listed = quantityOf(product.number);
@@ -54,7 +54,7 @@ export function addToList(product) {
     update();
   });
   update();
-  return h('div', { class: 'add-to-list' },
+  return h('div', { class: 'add-to-cart' },
     quantityField(quantity, (value) => { quantity = value; }),
     button,
     status);

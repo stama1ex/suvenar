@@ -7,7 +7,7 @@ const tabs = [...nav.querySelectorAll('.bottom-nav__tab')];
 const openTab = tabs.find((tab) => tab.ariaCurrent);
 
 export function startBottomNav() {
-  nav.querySelector('[data-icon="list"] .bottom-nav__icon').append(requestCount());
+  nav.querySelector('[data-icon="cart"] .bottom-nav__icon').append(requestCount());
   nav.addEventListener('click', onClick);
   // «Назад» возвращает страницу такой, какой её оставили: снова зажигаем её вкладку.
   addEventListener('pageshow', ({ persisted }) => persisted && light(openTab));

@@ -393,8 +393,7 @@
     "soon": "coming soon",
     "nav": {
       "about": "About us",
-      "list": "List",
-      "request": "My list",
+      "request": "Cart",
       "project": "About the project"
     },
     "disclaimer": "This website was created for the “Tekwill Junior Ambassadors” competition organised by the “Tekwill in Every School” project and does not necessarily reflect the project’s opinion.",
@@ -445,9 +444,9 @@
         "keywords": "partnership, wholesale souvenirs, souvenir shop, Suvenar, Moldova"
       },
       "request": {
-        "title": "My souvenir list | Suvenar",
+        "title": "Souvenir cart | Suvenar",
         "description": "The souvenirs you picked and a request to Suvenar: a manager will contact you with the price.",
-        "keywords": "souvenir request, order Moldova magnets, souvenir list, Suvenar"
+        "keywords": "souvenir request, order Moldova magnets, souvenir cart, Suvenar"
       },
       "menu": {
         "title": "Menu | Suvenar",
@@ -494,10 +493,10 @@
       "retry": "Try again"
     },
     "product": {
-      "add": "Add to list",
+      "add": "Add to cart",
       "add_more": "Add more",
-      "in_list": "In your list: {qty}",
-      "open_list": "Open the list",
+      "in_list": "In your cart: {qty}",
+      "open_list": "Open the cart",
       "partner_text": "Send a request and we will discuss the range and wholesale prices.",
       "error_title": "The souvenir did not load",
       "missing_title": "Souvenir not found",
@@ -505,8 +504,8 @@
     },
     "benefits": {
       "prices": "We discuss them with you in person after your request.",
-      "list_title": "A list from the catalogue",
-      "list": "Pick souvenirs in the catalogue and send them in one request. No sign-up."
+      "list_title": "A cart without sign-up",
+      "list": "Pick souvenirs in the catalogue and send them in one request."
     },
     "form": {
       "name": "Name",
@@ -524,10 +523,10 @@
       "subject_partner": "Partnership request"
     },
     "request": {
-      "intro": "Set the quantities and send a request. A manager will contact you with the cost.",
-      "empty": "Your list is empty. Open the catalogue and add the souvenirs you like.",
+      "intro": "Set the quantities and send a request. We will confirm the price and delivery when we contact you.",
+      "empty": "Your cart is empty. Open the catalogue and add the souvenirs you like.",
       "pieces": "{count, plural, one {# piece} other {# pieces}}",
-      "remove": "Remove from the list",
+      "remove": "Remove from the cart",
       "more": "Add more souvenirs",
       "form_title": "How to reach you",
       "price_note": "There are no prices on the site: the cost depends on the quantity and a manager will tell you.",
@@ -592,7 +591,7 @@
       "shops_link": "Find a store",
       "models_title": "Plenty to choose from, hard to dictate an order",
       "models_problem": "Reading out item numbers and quantities over the phone takes time and invites mistakes.",
-      "models_answer": "Souvenirs go into a list, and the list becomes one request. No account, no password.",
+      "models_answer": "Souvenirs go into a cart, and the cart becomes one request. No account, no password.",
       "languages_count": "languages",
       "languages_title": "Buyers speak different languages",
       "languages_problem": "Both locals and visitors buy souvenirs from Moldova.",
@@ -606,14 +605,14 @@
       "gain_3": "A new souvenir is one entry in the data file and a photo. The code stays the same.",
       "gain_4_title": "A showcase for stores",
       "gain_4": "A store sees the whole catalogue and can send a partnership request on its own.",
-      "gain_note": "The company already has suvenar.com, where partners sign in and see their prices. This site is separate and made for the everyday buyer: the list and the request work without signing in, and live souvenirs can be seen before buying.",
+      "gain_note": "The company already has suvenar.com, where partners sign in and see their prices. This site is separate and made for the everyday buyer: the cart and the request work without signing in, and live souvenirs can be seen before buying.",
       "built_title": "How it is built",
       "built_1_title": "Pages",
       "built_1": "HTML, CSS and JavaScript, no framework. The browser gets exactly the files from the project folder.",
       "built_2_title": "3D and augmented reality",
       "built_2": "Three.js draws the models, 8th Wall recognises the souvenir in the frame. The contest organisers approved both libraries.",
       "built_3_title": "Visitor data",
-      "built_3": "The camera image and your location are processed on the phone. The list is kept in the browser. The request goes to a Supabase database, and visitors cannot read other people’s requests.",
+      "built_3": "The camera image and your location are processed on the phone. The cart is kept in the browser. The request goes to a Supabase database, and visitors cannot read other people’s requests.",
       "built_4_title": "For any phone",
       "built_4": "3D scenes load only when they are needed. On a slow network pictures stay in their place."
     },
@@ -626,10 +625,10 @@
       "who_title": "Who is responsible",
       "who_1": "This site was made for the “Tekwill Junior Ambassadors” competition. Requests sent through it are received by S.R.L. Starion Digital (Republic of Moldova), the owner of the Suvenar brand.",
       "browser_title": "What stays in your browser",
-      "browser_1": "The language, the theme and your list of souvenirs are kept in your browser’s storage (localStorage). We do not see them until you send a request.",
+      "browser_1": "The language, the theme and your souvenir cart are kept in your browser’s storage (localStorage). We do not see them until you send a request.",
       "browser_2": "The site uses no cookies, no advertising and no visit counters. You can delete everything in your browser settings.",
       "request_title": "Your request",
-      "request_1": "In the form you give your name and phone number and, if you wish, your email, address and a comment. The list of souvenirs and the page language are sent with them.",
+      "request_1": "In the form you give your name and phone number and, if you wish, your email, address and a comment. The souvenirs in your cart and the page language are sent with them.",
       "request_2": "The data goes to our database at the Supabase service and is used only to answer you. The legal basis is your consent in the form. Visitors cannot read other people’s requests.",
       "request_3": "We keep the request while we are in contact about it and delete it when you ask us to.",
       "camera_title": "Camera and location",

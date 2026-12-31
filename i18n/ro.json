@@ -393,8 +393,7 @@
     "soon": "în curând",
     "nav": {
       "about": "Despre noi",
-      "list": "Listă",
-      "request": "Lista mea",
+      "request": "Coș",
       "project": "Despre proiect"
     },
     "disclaimer": "Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.",
@@ -445,9 +444,9 @@
         "keywords": "parteneriat, suveniruri en-gros, magazin de suveniruri, Suvenar, Moldova"
       },
       "request": {
-        "title": "Lista mea de suveniruri | Suvenar",
+        "title": "Coșul de suveniruri | Suvenar",
         "description": "Suvenirurile alese și cererea către Suvenar: un manager vă contactează și vă spune prețul.",
-        "keywords": "cerere suveniruri, comandă magneți Moldova, listă de suveniruri, Suvenar"
+        "keywords": "cerere suveniruri, comandă magneți Moldova, coș de suveniruri, Suvenar"
       },
       "menu": {
         "title": "Meniu | Suvenar",
@@ -494,10 +493,10 @@
       "retry": "Încercați din nou"
     },
     "product": {
-      "add": "Adăugați în listă",
+      "add": "Adăugați în coș",
       "add_more": "Mai adăugați",
-      "in_list": "În listă: {qty}",
-      "open_list": "Deschideți lista",
+      "in_list": "În coș: {qty}",
+      "open_list": "Deschideți coșul",
       "partner_text": "Trimiteți o cerere și discutăm sortimentul și prețurile en-gros.",
       "error_title": "Suvenirul nu s-a încărcat",
       "missing_title": "Nu am găsit suvenirul",
@@ -505,8 +504,8 @@
     },
     "benefits": {
       "prices": "Le discutăm personal după cererea dumneavoastră.",
-      "list_title": "Lista din catalog",
-      "list": "Alegeți suvenirurile în catalog și trimiteți-le cu o singură cerere. Fără înregistrare."
+      "list_title": "Coș fără înregistrare",
+      "list": "Alegeți suvenirurile în catalog și trimiteți-le cu o singură cerere."
     },
     "form": {
       "name": "Nume",
@@ -524,10 +523,10 @@
       "subject_partner": "Cerere de parteneriat"
     },
     "request": {
-      "intro": "Alegeți cantitatea și trimiteți cererea. Managerul vă contactează și vă spune costul.",
-      "empty": "Lista e goală. Deschideți catalogul și adăugați suvenirurile care vă plac.",
+      "intro": "Alegeți cantitatea și trimiteți cererea. Prețul și livrarea le stabilim când vă contactăm.",
+      "empty": "Coșul e gol. Deschideți catalogul și adăugați suvenirurile care vă plac.",
       "pieces": "{count, plural, one {# bucată} few {# bucăți} other {# de bucăți}}",
-      "remove": "Eliminați din listă",
+      "remove": "Eliminați din coș",
       "more": "Adăugați alte suveniruri",
       "form_title": "Cum vă contactăm",
       "price_note": "Pe site nu sunt prețuri: costul depinde de cantitate și vi-l spune managerul.",
@@ -592,7 +591,7 @@
       "shops_link": "Găsiți un magazin",
       "models_title": "Alegerea e mare, comanda e greu de dictat",
       "models_problem": "Să spui la telefon coduri și cantități durează mult și e ușor să greșești.",
-      "models_answer": "Suvenirurile se adună într-o listă, iar lista devine o singură cerere. Fără cont și fără parolă.",
+      "models_answer": "Suvenirurile se adună în coș, iar coșul devine o singură cerere. Fără cont și fără parolă.",
       "languages_count": "limbi",
       "languages_title": "Cumpărătorii vorbesc limbi diferite",
       "languages_problem": "Un suvenir din Moldova îl cumpără și localnicii, și oaspeții țării.",
@@ -606,14 +605,14 @@
       "gain_3": "Un suvenir nou înseamnă o înregistrare în fișierul de date și o fotografie. Codul rămâne neschimbat.",
       "gain_4_title": "Vitrină pentru magazine",
       "gain_4": "Un magazin vede tot catalogul și lasă singur o cerere de parteneriat.",
-      "gain_note": "Firma are deja suvenar.com, unde partenerii intră în cont și își văd prețurile. Acest site este făcut separat, pentru cumpărătorul obișnuit: lista și cererea merg fără cont, iar suvenirurile vii pot fi văzute înainte de cumpărare.",
+      "gain_note": "Firma are deja suvenar.com, unde partenerii intră în cont și își văd prețurile. Acest site este făcut separat, pentru cumpărătorul obișnuit: coșul și cererea merg fără cont, iar suvenirurile vii pot fi văzute înainte de cumpărare.",
       "built_title": "Cum este făcut",
       "built_1_title": "Paginile",
       "built_1": "HTML, CSS și JavaScript, fără framework. Browserul primește exact fișierele din folderul proiectului.",
       "built_2_title": "3D și realitate augmentată",
       "built_2": "Three.js desenează modelele, 8th Wall recunoaște suvenirul în imagine. Ambele biblioteci sunt permise de organizatorii competiției.",
       "built_3_title": "Datele vizitatorului",
-      "built_3": "Imaginea de la cameră și locul pe hartă sunt prelucrate în telefon. Lista se păstrează în browser. Cererea ajunge în baza de date Supabase, iar vizitatorii nu pot citi cererile altora.",
+      "built_3": "Imaginea de la cameră și locul pe hartă sunt prelucrate în telefon. Coșul se păstrează în browser. Cererea ajunge în baza de date Supabase, iar vizitatorii nu pot citi cererile altora.",
       "built_4_title": "Pentru orice telefon",
       "built_4": "Scenele 3D se încarcă doar când este nevoie de ele. Pe o rețea slabă, în locul lor rămân imagini."
     },
@@ -626,10 +625,10 @@
       "who_title": "Cine răspunde de date",
       "who_1": "Site-ul a fost realizat pentru competiția „Tekwill Junior Ambassadors”. Cererile trimise prin el le primește S.R.L. Starion Digital (Republica Moldova), proprietarul brandului Suvenar.",
       "browser_title": "Ce rămâne în browser",
-      "browser_1": "Limba, tema și lista de suveniruri alese se păstrează în memoria browserului dumneavoastră (localStorage). Nu le vedem până nu trimiteți cererea.",
+      "browser_1": "Limba, tema și coșul cu suvenirurile alese se păstrează în memoria browserului dumneavoastră (localStorage). Nu le vedem până nu trimiteți cererea.",
       "browser_2": "Site-ul nu folosește cookie-uri, publicitate sau contoare de vizite. Puteți șterge totul din setările browserului.",
       "request_title": "Cererea",
-      "request_1": "În formular scrieți numele și telefonul, iar dacă doriți și e-mailul, adresa și un comentariu. Împreună cu ele se trimit lista de suveniruri și limba paginii.",
+      "request_1": "În formular scrieți numele și telefonul, iar dacă doriți și e-mailul, adresa și un comentariu. Împreună cu ele se trimit suvenirurile din coș și limba paginii.",
       "request_2": "Datele ajung în baza noastră de date din serviciul Supabase și sunt folosite doar ca să vă răspundem. Temeiul este acordul dumneavoastră din formular. Vizitatorii site-ului nu pot citi cererile altora.",
       "request_3": "Păstrăm cererea cât timp discutăm cu dumneavoastră și o ștergem dacă ne cereți.",
       "camera_title": "Camera și locația",

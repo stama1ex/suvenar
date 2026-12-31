@@ -1,4 +1,4 @@
-// Список сувениров для заявки. Лежит в браузере посетителя: [{ number: 'M01', qty: 2 }].
+// Корзина: сувениры для заявки. Лежит в браузере посетителя: [{ number: 'M01', qty: 2 }].
 const KEY = 'suvenar.request';
 const MAX_QTY = 999;
 
@@ -23,7 +23,7 @@ function save(next) {
   try {
     localStorage.setItem(KEY, JSON.stringify(items));
   } catch {
-    // память закрыта — список живёт до ухода со страницы
+    // память закрыта — корзина живёт до ухода со страницы
   }
   listeners.forEach((listener) => listener(items));
 }
@@ -32,7 +32,7 @@ export const getItems = () => items;
 export const quantityOf = (number) => items.find((item) => item.number === number)?.qty ?? 0;
 export const clampQty = (value) => Math.min(MAX_QTY, Math.max(1, Math.round(Number(value)) || 1));
 
-/** Ставит количество. Ноль убирает сувенир из списка. */
+/** Ставит количество. Ноль убирает сувенир из корзины. */
 export function setQuantity(number, qty) {
   if (qty < 1) return save(items.filter((item) => item.number !== number));
   const entry = { number, qty: clampQty(qty) };

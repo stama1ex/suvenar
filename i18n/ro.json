@@ -613,7 +613,7 @@
       "built_2_title": "3D și realitate augmentată",
       "built_2": "Three.js desenează modelele, 8th Wall recunoaște suvenirul în imagine. Ambele biblioteci sunt permise de organizatorii competiției.",
       "built_3_title": "Datele vizitatorului",
-      "built_3": "Imaginea de la cameră și locul pe hartă sunt prelucrate în telefon. Lista se păstrează în browser.",
+      "built_3": "Imaginea de la cameră și locul pe hartă sunt prelucrate în telefon. Lista se păstrează în browser. Cererea ajunge în baza de date Supabase, iar vizitatorii nu pot citi cererile altora.",
       "built_4_title": "Pentru orice telefon",
       "built_4": "Scenele 3D se încarcă doar când este nevoie de ele. Pe o rețea slabă, în locul lor rămân imagini."
     },

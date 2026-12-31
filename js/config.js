@@ -14,8 +14,8 @@ export const CONTACTS = {
 export const OFFICE = [46.18418, 28.76791];
 
 // Проект Supabase, куда уходят заявки. Ключ только публичный (sb_publishable_… или anon).
-export const SUPABASE_URL = '';
-export const SUPABASE_KEY = '';
+export const SUPABASE_URL = 'https://ahlikikyygzyzymvxogr.supabase.co';
+export const SUPABASE_KEY = 'sb_publishable_rOHh6jtqosPOvbgOBe_isA_TL1YCscJ';
 
 // Запасной вид без AR и без 3D включается этими флагами.
 export const AR_ENABLED = true;

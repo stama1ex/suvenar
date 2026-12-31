@@ -613,7 +613,7 @@
       "built_2_title": "3D and augmented reality",
       "built_2": "Three.js draws the models, 8th Wall recognises the souvenir in the frame. The contest organisers approved both libraries.",
       "built_3_title": "Visitor data",
-      "built_3": "The camera image and your location are processed on the phone. The list is kept in the browser.",
+      "built_3": "The camera image and your location are processed on the phone. The list is kept in the browser. The request goes to a Supabase database, and visitors cannot read other people’s requests.",
       "built_4_title": "For any phone",
       "built_4": "3D scenes load only when they are needed. On a slow network pictures stay in their place."
     },

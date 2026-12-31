@@ -20,7 +20,7 @@ Adresa site-ului: https://tja.suvenar.com
 ## Tehnologii
 
 HTML, CSS și JavaScript scrise direct, fără framework, fără constructor de site-uri și fără pas de compilare:
-browserul primește exact fișierele din acest folder. Nu există server propriu. Cererile pot fi păstrate în Supabase.
+browserul primește exact fișierele din acest folder. Nu există server propriu. Cererile se păstrează în Supabase.
 
 ## Folderele
 
@@ -70,7 +70,11 @@ Fonturi: Geist și Sofia Sans Extra Condensed, ambele cu licența SIL Open Font 
 
 ## Cum se activează cererile (Supabase)
 
-Fără Supabase, formularul păstrează datele introduse și propune trimiterea prin e-mail, telefon sau Telegram.
+Site-ul este deja legat de un proiect Supabase gratuit: adresa și cheia publică sunt în `js/config.js`.
+Cererile se văd în **Table Editor**, tabelul `requests`. Dacă baza nu răspunde, formularul păstrează datele
+introduse și propune trimiterea prin e-mail, telefon sau Telegram.
+
+Pentru a lega un alt proiect:
 
 1. Creați un proiect gratuit pe https://supabase.com.
 2. Deschideți **SQL Editor** și rulați `docs/supabase.sql`. Fișierul creează tabelul `requests` și regulile lui:

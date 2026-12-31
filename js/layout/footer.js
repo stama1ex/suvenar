@@ -46,6 +46,7 @@ function companyColumn() {
   return column(t('Footer.company'), [
     h('a', { href: 'index.html#how' }, t('Footer.how')),
     ...NAVIGATION.map(({ href, key }) => h('a', { href }, t(key))),
+    h('a', { href: 'project.html' }, t('Site.nav.project')),
   ]);
 }
 

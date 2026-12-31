@@ -1,0 +1,163 @@
+/* О проекте: снимок и телефон, задачи с решениями, польза фирме, устройство сайта. */
+
+/* Слева сувенир как на фото, справа он же на экране телефона. */
+.project-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(1.25rem, 3vw, 3rem);
+  align-items: end;
+  max-width: 40rem;
+}
+
+.project-pair figure {
+  display: grid;
+  gap: 1rem;
+}
+
+.project-pair__photo {
+  align-self: center;
+}
+
+.project-pair img {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 1.25rem 1.75rem rgb(0 0 0 / 0.3));
+}
+
+.project-pair video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 2;
+  border: 0.4rem solid #0b090f;
+  border-radius: clamp(1.5rem, 3vw, 2.5rem);
+  background: #0f0f1a;
+  box-shadow: 0 0 0 1.5px #8d8799, 0 2rem 3rem -1rem rgb(0 0 0 / 0.5);
+}
+
+.project-pair figcaption {
+  font-size: 0.9375rem;
+  text-align: center;
+  color: var(--muted-foreground);
+}
+
+/* Задача обычным серым, решение — основным цветом текста. */
+.project-tasks li {
+  display: grid;
+  gap: 1.25rem;
+  padding-block: clamp(1.75rem, 3vw, 2.75rem);
+  border-top: 1px solid var(--border);
+}
+
+.project-tasks li:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.project-tasks__count {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.project-tasks__count b {
+  font-size: clamp(4rem, 8vw, 8rem);
+  line-height: 0.8;
+  color: var(--primary);
+}
+
+.project-tasks__copy {
+  display: grid;
+  gap: 0.85rem;
+  justify-items: start;
+}
+
+.project-tasks h3 {
+  font-size: clamp(2rem, 1.5rem + 1.7vw, 3.25rem);
+  text-wrap: balance;
+}
+
+.project-tasks__answer {
+  max-width: 40rem;
+  font-size: 1.125rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.project-gain {
+  position: relative; /* иначе сверху ляжет фон первого экрана */
+  padding-block: clamp(3.5rem, 6vw, 6rem);
+  color: var(--primary-foreground);
+  background: var(--primary-fill);
+}
+
+.project-gain__title {
+  font-size: min(calc(var(--col) / var(--word-em)), 12rem);
+  line-height: 0.86;
+}
+
+.project-gain .benefits {
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+.project-gain .benefits p {
+  color: inherit;
+}
+
+.project-gain__note {
+  max-width: 52rem;
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  font-size: 1.125rem;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+.project-facts > div {
+  display: grid;
+  gap: 0.75rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.project-facts > div:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.project-facts dt {
+  font-size: clamp(2rem, 1.5rem + 1.7vw, 3.25rem);
+}
+
+@media (min-width: 640px) {
+  .project-gain .benefits {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .project-pair {
+    justify-self: end;
+  }
+
+  .project-tasks li {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: 2.5rem;
+  }
+
+  .project-tasks__count {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .project-gain .benefits {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .project-facts > div {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+    gap: 2.5rem;
+    align-items: baseline;
+  }
+}

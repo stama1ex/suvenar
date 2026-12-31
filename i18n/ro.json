@@ -394,7 +394,8 @@
     "nav": {
       "about": "Despre noi",
       "list": "Listă",
-      "request": "Lista mea"
+      "request": "Lista mea",
+      "project": "Despre proiect"
     },
     "disclaimer": "Acest website a fost realizat în cadrul competiției „Tekwill Junior Ambassadors” organizată de proiectul „Tekwill în Fiecare Școală” și nu reflectă neapărat opinia proiectului.",
     "meta": {
@@ -472,6 +473,11 @@
         "title": "Pagină negăsită | Suvenar",
         "description": "Această pagină nu există. Mergeți la pagina principală sau în catalogul de suveniruri.",
         "keywords": "Suvenar, pagină negăsită"
+      },
+      "project": {
+        "title": "Despre proiect | Suvenar",
+        "description": "De ce există acest site: ce încurca la alegerea unui suvenir, cum rezolvă site-ul și ce câștigă firma.",
+        "keywords": "proiect Suvenar, Tekwill Junior Ambassadors, site pentru o afacere mică, realitate augmentată Moldova"
       }
     },
     "lost_catalog": "Deschideți catalogul",
@@ -566,6 +572,50 @@
       "founder_text": "Fondator și lider al Suvenar.",
       "founder_contact": "Contacte",
       "founder_youtube": "Canalul de YouTube"
+    },
+    "project": {
+      "title": "Despre proiect",
+      "intro": "Suvenirurile Suvenar prind viață în camera telefonului, dar pe raft și în fotografie acest lucru nu se vede. Site-ul îl arată, ajută la alegere și spune unde este magazinul cel mai apropiat.",
+      "catalog": "Deschideți catalogul",
+      "in_photo": "În fotografie",
+      "in_phone": "În telefon",
+      "photo_alt": "Magnetul M27, Ștefan cel Mare și istoria",
+      "video_label": "Același magnet pe ecranul telefonului: din el se ridică monumentul și steagul Moldovei",
+      "tasks_title": "Ce rezolvă site-ul",
+      "alive_count": "suveniruri vii pe site",
+      "alive_title": "Fotografia nu arată esențialul",
+      "alive_problem": "Pe fotografie magnetul pare obișnuit. Că prinde viață se vede doar prin camera telefonului.",
+      "alive_answer": "Suvenirul poate fi însuflețit chiar pe site: prin cameră sau fără ea, dacă nu îl aveți încă în mână.",
+      "shops_title": "Nu e clar de unde să cumperi",
+      "shops_problem": "Suvenirurile se vând în toată țara. Un oaspete nu are cum să ghicească magazinul potrivit.",
+      "shops_answer": "Harta arată toate punctele de vânzare și îl găsește pe cel mai apropiat. Locul dumneavoastră rămâne în telefon.",
+      "shops_link": "Găsiți un magazin",
+      "models_title": "Alegerea e mare, comanda e greu de dictat",
+      "models_problem": "Să spui la telefon coduri și cantități durează mult și e ușor să greșești.",
+      "models_answer": "Suvenirurile se adună într-o listă, iar lista devine o singură cerere. Fără cont și fără parolă.",
+      "languages_count": "limbi",
+      "languages_title": "Cumpărătorii vorbesc limbi diferite",
+      "languages_problem": "Un suvenir din Moldova îl cumpără și localnicii, și oaspeții țării.",
+      "languages_answer": "Tot site-ul este în română, rusă și engleză. Căutarea înțelege cuvintele și fără diacritice.",
+      "gain_title": "Ce câștigă firma",
+      "gain_1_title": "Cereri clare",
+      "gain_1": "În cerere sunt din start codurile, cantitatea și contactele cumpărătorului.",
+      "gain_2_title": "Fără server propriu",
+      "gain_2": "Site-ul este format din fișiere obișnuite. Nu e nevoie să plătiți și să întrețineți un server.",
+      "gain_3_title": "Ușor de actualizat",
+      "gain_3": "Un suvenir nou înseamnă o înregistrare în fișierul de date și o fotografie. Codul rămâne neschimbat.",
+      "gain_4_title": "Vitrină pentru magazine",
+      "gain_4": "Un magazin vede tot catalogul și lasă singur o cerere de parteneriat.",
+      "gain_note": "Firma are deja suvenar.com, unde partenerii intră în cont și își văd prețurile. Acest site este făcut separat, pentru cumpărătorul obișnuit: lista și cererea merg fără cont, iar suvenirurile vii pot fi văzute înainte de cumpărare.",
+      "built_title": "Cum este făcut",
+      "built_1_title": "Paginile",
+      "built_1": "HTML, CSS și JavaScript, fără framework. Browserul primește exact fișierele din folderul proiectului.",
+      "built_2_title": "3D și realitate augmentată",
+      "built_2": "Three.js desenează modelele, 8th Wall recunoaște suvenirul în imagine. Ambele biblioteci sunt permise de organizatorii competiției.",
+      "built_3_title": "Datele vizitatorului",
+      "built_3": "Imaginea de la cameră și locul pe hartă sunt prelucrate în telefon. Lista se păstrează în browser.",
+      "built_4_title": "Pentru orice telefon",
+      "built_4": "Scenele 3D se încarcă doar când este nevoie de ele. Pe o rețea slabă, în locul lor rămân imagini."
     },
     "legal": {
       "updated": "Ultima actualizare: 29 decembrie 2026",

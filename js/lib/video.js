@@ -1,4 +1,6 @@
 import { h } from './dom.js';
+import { reducedMotion } from './motion.js';
+import { savesData } from './network.js';
 
 // Браузер берёт первый формат, который умеет: AV1 легче всех, H.264 понимают все.
 const FORMATS = {
@@ -37,4 +39,18 @@ export function watchVisible(element, callback, rootMargin = '0px') {
   const observer = new IntersectionObserver((entries) => callback(entries.at(-1).isIntersecting), { rootMargin });
   observer.observe(element);
   return () => observer.disconnect();
+}
+
+/** Ролик грузится, когда до него долистали, и стоит на паузе вне экрана. Просят меньше движения или трафика — ждёт нажатия. */
+export function playWhenSeen(video, path) {
+  if (reducedMotion() || savesData()) {
+    video.controls = true;
+    addSources(video, path);
+    return;
+  }
+  watchVisible(video, (visible) => {
+    if (!visible) return video.pause();
+    addSources(video, path);
+    return playQuietly(video);
+  }, '200px');
 }

@@ -394,7 +394,8 @@
     "nav": {
       "about": "About us",
       "list": "List",
-      "request": "My list"
+      "request": "My list",
+      "project": "About the project"
     },
     "disclaimer": "This website was created for the “Tekwill Junior Ambassadors” competition organised by the “Tekwill in Every School” project and does not necessarily reflect the project’s opinion.",
     "meta": {
@@ -472,6 +473,11 @@
         "title": "Page not found | Suvenar",
         "description": "This page does not exist. Go to the home page or the souvenir catalogue.",
         "keywords": "Suvenar, page not found"
+      },
+      "project": {
+        "title": "About the project | Suvenar",
+        "description": "Why this site exists: what made choosing a souvenir hard, how the site solves it and what the company gains.",
+        "keywords": "Suvenar project, Tekwill Junior Ambassadors, small business website, augmented reality Moldova"
       }
     },
     "lost_catalog": "Open the catalogue",
@@ -566,6 +572,50 @@
       "founder_text": "Founder and head of Suvenar.",
       "founder_contact": "Contacts",
       "founder_youtube": "YouTube channel"
+    },
+    "project": {
+      "title": "About the project",
+      "intro": "Suvenar souvenirs come alive in a phone camera, but you cannot see that on a shelf or in a photo. This site shows it, helps you choose and points to the nearest store.",
+      "catalog": "Open the catalogue",
+      "in_photo": "In a photo",
+      "in_phone": "In the phone",
+      "photo_alt": "Magnet M27, Stephen the Great and History",
+      "video_label": "The same magnet on a phone screen: the monument and the flag of Moldova rise out of it",
+      "tasks_title": "What the site solves",
+      "alive_count": "live souvenirs on the site",
+      "alive_title": "A photo misses the main thing",
+      "alive_problem": "In a picture the magnet looks ordinary. Only a phone camera shows that it comes alive.",
+      "alive_answer": "You can bring a souvenir to life right on the site: with the camera, or without it if you do not have the souvenir yet.",
+      "shops_title": "It is unclear where to buy",
+      "shops_problem": "The souvenirs are sold all over the country. A visitor has no way to guess the right store.",
+      "shops_answer": "The map shows every store and finds the nearest one. Your location stays on your phone.",
+      "shops_link": "Find a store",
+      "models_title": "Plenty to choose from, hard to dictate an order",
+      "models_problem": "Reading out item numbers and quantities over the phone takes time and invites mistakes.",
+      "models_answer": "Souvenirs go into a list, and the list becomes one request. No account, no password.",
+      "languages_count": "languages",
+      "languages_title": "Buyers speak different languages",
+      "languages_problem": "Both locals and visitors buy souvenirs from Moldova.",
+      "languages_answer": "The whole site is in Romanian, Russian and English. Search understands words without diacritics too.",
+      "gain_title": "What the company gains",
+      "gain_1_title": "Clear requests",
+      "gain_1": "Each request already has item numbers, quantities and the buyer's contacts.",
+      "gain_2_title": "No server to run",
+      "gain_2": "The site is made of plain files. There is no server to pay for or look after.",
+      "gain_3_title": "Easy to update",
+      "gain_3": "A new souvenir is one entry in the data file and a photo. The code stays the same.",
+      "gain_4_title": "A showcase for stores",
+      "gain_4": "A store sees the whole catalogue and can send a partnership request on its own.",
+      "gain_note": "The company already has suvenar.com, where partners sign in and see their prices. This site is separate and made for the everyday buyer: the list and the request work without signing in, and live souvenirs can be seen before buying.",
+      "built_title": "How it is built",
+      "built_1_title": "Pages",
+      "built_1": "HTML, CSS and JavaScript, no framework. The browser gets exactly the files from the project folder.",
+      "built_2_title": "3D and augmented reality",
+      "built_2": "Three.js draws the models, 8th Wall recognises the souvenir in the frame. The contest organisers approved both libraries.",
+      "built_3_title": "Visitor data",
+      "built_3": "The camera image and your location are processed on the phone. The list is kept in the browser.",
+      "built_4_title": "For any phone",
+      "built_4": "3D scenes load only when they are needed. On a slow network pictures stay in their place."
     },
     "legal": {
       "updated": "Last updated: 29 December 2026",

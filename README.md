@@ -14,6 +14,7 @@ Adresa site-ului: https://tja.suvenar.com
 - găsește magazinul cel mai apropiat (79 de puncte de vânzare în 26 de localități);
 - rotește un magnet în 3D și vede cum funcționează realitatea augmentată;
 - îndreaptă camera spre unul dintre cele zece suveniruri din set și îl vede prinzând viață;
+- comandă animarea unui desen, a unei invitații sau a unei cărți de vizită (pagina Servicii);
 - alege limba (română, rusă, engleză) și tema (luminoasă, întunecată, monocromă, ca în sistem).
 
 ## Tehnologii
@@ -27,7 +28,7 @@ browserul primește exact fișierele din acest folder. Nu există server propriu
 |---|---|
 | `*.html` | câte un fișier pentru fiecare pagină |
 | `css/` | stilurile; culorile și dimensiunile comune sunt în `tokens.css` |
-| `js/` | codul: `pages/` pentru fiecare pagină, `layout/` antet și subsol, `lib/` funcții comune, `catalog/`, `home/`, `how/`, `shops/`, `request/`, `three/`, `prism/`, `glass/`, `ar/` |
+| `js/` | codul: `pages/` pentru fiecare pagină, `layout/` antet și subsol, `lib/` funcții comune, `catalog/`, `home/`, `how/`, `shops/`, `request/`, `services/`, `three/`, `prism/`, `glass/`, `ar/` |
 | `data/` | produsele, magazinele, scenele și suvenirurile AR, în format JSON |
 | `i18n/` | textele interfeței în cele trei limbi |
 | `img/`, `video/`, `fonts/` | imagini WebP, filme scurte, două fonturi |

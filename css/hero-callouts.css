@@ -11,7 +11,7 @@
 }
 
 .callout--accent {
-  color: #a78bfa;
+  color: oklch(0.75 0.125 311);
 }
 
 .callout__dot {
@@ -62,7 +62,7 @@
 }
 
 .callout--accent .callout__label {
-  color: #c4b5fd;
+  color: oklch(0.84 0.085 311);
 }
 
 .callout__label small {

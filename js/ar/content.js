@@ -36,7 +36,7 @@ export async function buildContent(item, print, onProgress = () => {}) {
       return story.time();
     },
     get ended() {
-      return story.ended();
+      return story.ended() || active.some((part) => part.needsTap?.());
     },
   };
 }
@@ -48,6 +48,11 @@ async function buildVideo(item, print, group) {
     await new Promise((resolve) => { video.onloadedmetadata = resolve; });
   }
   video.currentTime = 0;
+  let needsTap = false; // телефон бережёт заряд: ролик пойдёт только по нажатию «Ещё раз»
+  const play = () => video.play().then(
+    () => { needsTap = false; },
+    ({ name }) => { needsTap = name === 'NotAllowedError'; },
+  );
 
   const width = print.width * item.videoScale;
   const height = print.height * item.videoScale;
@@ -67,10 +72,12 @@ async function buildVideo(item, print, group) {
   group.add(mesh);
 
   return {
-    play: () => video.play().catch(() => {}),
+    play,
+    needsTap: () => needsTap,
     pause: () => video.pause(),
     restart() {
       video.currentTime = 0;
+      play();
     },
     time: () => video.currentTime,
     ended: () => video.ended,
@@ -111,9 +118,10 @@ async function silhouette(src) {
 }
 
 async function buildModel(item, print, group, onProgress) {
-  const gltf = await new GLTFLoader().loadAsync(asset(item.model), ({ loaded, total }) => {
+  const load = () => new GLTFLoader().loadAsync(asset(item.model), ({ loaded, total }) => {
     if (total) onProgress(loaded / total);
   });
+  const gltf = await load().catch(load); // мобильная сеть моргнула — качаем ещё раз
   const model = gltf.scene;
   model.traverse((node) => {
     if (node.isMesh) node.frustumCulled = false; // коробка скелетной модели врёт, части пропадали бы

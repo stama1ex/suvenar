@@ -8,7 +8,7 @@
   --nav-edge: rgb(255 255 255 / 0.95);
   --nav-light: rgb(255 255 255 / 0.4);
   --nav-bent: rgb(60 50 100 / 0.3); /* рамка панели под каплей, её рисует шейдер */
-  --nav-accent: oklch(0.47 0.18 288);
+  --nav-accent: var(--primary);
   --nav-pill: rgb(48 38 92 / 0.1);
   position: fixed;
   z-index: 40;
@@ -29,7 +29,6 @@
   --nav-edge: rgb(255 255 255 / 0.32);
   --nav-light: rgb(255 255 255 / 0.11);
   --nav-bent: rgb(255 255 255 / 0.42);
-  --nav-accent: var(--primary);
   --nav-pill: rgb(7 6 15 / 0.52);
 }
 

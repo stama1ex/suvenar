@@ -51,8 +51,8 @@
 }
 
 .how__scan.is-locked {
-  color: #c4b5fd;
-  filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.6)) drop-shadow(0 0 10px #8b5cf6);
+  color: oklch(0.84 0.085 311);
+  filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.6)) drop-shadow(0 0 10px oklch(0.6 0.2 311));
 }
 
 .mono .how__scan.is-locked {
@@ -122,7 +122,7 @@
   align-self: center;
   width: 1rem;
   height: 1rem;
-  color: #c4b5fd;
+  color: oklch(0.84 0.085 311);
 }
 
 .mono .how__found .icon {

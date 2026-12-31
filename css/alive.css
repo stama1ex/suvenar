@@ -1,0 +1,208 @@
+/* Картинка на столе и телефон, в экране которого она ожила (js/services/alive-scene.js).
+   Снимок на столе и снимок в экране одной величины и стоят на одном месте, поэтому живое ложится ровно на плоское. */
+
+.alive {
+  /* Снимок: ширина, высота и где он стоит в окошке сцены. */
+  --width: 100cqw;
+  --height: calc(var(--width) / var(--ratio));
+  --left: 0cqw;
+  --top: calc((100cqh - var(--height)) / 2);
+  /* Телефон: ширина корпуса и ширина экрана. */
+  --body: calc(var(--width) * var(--phone));
+  --screen: calc(var(--body) / 1.08);
+  position: relative;
+  container-type: size;
+  overflow: hidden;
+}
+
+/* --phone — ширина телефона, --at-x и --at-y — его место, --clip-* — место ролика: всё в долях снимка. */
+.alive[data-scene='drawing'] {
+  --ratio: calc(1920 / 1080);
+  --phone: 0.232;
+  --at-x: 0.684;
+  --at-y: 0.52;
+  --clip-x: 33.3333%;
+  --clip-y: 11.1111%;
+  --clip-width: 66.6667%;
+  --clip-height: 83.3333%;
+}
+
+.alive[data-scene='invite'],
+.alive[data-scene='card'] {
+  --ratio: calc(1000 / 1110);
+  --phone: 0.45;
+  --at-x: 0.5;
+  --at-y: 0.5;
+  --clip-x: 10%;
+  --clip-y: 5.4054%;
+  --clip-width: 80%;
+  --clip-height: 90.0901%;
+}
+
+.alive[data-scene='invite'] {
+  --at-x: 0.485;
+}
+
+.alive__world {
+  position: absolute;
+  top: var(--top);
+  left: var(--left);
+  width: var(--width);
+  max-width: none;
+  height: var(--height);
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Стол чуть светлее страницы. У краёв снимок гаснет, и рамки не видно.
+   Сверху и снизу отсчёт идёт от видимого края: на широком экране снимок выше самой сцены. */
+.alive > .alive__world {
+  --from-y: max(0px, -1 * var(--top));
+  --to-y: min(var(--height), 100cqh - var(--top));
+  --soft-top: var(--fade-top, var(--height) * 0.14);
+  --soft-bottom: var(--fade-bottom, var(--height) * 0.14);
+  --sides: linear-gradient(to right, transparent, #000 var(--fade-left, 16%), #000 calc(100% - var(--fade-right, 16%)), transparent);
+  --ends: linear-gradient(
+    transparent var(--from-y),
+    rgb(0 0 0 / 0.5) calc(var(--from-y) + var(--soft-top) * 0.5),
+    #000 calc(var(--from-y) + var(--soft-top)),
+    #000 calc(var(--to-y) - var(--soft-bottom)),
+    rgb(0 0 0 / 0.5) calc(var(--to-y) - var(--soft-bottom) * 0.5),
+    transparent var(--to-y)
+  );
+  -webkit-mask-image: var(--sides), var(--ends);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--sides), var(--ends);
+  mask-composite: intersect;
+}
+
+.alive__phone {
+  position: absolute;
+  top: calc(var(--top) + var(--height) * var(--at-y));
+  left: calc(var(--left) + var(--width) * var(--at-x));
+  width: var(--body);
+  padding: calc(var(--screen) * 0.04);
+  border-radius: calc(var(--screen) * 0.2);
+  background: #0b090f;
+  box-shadow:
+    inset 0 0 0 1px #2b2734,
+    0 0 0 calc(var(--screen) * 0.012) #8d8799,
+    0 0 0 calc(var(--screen) * 0.017) #37333f,
+    0 1.2rem 2rem -0.6rem rgb(0 0 0 / 0.5),
+    0 3.5rem 5rem -1.5rem rgb(0 0 0 / 0.6);
+  translate: -50% -50%;
+  touch-action: pan-y; /* вверх и вниз палец листает страницу, вбок ведёт телефон */
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  will-change: transform;
+}
+
+/* Кнопки на боках корпуса: слева громкость, справа питание. */
+.alive__phone::before,
+.alive__phone::after {
+  content: '';
+  position: absolute;
+  width: calc(var(--screen) * 0.014);
+  border-radius: 2px;
+  background: #6d6879;
+}
+
+.alive__phone::before {
+  top: 21%;
+  left: calc(var(--screen) * -0.026);
+  height: 13%;
+  box-shadow: 0 calc(var(--screen) * -0.16) 0 #6d6879;
+}
+
+.alive__phone::after {
+  top: 25%;
+  right: calc(var(--screen) * -0.026);
+  height: 11%;
+}
+
+.alive__screen {
+  position: relative;
+  aspect-ratio: 1 / 2;
+  border-radius: calc(var(--screen) * 0.16);
+  overflow: hidden;
+  background: #0f0f1a;
+}
+
+/* Вырез камеры. */
+.alive__screen::after {
+  content: '';
+  position: absolute;
+  top: 2.2%;
+  left: 50%;
+  width: 27%;
+  aspect-ratio: 3.4;
+  border-radius: 1rem;
+  background: #0b090f;
+  translate: -50% 0;
+}
+
+/* Прозрачность 0.999 нужна Chrome на Windows: без неё он рисует видео отдельно от страницы,
+   и под едущим телефоном картинка дрожит. */
+.alive__screen > .alive__world {
+  top: calc(var(--screen) - var(--height) * var(--at-y));
+  left: calc(var(--screen) / 2 - var(--width) * var(--at-x));
+  opacity: 0.999;
+  will-change: transform;
+}
+
+.alive__world > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+.alive__world > .alive__clip {
+  inset: var(--clip-y) auto auto var(--clip-x);
+  width: var(--clip-width);
+  height: var(--clip-height);
+}
+
+video.alive__clip {
+  opacity: 0;
+}
+
+video.alive__clip.is-live {
+  opacity: 1;
+}
+
+.alive__control {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9375rem;
+  color: var(--muted-foreground);
+}
+
+.alive__button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  color: var(--foreground);
+  background: color-mix(in oklch, var(--background) 72%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in oklch, var(--foreground) 20%, transparent);
+  transition: box-shadow 150ms ease;
+}
+
+.alive__button .icon {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+@media (hover: hover) {
+  .alive__button:hover {
+    box-shadow: inset 0 0 0 1px var(--foreground);
+  }
+}

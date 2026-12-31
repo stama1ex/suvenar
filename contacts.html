@@ -13,6 +13,9 @@
   <meta property="og:description" content="Telefon, email, Telegram și Instagram Suvenar. Scrieți-ne pentru colaborări, consultanță AR/VR și suveniruri la comandă." data-i18n-attr="content:Site.meta.contacts.description">
   <meta property="og:url" content="https://tja.suvenar.com/contacts.html">
   <meta property="og:image" content="https://tja.suvenar.com/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0f0f1a">
   <link rel="icon" href="img/icons/icon.svg" type="image/svg+xml">
   <link rel="icon" href="img/icons/favicon.ico" sizes="16x16 32x32 48x48">
@@ -46,9 +49,10 @@
       <noscript>
         <nav class="plain-nav">
           <a href="catalog.html">Suveniruri</a>
+          <a href="services.html">Servicii</a>
           <a href="where-to-buy.html">Unde cumpărați</a>
           <a href="about.html">Despre noi</a>
-          <a href="partnership.html">Parteneri</a>
+          <a href="partnership.html">Parteneriat</a>
           <a href="contacts.html">Contacte</a>
         </nav>
       </noscript>
@@ -70,16 +74,20 @@
     </section>
 
     <div class="container">
-      <section class="split split--first">
+      <section class="split">
         <h2 class="headline split__title" data-i18n="ContactsPage.contact_title">Luați legătura</h2>
-        <dl class="contact-links">
-          <div><dt data-i18n="Site.contacts.phone">Telefon</dt><dd><a href="tel:+37368033007">+373 680 33 007</a></dd></div>
-          <div><dt>Email</dt><dd><a href="mailto:info@suvenar.com">info@suvenar.com</a></dd></div>
-          <div><dt>Telegram</dt><dd><a href="https://t.me/Starion_digital" target="_blank" rel="noopener noreferrer">@Starion_digital</a></dd></div>
-          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/starion_digital" target="_blank" rel="noopener noreferrer">@starion_digital</a></dd></div>
-          <div><dt>YouTube</dt><dd><a href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer">@suvenar_com</a></dd></div>
-          <div><dt data-i18n="Site.contacts.address">Adresă</dt><dd class="contact-address" data-i18n="Site.contacts.country">Republica Moldova</dd></div>
-        </dl>
+        <div>
+          <ul class="contact-direct">
+            <li><a href="tel:+37368033007"><span data-i18n="Site.contacts.phone">Telefon</span><b>+373 680 33 007</b></a></li>
+            <li><a href="mailto:info@suvenar.com"><span>Email</span><b>info@suvenar.com</b></a></li>
+            <li><p><span data-i18n="Site.contacts.address">Adresă</span><b class="contact-address" data-i18n="Site.contacts.country">Republica Moldova</b></p></li>
+          </ul>
+          <ul class="contact-social">
+            <li><a href="https://t.me/Starion_digital" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#telegram"></use></svg><span>Telegram</span><b>@Starion_digital</b></a></li>
+            <li><a href="https://www.instagram.com/starion_digital" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#instagram"></use></svg><span>Instagram</span><b>@starion_digital</b></a></li>
+            <li><a href="https://www.youtube.com/@suvenar_com" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="img/icons.svg#youtube"></use></svg><span>YouTube</span><b>@suvenar_com</b></a></li>
+          </ul>
+        </div>
       </section>
       <section class="split contact-place" hidden>
         <h2 class="headline split__title" data-i18n="Site.contacts.map">Pe hartă</h2>
@@ -87,11 +95,14 @@
       </section>
       <section class="split">
         <h2 class="headline split__title" data-i18n="ContactsPage.services_title">Servicii</h2>
-        <ul class="big-rows">
-          <li class="headline" data-i18n="ContactsPage.services.ar_souvenirs">Suveniruri AR personalizate</li>
-          <li class="headline" data-i18n="ContactsPage.services.ar_vr_consulting">Consultanță AR/VR</li>
-          <li class="headline" data-i18n="ContactsPage.services.souvenir_design">Design și dezvoltare de suveniruri</li>
-        </ul>
+        <a class="contact-service" href="services.html">
+          <span class="contact-service__copy">
+            <b class="headline" data-i18n="ContactsPage.services_alive">Animarea imaginilor la comandă</b>
+            <span data-i18n="Services.home_text">Desenul unui copil, o invitație de nuntă, logoul companiei: creăm animații 3D la comandă.</span>
+            <span class="text-link" data-i18n="Services.home_cta">Vedeți exemple</span>
+          </span>
+          <img src="img/services/cover.webp" alt="Desen de copil: o corabie pe valuri, soarele și pești. Pe ecranul telefonului desenul a devenit tridimensional, iar corabia plutește." data-i18n-attr="alt:Services.drawing_alt" width="1200" height="630" loading="lazy">
+        </a>
       </section>
     </div>
   </main>
@@ -107,6 +118,7 @@
       </p>
       <p>
         <a href="catalog.html">Catalog</a>
+        <a href="services.html">Servicii</a>
         <a href="about.html">Despre noi</a>
         <a href="contacts.html">Contacte</a>
         <a href="terms.html">Condiții de utilizare</a>

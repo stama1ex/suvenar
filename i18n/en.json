@@ -78,11 +78,7 @@
     "description": "Founder and leader of Suvenar. Contact me for collaboration, consultations, and services.",
     "contact_title": "Get in Touch",
     "services_title": "Services",
-    "services": {
-      "ar_souvenirs": "Custom AR souvenirs",
-      "ar_vr_consulting": "AR/VR consultations",
-      "souvenir_design": "Souvenir design and development"
-    }
+    "services_alive": "Custom picture animation"
   },
   "PartnerBenefits": {
     "title_1": "Wholesale prices",
@@ -97,7 +93,7 @@
     "contacts": "Contacts",
     "contact_call": "Call us",
     "language": "Language",
-    "partners": "For partners",
+    "partners": "Partnership",
     "where_to_buy": "Where to buy",
     "models_count": "{count, plural, one {# design} other {# designs}}",
     "menu_how": "How it works",
@@ -106,7 +102,8 @@
     "tab_home": "Home",
     "tab_where": "Stores",
     "bottom_nav": "Site sections",
-    "picker_title": "Which souvenirs are you looking for?"
+    "picker_title": "Which souvenirs are you looking for?",
+    "services": "Services"
   },
   "Categories": {
     "magnet": {
@@ -168,7 +165,6 @@
     "contents": "Contents",
     "tagline": "Augmented reality souvenirs: magnets, plates and postcards that come alive in your phone camera.",
     "channel": "Our YouTube channel",
-    "channel_text": "Short films about our souvenirs and the worlds that open behind their QR codes.",
     "channel_subscribe": "Subscribe",
     "channel_watch": "Watch “{title}” on YouTube",
     "channel_play": "Play the video",
@@ -270,6 +266,58 @@
     "related_next": "Next item",
     "all_link": "All of “{category}”"
   },
+  "Services": {
+    "title": "Bring your\npicture\nto life",
+    "lead": "Send us a drawing, a photo, an invitation or a logo. We build a 3D animation from it, and the picture comes alive when someone points a phone at it. No app needed.",
+    "order": "Order",
+    "telegram": "Message us on Telegram",
+    "hint": "Move the phone",
+    "pause": "Pause the demo",
+    "play": "Resume the demo",
+    "drawing_alt": "A child’s drawing: a little ship on the waves, the sun and fish. On the phone screen it has turned 3D and the ship is sailing.",
+    "invite_title": "Invitation",
+    "invite_text": "Flowers rise above the paper, the couple’s names float in the air and butterflies circle around them.",
+    "invite_alt": "A wedding invitation with a wreath of roses. On the phone screen the wreath has risen above the paper.",
+    "card_title": "Business card",
+    "card_text": "The logo steps out of the card and assembles into a 3D sign. Packaging and labels come alive the same way.",
+    "card_alt": "A purple Suvenar business card. On the phone screen the logo has turned 3D and floats above the card.",
+    "what_title": "What we can animate",
+    "what": {
+      "drawing": "Drawing",
+      "photo": "Photo",
+      "invite": "Invitation",
+      "postcard": "Postcard",
+      "logo": "Logo",
+      "card": "Business card",
+      "poster": "Poster",
+      "pack": "Packaging",
+      "label": "Label",
+      "menu": "Menu",
+      "more": "and more"
+    },
+    "what_note": "A sharp picture with plenty of detail works best: the phone recognises it by those details. If there are too few, we will suggest what to add.",
+    "how_title": "How to order",
+    "steps": {
+      "send": {
+        "title": "Send the picture",
+        "text": "By Telegram or email: a photo, a scan or a file. Add a few words about what should come alive."
+      },
+      "make": {
+        "title": "We build the animation",
+        "text": "We make 3D details and motion from your picture, show you the result and make corrections."
+      },
+      "scan": {
+        "title": "Point a phone",
+        "text": "You get a QR code. Print it next to the picture: people scan the code, point the camera, and everything comes alive right in the browser."
+      }
+    },
+    "try": "Try it on our souvenir",
+    "order_title": "What shall we animate?",
+    "order_text": "Tell us what the picture is and what should happen in it. We will reply with how it could look and what it would cost.",
+    "home_title": "Your picture can come alive too",
+    "home_text": "A child’s drawing, a wedding invitation, a company logo: we build 3D animations to order.",
+    "home_cta": "See examples"
+  },
   "ARViewer": {
     "close": "Close",
     "intro": {
@@ -279,6 +327,8 @@
       "subtitleGroup": "Point your camera at any souvenir in the set and watch it come alive."
     },
     "loading": {
+      "tap": "Your phone turns the camera on only when you tap.",
+      "tapButton": "Turn on the camera",
       "camera": "Requesting camera access…"
     },
     "scanning": {
@@ -303,6 +353,7 @@
       "asset": "Couldn't load the AR content. Check your connection and try again.",
       "unknown": "Something went wrong. Try reloading the page.",
       "retry": "Try again",
+      "reload": "Reload page",
       "engine": "Could not load the AR engine or the target. Check your connection and try again."
     },
     "hint": {
@@ -321,6 +372,10 @@
       "title": "Open on your phone",
       "text": "Point your phone camera at this QR code — the souvenir comes alive in the phone camera.",
       "webcam": "Try with a webcam"
+    },
+    "inapp": {
+      "titleUnknown": "This link is open inside another app",
+      "text": "Open the link in your browser: menu “⋯” → “Open in browser”."
     },
     "preview": {
       "button": "View without camera",
@@ -362,6 +417,11 @@
         "title": "Souvenirs | Suvenar",
         "description": "Which souvenirs are you looking for? Pick a kind and we’ll show every model.",
         "keywords": "Moldova souvenirs, magnets, plates, postcards, keychains, statuettes"
+      },
+      "services": {
+        "title": "Bring your picture to life | Suvenar",
+        "description": "We animate your drawing, photo, invitation, logo or business card: point a phone at it and the picture comes alive in 3D right in the browser.",
+        "keywords": "picture animation, augmented reality invitation, AR business card, 3D logo, custom 3D animation, Moldova"
       },
       "shops": {
         "title": "Where to buy our souvenirs | Suvenar",

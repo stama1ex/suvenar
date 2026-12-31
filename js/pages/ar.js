@@ -1,5 +1,6 @@
 import { ready } from '../app.js';
 import { loadItems } from '../ar/items.js';
+import { wasReopened } from '../ar/reopen.js';
 import { createArWindow } from '../ar/window.js';
 import { AR_ENABLED } from '../config.js';
 import { h } from '../lib/dom.js';
@@ -30,7 +31,8 @@ const grid = main.querySelector('.ar-set__grid');
 try {
   const { items, ar } = await loading;
   grid.append(...items.map((item) => h('li', {}, card(item, ar))));
-  if (ar) openFromLink(items, ar);
+  if (ar && wasReopened) ar.openCamera();
+  else if (ar) openFromLink(items, ar);
 } catch (error) {
   console.error(error);
   grid.replaceWith(h('p', { class: 'page-text ar-set__text', role: 'alert' }, t('ARViewer.error.asset')));

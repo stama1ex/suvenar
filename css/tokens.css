@@ -1,4 +1,7 @@
-/* Цвета и общие размеры. Тему задаёт класс на <html>: light, dark или mono. */
+/* Цвета и общие размеры. Тему задаёт класс на <html>: light, dark или mono.
+   Виноградный — цвет логотипа, у него два тона: --primary для текста, ссылок и линий,
+   --primary-fill для сплошных заливок. Густой тон на чёрном не прочесть текстом,
+   а светлый на больших заливках розовеет, поэтому в тёмной теме они разные. */
 
 :root {
   --gutter: 1rem;
@@ -36,7 +39,8 @@
   --background: oklch(0.973 0.0133 286.1503);
   --foreground: oklch(0.3015 0.0572 282.4176);
   --card: oklch(1 0 0);
-  --primary: oklch(0.5417 0.179 288.0332);
+  --primary: oklch(0.42 0.17 311);
+  --primary-fill: oklch(0.42 0.17 311);
   --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.9174 0.0435 292.6901);
   --muted: oklch(0.958 0.0133 286.1454);
@@ -44,6 +48,7 @@
   --accent: oklch(0.9221 0.0373 262.141);
   --danger: oklch(0.52 0.2 20);
   --border: oklch(0.9115 0.0216 285.9625);
+  --glow-1: var(--primary);
   --glow-2: oklch(0.5679 0.2113 276.7065);
   --logo-mark: #501070;
   --logo-star: #cd9866;
@@ -60,14 +65,16 @@
   --background: oklch(0.1743 0.0227 283.7998);
   --foreground: oklch(0.9185 0.0257 285.8834);
   --card: oklch(0.2284 0.0384 282.9324);
-  --primary: oklch(0.7162 0.1597 290.3962);
-  --primary-foreground: oklch(0.1743 0.0227 283.7998);
+  --primary: oklch(0.75 0.125 311);
+  --primary-fill: oklch(0.45 0.18 311);
+  --primary-foreground: oklch(0.985 0.008 311);
   --secondary: oklch(0.3139 0.0736 283.4591);
   --muted: oklch(0.271 0.0621 281.4377);
   --muted-foreground: oklch(0.7166 0.0462 285.1741);
   --accent: oklch(0.3354 0.0828 280.9705);
   --danger: oklch(0.74 0.17 15);
   --border: oklch(0.3261 0.0597 282.5832);
+  --glow-1: oklch(0.62 0.23 308); /* сочнее, чем --primary: от светлого пятно выходило серым */
   --glow-2: oklch(0.7482 0.1235 244.7492);
   --logo-mark: #fff;
   --logo-text: #fff;
@@ -81,6 +88,7 @@
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.145 0 0);
   --primary: oklch(0.985 0 0);
+  --primary-fill: oklch(0.985 0 0);
   --primary-foreground: oklch(0.145 0 0);
   --secondary: oklch(0.235 0 0);
   --muted: oklch(0.205 0 0);

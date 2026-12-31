@@ -51,7 +51,7 @@ main:empty {
   font-size: min(calc(var(--col) / var(--word-em)), 46svh);
   line-height: 0.72;
   white-space: nowrap;
-  color: var(--primary);
+  color: color-mix(in oklab, var(--primary-fill), var(--primary) 40%);
 }
 
 .product-hero__art {

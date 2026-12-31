@@ -1,46 +1,27 @@
 /* Блок YouTube-канала: видео раскрывается из контура знака «play», как дверь. */
 
+/* На телефоне слева кадр, справа подписи. Шире — подписи под кадром. */
 .channel {
   display: grid;
-  gap: 1.75rem;
-  padding-block: clamp(2.5rem, 5vw, 5rem);
-  border-bottom: 1px solid var(--border);
-}
-
-.channel__copy {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  column-gap: 1.25rem;
   min-width: 0;
   container-type: inline-size;
 }
 
-.channel__name {
-  font-size: 19.5cqw;
-  line-height: 0.95;
-}
-
-.channel__text {
-  max-width: 26rem;
-  margin-block: 1rem 1.25rem;
-  font-size: 1.0625rem;
-  line-height: 1.55;
-  color: var(--muted-foreground);
-  text-wrap: pretty;
-}
-
-.channel__film {
-  min-width: 0;
-  container-type: inline-size;
+.channel > .site-footer__heading {
+  grid-column: 1 / -1;
 }
 
 /* --mark — толщина контура знака «play», из которого раскрывается видео. */
 .channel__door {
-  --mark: 8.036cqw;
+  --film: calc((100cqw - 1.25rem) / 2);
+  --mark: calc(var(--film) * 0.08036);
   position: relative;
   display: block;
   aspect-ratio: 16 / 9;
-  border-radius: 1rem;
+  border-radius: 0.75rem;
   overflow: hidden;
 }
 
@@ -52,7 +33,7 @@
 }
 
 .channel__view {
-  clip-path: inset(0 round 1rem);
+  clip-path: inset(0 round 0.75rem);
   transition: clip-path 1.15s cubic-bezier(0.7, 0, 0.15, 1);
 }
 
@@ -65,7 +46,7 @@
 
 .channel__eye {
   border: 0 solid var(--foreground);
-  border-radius: 1rem;
+  border-radius: 0.75rem;
   transition: inset 0.95s cubic-bezier(0.7, 0, 0.15, 1), border-width 0.95s cubic-bezier(0.7, 0, 0.15, 1);
 }
 
@@ -89,16 +70,21 @@
 
 .channel__play {
   position: absolute;
-  bottom: 1rem;
-  left: 1rem;
+  bottom: 0.5rem;
+  left: 0.5rem;
   display: grid;
   place-items: center;
-  width: 4rem;
-  height: 2.8rem;
-  border-radius: 0.85rem;
+  width: 2.6rem;
+  height: 1.85rem;
+  border-radius: 0.55rem;
   color: #fff;
   background: rgb(16 10 26 / 0.72);
   transition: background-color 200ms ease, scale 200ms ease, opacity 400ms ease 800ms;
+}
+
+.channel__play .icon {
+  width: 0.9rem;
+  height: 0.9rem;
 }
 
 .is-closed .channel__play {
@@ -107,22 +93,25 @@
 
 .channel__caption {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 0.6rem;
-  font-size: 0.9375rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  font-size: 1.0625rem;
+}
+
+.channel__caption .text-link {
+  font-size: 1rem;
+}
+
+/* Кнопка паузы без рамки: выравниваем по значку, а не по полю вокруг него. */
+.channel__caption .icon-button {
+  margin: -0.35rem 0 -0.85rem -0.85rem;
   color: var(--muted-foreground);
 }
 
-.channel__caption b {
-  margin-right: 0.4rem;
-  font-weight: 600;
-  color: var(--foreground);
-}
-
-.channel__caption .icon-button {
-  margin-right: -0.75rem;
+.channel__caption .icon {
+  width: 1rem;
+  height: 1rem;
 }
 
 @media (hover: hover) {
@@ -132,29 +121,24 @@
   }
 }
 
-@media (min-width: 768px) {
+@media (min-width: 640px) {
   .channel {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 3rem;
+    display: block;
+    max-width: 20rem;
   }
 
-  .channel__copy {
-    padding-bottom: 0.6rem;
+  .channel__door {
+    --film: 100cqw;
   }
 
-  .channel__text {
-    margin-top: auto;
-    padding-top: 1rem;
-  }
-}
-
-@media (min-width: 1024px) {
-  .channel {
-    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr) minmax(0, 1fr);
-    gap: 4rem;
+  .channel__caption {
+    flex-flow: row wrap;
+    align-items: center;
+    gap: 0 1rem;
+    margin-top: 0.35rem;
   }
 
-  .channel__film {
-    grid-column: 2 / -1;
+  .channel__caption .icon-button {
+    margin: 0 -0.85rem 0 auto;
   }
 }

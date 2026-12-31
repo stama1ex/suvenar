@@ -4,6 +4,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { hasAnyWebGL } from '../lib/webgl.js';
 import { addLight, buildContent } from './content.js';
 import { asset, loadTargets } from './engine.js';
+import { quality } from './quality.js';
 
 const ANGLE = 40; // угол зрения камеры, градусы
 const TILT_MODEL = THREE.MathUtils.degToRad(38);
@@ -46,7 +47,7 @@ async function photoPlane(item, print) {
 
 function show({ canvas, item, photo, content, signal, onEvent }) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setPixelRatio(Math.min(devicePixelRatio, quality.density));
   const scene = new THREE.Scene();
   scene.add(photo, content.group);
   addLight(scene);

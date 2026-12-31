@@ -16,9 +16,8 @@ export function renderFooter(footer) {
   });
 
   footer.replaceChildren(h('div', { class: 'container' },
-    channelBlock(),
     h('div', { class: 'site-footer__brand' }, brandLink()),
-    h('div', { class: 'site-footer__grid' }, contactsColumn(), catalogColumn(), companyColumn()),
+    h('div', { class: 'site-footer__grid' }, contactsColumn(), channelBlock(), catalogColumn(), companyColumn()),
     h('div', { class: 'site-footer__disclaimer' },
       h('p', { lang: 'ro' }, DISCLAIMER),
       lang !== 'ro' && h('p', { class: 'muted' }, t('Site.disclaimer'))),

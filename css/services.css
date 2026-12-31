@@ -1,0 +1,357 @@
+/* Страница «Услуги». Сама сцена с телефоном — в alive.css. */
+
+/* Стол снят на фоне ровно этого цвета: края снимка растворяются в странице. */
+.services-hero,
+.services-examples {
+  color: var(--foreground);
+  background: rgb(15 15 26);
+}
+
+/* Первый экран. На телефоне и планшете сцена стоит над текстом. */
+.services-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.services-hero > .alive {
+  --width: max(172cqw, 177.8cqh);
+  --left: calc(56cqw - var(--width) * var(--at-x));
+  --fade-right: 0%;
+  height: min(92vw, 74svh);
+}
+
+.services-hero__copy {
+  margin-top: -1.25rem;
+  padding-bottom: 3.5rem;
+}
+
+.services-hero__title {
+  font-size: min(calc(var(--col) / var(--word-em)), 21vw, 9rem);
+  white-space: pre; /* строки заданы в переводе */
+}
+
+.services-hero__lead {
+  max-width: 36rem;
+  margin-top: 1.1rem;
+  text-wrap: pretty;
+}
+
+.services-hero .button-row {
+  margin-top: 1.5rem;
+}
+
+.services-hero .alive__control {
+  inset: 1rem 1rem auto auto;
+  z-index: 1;
+}
+
+.services-hero .alive__control span {
+  display: none;
+}
+
+@media (max-width: 639.98px) {
+  .services-hero .button {
+    width: 100%;
+  }
+}
+
+/* Планшет: рядом с рисунком видны карандаши. */
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .services-hero > .alive {
+    --width: 122cqw;
+    --left: calc(54cqw - var(--width) * var(--at-x));
+    --fade-right: 16%;
+    height: 68vw;
+  }
+
+  .services-hero__title {
+    font-size: min(calc(var(--col) / var(--word-em)), 14.5vw);
+  }
+}
+
+/* Компьютер: сцена во весь первый экран, рисунок справа, текст слева поверх неё. */
+@media (min-width: 1024px) {
+  .services-hero {
+    display: grid;
+    align-items: center;
+    min-height: clamp(34rem, calc(100svh - var(--header-height)), 70rem);
+  }
+
+  .services-hero > .alive {
+    --width: max(100cqw, min(177.8cqh, 112cqw));
+    --left: calc(100cqw - var(--width));
+    --body: min(calc(var(--width) * var(--phone)), 42cqh);
+    --fade-left: 30%;
+    --fade-top: 14cqh;
+    --fade-bottom: 9cqh;
+    position: absolute;
+    inset: 0;
+    height: auto;
+  }
+
+  .services-hero .container {
+    width: 100%;
+    pointer-events: none;
+  }
+
+  .services-hero__copy {
+    width: min(40vw, 38rem);
+    margin-top: 0;
+    padding-block: 2.5rem;
+    pointer-events: auto;
+  }
+
+  .services-hero__title {
+    font-size: min(calc(40vw / var(--word-em)), calc(38rem / var(--word-em)), calc((100svh - 24rem) / 2.76));
+  }
+
+  .services-hero__lead {
+    max-width: min(28rem, 33vw);
+    margin-top: 1.75rem;
+    font-size: clamp(1.0625rem, 1.24vw, 1.3125rem);
+    line-height: 1.45;
+  }
+
+  .services-hero .button-row {
+    margin-top: 2rem;
+  }
+
+  .services-hero .alive__control {
+    inset: auto 2rem 1.75rem auto;
+    flex-direction: row-reverse;
+  }
+
+  .services-hero .alive__control span {
+    display: inline;
+  }
+}
+
+/* Узкий ноутбук: рисунок отходит вправо, строки короче, и они не встречаются. */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  .services-hero > .alive {
+    --left: calc(104cqw - var(--width));
+  }
+
+  .services-hero__copy {
+    width: 38vw;
+  }
+
+  .services-hero__title {
+    font-size: min(calc(38vw / var(--word-em)), calc((100svh - 24rem) / 2.76));
+  }
+
+  .services-hero__lead,
+  .services-hero .button-row {
+    max-width: 29vw;
+  }
+}
+
+/* Дальше снимок отсчитываем от текста, как в полосе на главной. */
+@media (min-width: 1280px) {
+  .services-hero > .alive {
+    --text-end: calc(max(0px, (100cqw - var(--page)) / 2) + var(--gutter) + min(28rem, 33vw) + 1.25rem);
+    --width: calc((100cqw - var(--text-end)) / 0.665);
+    --left: calc(var(--text-end) - var(--width) * 0.335);
+  }
+}
+
+/* Два примера. */
+.services-examples {
+  padding-block: clamp(1.5rem, 4vw, 4rem) clamp(3.5rem, 6vw, 6.5rem);
+}
+
+.services-examples .container {
+  display: grid;
+  gap: 3.5rem;
+}
+
+.services-examples .alive {
+  aspect-ratio: 1000 / 1110;
+  margin-inline: calc(var(--gutter) * -1);
+}
+
+.services-examples h2 {
+  margin-top: 0.5rem;
+  font-size: min(clamp(3rem, 5.6vw, 6rem), calc(var(--col) / var(--word-em)));
+}
+
+.services-examples p {
+  max-width: 32rem;
+  margin-top: 0.9rem;
+  font-size: 1.0625rem;
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+}
+
+@media (min-width: 768px) {
+  .services-examples .container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+
+  .services-examples .alive {
+    margin-inline: 0;
+  }
+
+  .services-examples h2 {
+    font-size: min(clamp(3rem, 5.6vw, 6rem), calc(44vw / var(--word-em)));
+  }
+}
+
+/* Что можно оживить: слова через одно цветные, поэтому читаются и без запятых. */
+.services-details {
+  padding-block: clamp(1rem, 2vw, 2rem) clamp(1.5rem, 3vw, 3rem);
+}
+
+.services-things {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1em 0.42em;
+  font-size: clamp(2.25rem, 1.3rem + 3.4vw, 4.75rem);
+}
+
+.services-things li:nth-child(even) {
+  color: var(--primary);
+}
+
+.services-things li:last-child {
+  color: var(--muted-foreground);
+}
+
+.services-things + .split__text {
+  margin-top: 1.75rem;
+}
+
+/* Как заказать. */
+.services-steps {
+  display: grid;
+  gap: 1.75rem;
+  counter-reset: step;
+}
+
+.services-steps li {
+  display: grid;
+  grid-template-columns: 3.25rem minmax(0, 1fr);
+  row-gap: 0.6rem;
+  counter-increment: step;
+}
+
+.services-steps li + li {
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.services-steps li::before {
+  content: counter(step);
+  grid-row: span 2;
+  font-family: var(--font-poster);
+  font-size: 3.25rem;
+  font-weight: 900;
+  line-height: 0.8;
+  color: var(--primary);
+}
+
+.services-steps h3 {
+  font-size: clamp(1.875rem, 1.4rem + 1.4vw, 2.75rem);
+  line-height: 0.95;
+}
+
+.services-steps p {
+  max-width: 38rem;
+  line-height: 1.55;
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+}
+
+.services-steps + .text-link {
+  display: inline-block;
+  margin: 1.75rem 0 0 3.25rem;
+}
+
+/* Заказ: вопрос, что написать и куда. */
+.services-order {
+  padding-block: clamp(2.25rem, 3.4vw, 3.5rem);
+  color: var(--primary-foreground);
+  background: var(--primary-fill);
+  scroll-margin-top: var(--header-height);
+}
+
+.services-order .container {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.services-order h2 {
+  max-width: calc(var(--word-em) * 1em);
+  font-size: min(calc(var(--col) / var(--word-em)), 5.5rem);
+  line-height: 0.9;
+}
+
+.services-order p {
+  max-width: 32rem;
+  font-size: 1.125rem;
+  text-wrap: pretty;
+}
+
+.services-order__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.75rem;
+}
+
+.services-order__links a:not(.button) {
+  padding-block: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 650;
+  text-decoration: underline 1px;
+  text-underline-offset: 0.28em;
+}
+
+.services-order .button {
+  color: var(--primary-fill);
+  background: var(--primary-foreground);
+}
+
+.services-order :focus-visible {
+  outline-color: var(--primary-foreground);
+}
+
+@media (max-width: 767.98px) {
+  .services-order .button {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services-order .container {
+    grid-template-columns: auto minmax(0, 29rem) auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: clamp(2rem, 4vw, 4rem);
+  }
+
+  .services-order h2 {
+    font-size: min(calc(36vw / var(--word-em)), 6.5rem);
+  }
+
+  .services-order p {
+    font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+  }
+
+  .services-order__links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .services-order .button {
+    margin-bottom: 0.4rem;
+  }
+
+  .services-order__links a:not(.button) {
+    padding-block: 0.3rem;
+    text-align: center;
+  }
+}

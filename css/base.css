@@ -112,7 +112,7 @@ iframe {
 
 ::selection {
   color: var(--primary-foreground);
-  background: var(--primary);
+  background: var(--primary-fill);
 }
 
 .container {
@@ -166,7 +166,7 @@ iframe {
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--primary-foreground);
-  background: var(--primary);
+  background: var(--primary-fill);
   translate: 0 -5rem;
 }
 
@@ -183,7 +183,7 @@ iframe {
 }
 
 .backdrop {
-  --glow-a: color-mix(in oklab, var(--primary) var(--aurora-a), transparent);
+  --glow-a: color-mix(in oklab, var(--glow-1) var(--aurora-a), transparent);
   --glow-b: color-mix(in oklab, var(--glow-2) var(--aurora-b), transparent);
   background:
     linear-gradient(to bottom, transparent 45%, var(--background) 100%),

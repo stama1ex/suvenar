@@ -5,8 +5,8 @@ import * as THREE from 'three';
 const COUNT = { wide: 230, narrow: 120 };
 const SCALE = { wide: 1, narrow: 0.74 };
 const COLORS = {
-  dark: ['#a78bfa', '#7f8cff', '#d583f2'],
-  light: ['#7c4dea', '#4f63e6', '#b947d6'],
+  dark: ['#c585ed', '#8b8aff', '#ee84d6'],
+  light: ['#7a2fa6', '#5a55dc', '#c0419f'],
   mono: ['#ffffff', '#c8c8c8', '#9a9a9a'],
 };
 

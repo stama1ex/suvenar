@@ -78,11 +78,7 @@
     "description": "Fondator și lider al Suvenar. Contactați-mă pentru colaborări, consultanță și servicii.",
     "contact_title": "Luați legătura",
     "services_title": "Servicii",
-    "services": {
-      "ar_souvenirs": "Suveniruri AR personalizate",
-      "ar_vr_consulting": "Consultanță AR/VR",
-      "souvenir_design": "Design și dezvoltare de suveniruri"
-    }
+    "services_alive": "Animarea imaginilor la comandă"
   },
   "PartnerBenefits": {
     "title_1": "Prețuri en-gros",
@@ -97,7 +93,7 @@
     "contacts": "Contacte",
     "contact_call": "Sunați-ne",
     "language": "Limbă",
-    "partners": "Parteneri",
+    "partners": "Parteneriat",
     "where_to_buy": "Unde cumpărați",
     "models_count": "{count, plural, one {# model} few {# modele} other {# de modele}}",
     "menu_how": "Cum funcționează",
@@ -106,7 +102,8 @@
     "tab_home": "Acasă",
     "tab_where": "Magazine",
     "bottom_nav": "Secțiunile site-ului",
-    "picker_title": "Ce suveniruri vă interesează?"
+    "picker_title": "Ce suveniruri vă interesează?",
+    "services": "Servicii"
   },
   "Categories": {
     "magnet": {
@@ -168,7 +165,6 @@
     "contents": "Cuprins",
     "tagline": "Suveniruri cu realitate augmentată: magneți, farfurii și felicitări care prind viață în camera telefonului.",
     "channel": "Canalul nostru de YouTube",
-    "channel_text": "Filme scurte despre suvenirurile noastre și despre lumile care se deschid în spatele codurilor QR.",
     "channel_subscribe": "Abonează-te",
     "channel_watch": "Vezi „{title}” pe YouTube",
     "channel_play": "Redă videoclipul",
@@ -270,6 +266,58 @@
     "related_next": "Produsul următor",
     "all_link": "Toată secțiunea „{category}”"
   },
+  "Services": {
+    "title": "Dăm viață\nimaginilor\nla comandă",
+    "lead": "Trimiteți-ne un desen, o fotografie, o invitație sau un logo. Creăm după el o animație 3D, iar imaginea prinde viață când cineva îndreaptă telefonul spre ea. Fără aplicație.",
+    "order": "Comandați",
+    "telegram": "Scrieți-ne pe Telegram",
+    "hint": "Mișcați telefonul",
+    "pause": "Oprește prezentarea",
+    "play": "Continuă prezentarea",
+    "drawing_alt": "Desen de copil: o corabie pe valuri, soarele și pești. Pe ecranul telefonului desenul a devenit tridimensional, iar corabia plutește.",
+    "invite_title": "Invitație",
+    "invite_text": "Florile se ridică deasupra hârtiei, numele mirilor plutesc în aer, iar în jur zboară fluturi.",
+    "invite_alt": "Invitație de nuntă cu o cunună de trandafiri. Pe ecranul telefonului cununa s-a ridicat deasupra hârtiei.",
+    "card_title": "Carte de vizită",
+    "card_text": "Logoul iese din carte și se asamblează într-un semn 3D. La fel prind viață ambalajele și etichetele.",
+    "card_alt": "Carte de vizită Suvenar violet. Pe ecranul telefonului logoul a devenit tridimensional și plutește deasupra ei.",
+    "what_title": "Ce poate prinde viață",
+    "what": {
+      "drawing": "Desen",
+      "photo": "Fotografie",
+      "invite": "Invitație",
+      "postcard": "Carte poștală",
+      "logo": "Logo",
+      "card": "Carte de vizită",
+      "poster": "Afiș",
+      "pack": "Ambalaj",
+      "label": "Etichetă",
+      "menu": "Meniu",
+      "more": "și nu numai"
+    },
+    "what_note": "Cel mai bine funcționează o imagine clară, cu multe detalii: după ele o recunoaște telefonul. Dacă sunt prea puține, vă spunem ce să adăugați.",
+    "how_title": "Cum comandați",
+    "steps": {
+      "send": {
+        "title": "Trimiteți imaginea",
+        "text": "Pe Telegram sau pe e-mail: o fotografie, un scan sau un fișier. Și câteva cuvinte despre ce trebuie să prindă viață."
+      },
+      "make": {
+        "title": "Creăm animația",
+        "text": "Facem după imagine detalii 3D și mișcare, vă arătăm rezultatul și facem corecturi."
+      },
+      "scan": {
+        "title": "Îndreptați telefonul",
+        "text": "Primiți un cod QR. Tipăriți-l lângă imagine: omul scanează codul, îndreaptă camera și totul prinde viață direct în browser."
+      }
+    },
+    "try": "Încercați cu suvenirul nostru",
+    "order_title": "Ce animăm?",
+    "order_text": "Scrieți-ne ce imagine aveți și ce trebuie să se întâmple în ea. Vă răspundem cum ar putea arăta și cât ar costa.",
+    "home_title": "Dăm viață și imaginii dvs.",
+    "home_text": "Desenul unui copil, o invitație de nuntă, logoul companiei: creăm animații 3D la comandă.",
+    "home_cta": "Vedeți exemple"
+  },
   "ARViewer": {
     "close": "Închide",
     "intro": {
@@ -279,6 +327,8 @@
       "subtitleGroup": "Îndreaptă camera spre oricare suvenir din set și privește-l cum prinde viață."
     },
     "loading": {
+      "tap": "Telefonul pornește camera doar când apeși.",
+      "tapButton": "Pornește camera",
       "camera": "Se solicită accesul la cameră…"
     },
     "scanning": {
@@ -303,6 +353,7 @@
       "asset": "Nu s-a putut încărca conținutul AR. Verifică conexiunea și încearcă din nou.",
       "unknown": "Ceva nu a mers. Încearcă să reîncarci pagina.",
       "retry": "Încearcă din nou",
+      "reload": "Reîncarcă pagina",
       "engine": "Nu am putut încărca motorul AR sau ținta. Verificați conexiunea și încercați din nou."
     },
     "hint": {
@@ -321,6 +372,10 @@
       "title": "Deschide pe telefon",
       "text": "Îndreaptă camera telefonului spre acest cod QR: suvenirul prinde viață în camera telefonului.",
       "webcam": "Încearcă cu camera web"
+    },
+    "inapp": {
+      "titleUnknown": "Linkul este deschis în interiorul altei aplicații",
+      "text": "Deschide linkul în browser: meniul „⋯” → „Deschide în browser”."
     },
     "preview": {
       "button": "Vezi fără cameră",
@@ -362,6 +417,11 @@
         "title": "Suveniruri | Suvenar",
         "description": "Ce suveniruri vă interesează? Alegeți tipul — vă arătăm toate modelele.",
         "keywords": "suveniruri Moldova, magneți, farfurii, cărți poștale, brelocuri, statuete"
+      },
+      "services": {
+        "title": "Animarea imaginilor la comandă | Suvenar",
+        "description": "Dăm viață desenului, fotografiei, invitației, logoului sau cărții dvs. de vizită: îndreptați telefonul, iar imaginea prinde viață în 3D direct în browser.",
+        "keywords": "animare imagini, invitație cu realitate augmentată, carte de vizită AR, logo 3D, animație 3D la comandă, Moldova"
       },
       "shops": {
         "title": "Unde cumpărați suvenirurile | Suvenar",

@@ -35,9 +35,12 @@ export function twoLinesEm(text) {
 /** Округляем вверх: лучше чуть мельче, чем обрезанная буква. */
 export const emValue = (width) => (Math.ceil(width * 100 + 1) / 100).toFixed(2);
 
-const MEASURES = { word: wordEm, line: lineEm, 'two-lines': twoLinesEm };
+/** Строки уже разбиты в переводе: берём самую длинную. */
+const linesEm = (text) => Math.max(...text.trim().split('\n').map(lineEm));
 
-/** Ставит --word-em всем заголовкам с data-fit="word | line | two-lines". */
+const MEASURES = { word: wordEm, line: lineEm, lines: linesEm, 'two-lines': twoLinesEm };
+
+/** Ставит --word-em всем заголовкам с data-fit="word | line | lines | two-lines". */
 export function fitHeadlines(root = document) {
   for (const element of root.querySelectorAll('[data-fit]')) {
     const measure = MEASURES[element.dataset.fit];

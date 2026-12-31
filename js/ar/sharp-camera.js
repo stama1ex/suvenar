@@ -1,6 +1,7 @@
+import { quality } from './quality.js';
+
 // Резкая картинка камеры. Движок просит у телефона всего 960×720, и на большом экране кадр выглядит мыльным.
 // Пока открыт экран AR, запрос идёт через нас: просим больше, а при отказе просим мягче.
-const SHARP = { width: { ideal: 1920 }, height: { ideal: 1440 } }; // ideal: не умеет — возьмёт ближайшее
 const BUSY_PAUSE = 400; // мс: после прошлого запуска камера освобождается не сразу
 const CENTRE = [{ x: 0.5, y: 0.5 }]; // сувенир держат посередине кадра
 
@@ -33,7 +34,8 @@ export function sharpenCamera(signal) {
     const asked = constraints?.video;
     if (typeof asked !== 'object') return original.call(media, constraints);
     const { width, height, aspectRatio, ...rest } = asked;
-    const video = { ...rest, ...SHARP };
+    // ideal: не умеет столько — возьмёт ближайшее.
+    const video = { ...rest, width: { ideal: quality.frame.width }, height: { ideal: quality.frame.height } };
     try {
       return await open(video, constraints);
     } catch (error) {

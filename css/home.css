@@ -23,7 +23,7 @@
 .partner-band {
   padding-block: clamp(3.5rem, 6vw, 6rem);
   color: var(--primary-foreground);
-  background: var(--primary);
+  background: var(--primary-fill);
 }
 
 .partner-band__title {
@@ -52,7 +52,7 @@
 }
 
 .partner-band .button {
-  color: var(--primary);
+  color: var(--primary-fill);
   background: var(--primary-foreground);
 }
 
@@ -123,7 +123,7 @@
   border-radius: 50%;
   line-height: 1.25rem;
   color: var(--primary-foreground);
-  background: var(--primary);
+  background: var(--primary-fill);
 }
 
 .install__actions {

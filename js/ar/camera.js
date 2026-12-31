@@ -1,13 +1,14 @@
-// Камера для AR: проверки до запуска, понятные причины отказа и сторож зависшей камеры.
+// Камера для AR: проверки до запуска, понятные причины отказа и повторный запуск, если камера молчит.
 import { h } from '../lib/dom.js';
 import { hasAnyWebGL } from '../lib/webgl.js';
 import { loadEngine } from './engine.js';
+import { useSmallerFrame } from './quality.js';
+import { canReopen, reopenPage } from './reopen.js';
 import { sharpenCamera } from './sharp-camera.js';
 import { startStage } from './stage.js';
+import { watchCamera } from './watchdog.js';
 
-const NUDGE_AFTER = 3000; // кадров нет — запускаем видео сами
-const RESTART_AFTER = 10_000; // всё ещё нет — начинаем заново
-const RESTART_PAUSE = 500;
+const RESTART_PAUSE = 500; // камера освобождается не сразу
 
 // Ошибка браузера → ключ текста в разделе ARViewer.error.
 const REASONS = {
@@ -20,7 +21,7 @@ const REASONS = {
 
 /**
  * Открывает камеру и распознавание, выключает их по signal.
- * onEvent получает события из stage.js и ещё failed с причиной отказа.
+ * onEvent получает события из stage.js, tap (нужна кнопка, см. watchdog.js) и failed с причиной отказа.
  */
 export async function startCamera({ canvas, items, signal, onEvent }) {
   if (signal.aborted) return; // экран закрыли раньше, чем загрузился этот файл
@@ -46,8 +47,14 @@ export async function startCamera({ canvas, items, signal, onEvent }) {
     const camera = sharpenCamera(signal);
     focusOnTap(canvas, camera);
     const options = { canvas, items, signal, camera, onEvent, fail };
-    const works = await launch(options) || await launch(options);
-    if (!works) fail(REASONS[camera.error?.name] ?? 'cameraStall', camera.error);
+    let outcome = await launch(options);
+    if (outcome === 'again') {
+      useSmallerFrame();
+      outcome = await launch(options);
+    }
+    if (outcome === 'started') return;
+    if (!camera.error && canReopen()) reopenPage();
+    else fail(REASONS[camera.error?.name] ?? 'cameraStall', camera.error);
   } catch (error) {
     fail('engine', error);
   }
@@ -65,7 +72,7 @@ async function askPermission() {
   stream.getTracks().forEach((track) => track.stop());
 }
 
-/** Одна попытка запуска. Отвечает true, если камера пошла или запуск уже не нужен. */
+/** Одна попытка: started — камера пошла или уже не нужна, again — стоит повторить, stuck — повторять незачем. */
 async function launch({ canvas, items, signal, camera, onEvent, fail }) {
   let answer;
   const result = new Promise((resolve) => { answer = resolve; });
@@ -76,32 +83,33 @@ async function launch({ canvas, items, signal, camera, onEvent, fail }) {
     onEvent(name, detail, content) {
       if (signal.aborted) return;
       if (name === 'lost' || (name === 'camera' && detail === 'hasVideo')) camera.focus();
-      if (name === 'started') answer(true);
-      if (name === 'camera' && detail === 'failed') answer(false);
+      if (name === 'started') answer('started');
+      if (name === 'camera' && detail === 'failed') answer('again');
       if (name === 'error') fail(detail.item ? 'asset' : 'unknown', detail.error);
       onEvent(name, detail, content);
     },
   });
   if (signal.aborted) { // пока всё загружалось, экран закрыли
     stop();
-    return true;
+    return 'started';
   }
-  const nudge = setTimeout(nudgeVideo, NUDGE_AFTER);
-  const giveUp = setTimeout(answer, RESTART_AFTER, false);
-  signal.addEventListener('abort', () => answer(true));
+  const dismiss = watchCamera({
+    askTap: (start) => onEvent('tap', start),
+    onStall: (canRetry) => answer(canRetry ? 'again' : 'stuck'),
+  });
+  signal.addEventListener('abort', () => answer('started'));
 
-  const works = await result;
-  clearTimeout(nudge);
-  clearTimeout(giveUp);
+  const outcome = await result;
+  dismiss();
   if (signal.aborted) {
     stop();
-  } else if (works) {
+  } else if (outcome === 'started') {
     signal.addEventListener('abort', stop);
   } else {
     stop();
     await new Promise((resolve) => { setTimeout(resolve, RESTART_PAUSE); });
   }
-  return works;
+  return outcome;
 }
 
 /** Коснулись экрана — камера наводится ещё раз, посередине мелькает кольцо. */
@@ -112,10 +120,4 @@ function focusOnTap(canvas, camera) {
     canvas.parentElement.querySelector('.ar-focus')?.remove();
     canvas.after(h('i', { class: 'ar-focus' }));
   });
-}
-
-/** Поток есть, а кадров нет: браузер не начал видео сам. */
-function nudgeVideo() {
-  const video = [...document.querySelectorAll('video')].find((element) => element.srcObject);
-  video?.play().catch(() => {});
 }

@@ -1,11 +1,11 @@
-const MAX_DENSITY = 2; // плотнее незачем: в кадре камеры столько деталей нет
+import { quality } from './quality.js';
 
 /**
  * Держит у холста столько точек, сколько нужно его месту на экране, и следит за поворотом телефона.
  * Пропорции холста и места обязаны совпадать, иначе картинка камеры вытянется.
  */
 export function fitCanvas(canvas, signal) {
-  const density = Math.min(devicePixelRatio, MAX_DENSITY);
+  const density = Math.min(devicePixelRatio, quality.density);
   const fit = () => {
     const width = Math.round(canvas.clientWidth * density);
     const height = Math.round(canvas.clientHeight * density);

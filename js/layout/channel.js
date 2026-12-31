@@ -6,7 +6,7 @@ import { reducedMotion } from '../lib/motion.js';
 import { savesData } from '../lib/network.js';
 import { addSources, playQuietly, watchVisible } from '../lib/video.js';
 
-const FILM = { address: 'https://www.youtube.com/watch?v=rKH_13XkzWY', title: 'This Magnet Is a Door', length: '1:07' };
+const FILM = { address: 'https://www.youtube.com/watch?v=rKH_13XkzWY', title: 'This Magnet Is a Door' };
 const OPEN_AT = 0.55; // дверь открывается, когда видна эта доля блока
 
 export function channelBlock() {
@@ -23,16 +23,12 @@ export function channelBlock() {
   h('span', { class: 'channel__play' }, icon('play')));
 
   return h('section', { class: 'channel', 'aria-labelledby': 'channel-title' },
-    h('div', { class: 'channel__copy' },
-      h('h2', { id: 'channel-title', class: 'site-footer__heading' }, t('Footer.channel')),
-      outerLink(CONTACTS.youtube, { class: 'poster-link channel__name' }, '@suvenar_com'),
-      h('p', { class: 'channel__text' }, t('Footer.channel_text')),
-      outerLink(`${CONTACTS.youtube}?sub_confirmation=1`, { class: 'text-link' }, t('Footer.channel_subscribe'))),
-    h('div', { class: 'channel__film' },
-      door,
-      h('div', { class: 'channel__caption' },
-        h('p', {}, h('b', { lang: 'en' }, FILM.title), ' ', h('span', { class: 'tabular' }, FILM.length)),
-        pauseButton(video, door))));
+    h('h2', { id: 'channel-title', class: 'site-footer__heading' }, t('Footer.channel')),
+    door,
+    h('div', { class: 'channel__caption' },
+      outerLink(CONTACTS.youtube, {}, '@suvenar_com'),
+      outerLink(`${CONTACTS.youtube}?sub_confirmation=1`, { class: 'text-link' }, t('Footer.channel_subscribe')),
+      pauseButton(video, door)));
 }
 
 function pauseButton(video, door) {

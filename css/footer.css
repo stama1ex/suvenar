@@ -133,10 +133,6 @@
   .site-footer__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .site-footer__contacts {
-    grid-column: 1 / -1;
-  }
 }
 
 @media (min-width: 1024px) {
@@ -149,16 +145,16 @@
   }
 
   .site-footer__grid {
-    grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr) minmax(0, 1fr);
-    gap: 4rem;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr) auto auto;
+    gap: 2.5rem;
+  }
+
+  .site-footer__contacts .poster-link {
+    font-size: 3.7vw;
   }
 
   .site-footer__brand + .site-footer__grid {
     padding-top: clamp(3.5rem, 6vw, 6rem);
-  }
-
-  .site-footer__contacts {
-    grid-column: auto;
   }
 
   /* Уже 1280px подпись стоит своей строкой, а права и ссылки делят следующую. */
@@ -176,6 +172,14 @@
 }
 
 @media (min-width: 1280px) {
+  .site-footer__grid {
+    gap: 4rem;
+  }
+
+  .site-footer__contacts .poster-link {
+    font-size: clamp(2.5rem, 4.4vw, 4.5rem);
+  }
+
   .site-footer__tagline {
     order: 0;
     grid-column: auto;

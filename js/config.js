@@ -74,6 +74,7 @@ export const catalogLink = (type) => `catalog.html?type=${type}`;
 
 // Ссылки шапки и меню. page совпадает с data-page у <body>.
 export const NAVIGATION = [
+  { page: 'services', href: 'services.html', key: 'Header.services' },
   { page: 'where-to-buy', href: 'where-to-buy.html', key: 'Header.where_to_buy' },
   { page: 'about', href: 'about.html', key: 'Site.nav.about' },
   { page: 'partnership', href: 'partnership.html', key: 'Header.partners' },

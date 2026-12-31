@@ -8,6 +8,7 @@ import { freeCanvas } from '../lib/webgl.js';
 import { keepAwake } from './awake.js';
 import { errorLayer, loadingLayer, scanLayer, showLayer } from './layers.js';
 import { savePhoto } from './photo.js';
+import { canRecover, isLost, whenVisible } from './recovery.js';
 import { createVoice } from './sound.js';
 
 const TIPS_AFTER = 8000; // столько ищем молча, потом даём советы
@@ -52,6 +53,7 @@ export function createScreen(items) {
     document.addEventListener('visibilitychange', onVisibility, { signal: session.signal });
     timers.push(setInterval(check, CHECK_EVERY));
     const { signal } = session;
+    canvas.addEventListener('webglcontextlost', () => onEvent('failed', 'unknown'), { signal });
     try {
       await start({ canvas, signal, onEvent });
     } catch (error) {
@@ -69,7 +71,16 @@ export function createScreen(items) {
     timers.forEach(clearTimeout);
     timers = [];
     element.querySelector('.ar-photo')?.remove();
-    freeCanvas(view.firstChild);
+    view.querySelectorAll('canvas').forEach(freeCanvas);
+  }
+
+  /** Холст погас: закрываем показ и начинаем его заново, как только на страницу смотрят. */
+  function recover() {
+    stop();
+    session = new AbortController(); // закроют окно, пока ждём, — stop() отменит и это
+    setState('loading');
+    loading.show(message, 0);
+    whenVisible(session.signal, () => again());
   }
 
   function openCamera() {
@@ -91,6 +102,12 @@ export function createScreen(items) {
 
   function onEvent(name, detail, content) {
     if (name === 'progress') loading.show(message, detail);
+    if (name === 'tap') {
+      loading.askTap(() => {
+        loading.show(message, 0.7);
+        detail();
+      });
+    }
     if (name === 'started' || name === 'lost') search();
     if (name === 'loading') {
       message = detail.name;
@@ -108,7 +125,9 @@ export function createScreen(items) {
       wantsPhoto = false; // холст можно прочитать только сразу после отрисовки
       savePhoto(view.firstChild, element);
     }
-    if (name === 'failed') {
+    if (name === 'failed' && isLost(view.firstChild) && canRecover()) {
+      recover();
+    } else if (name === 'failed') {
       const isCamera = element.dataset.mode === 'camera';
       stop();
       failure.show(detail, isCamera && detail !== 'webgl');

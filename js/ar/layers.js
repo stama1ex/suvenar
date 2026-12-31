@@ -3,6 +3,10 @@ import { LANGUAGES } from '../config.js';
 import { h, icon } from '../lib/dom.js';
 import { hapticTap } from '../lib/haptics.js';
 import { t } from '../lib/i18n.js';
+import { isInsideApp } from './device.js';
+
+// Причины, в которых чаще виновато приложение, открывшее ссылку, чем сам телефон.
+const APP_REASONS = ['permission', 'cameraStall', 'unsupported', 'noCamera', 'unknown'];
 
 const text = (key, values) => t(`ARViewer.${key}`, values);
 
@@ -20,9 +24,22 @@ function roundButton(iconName, label, onclick) {
 export function loadingLayer() {
   const label = h('p', { id: 'ar-loading', role: 'status' });
   const bar = h('div', { class: 'ar-bar', role: 'progressbar', 'aria-labelledby': 'ar-loading', 'aria-valuemin': 0, 'aria-valuemax': 100 }, h('i'));
+  const spinner = h('span', { class: 'ar-spinner', 'aria-hidden': 'true' });
+  const button = pill('camera', text('loading.tapButton'), null);
+  const waitForTap = (waits) => {
+    spinner.hidden = bar.hidden = waits;
+    button.hidden = !waits;
+  };
   return {
-    element: h('div', { class: 'ar-layer ar-loading' }, h('span', { class: 'ar-spinner', 'aria-hidden': 'true' }), label, bar),
+    element: h('div', { class: 'ar-layer ar-loading' }, spinner, label, bar, button),
+    /** Видео камеры телефон пускает только по нажатию: вместо полосы — просьба и кнопка. */
+    askTap(onTap) {
+      label.textContent = text('loading.tap');
+      button.onclick = onTap;
+      waitForTap(true);
+    },
     show(message, part) {
+      waitForTap(false);
       label.textContent = message;
       bar.setAttribute('aria-valuenow', Math.round(part * 100));
       bar.style.setProperty('--part', Math.max(0.08, part)); // пустая полоса выглядит как поломка
@@ -106,14 +123,16 @@ export function errorLayer({ onRetry, onPreview }) {
   const reason = h('p');
   const retry = pill('replay', text('error.retry'), onRetry);
   const preview = pill('', text('preview.button'), onPreview, 'pill--dark');
+  const app = h('div', { class: 'ar-error__app' }, h('b', {}, text('inapp.titleUnknown')), h('p', {}, text('inapp.text')));
   return {
     element: h('div', { class: 'ar-layer ar-error', role: 'alert' },
       h('span', { class: 'ar-error__icon' }, icon('camera')),
       h('p', { class: 'ar-error__title' }, text('error.title')),
-      reason, retry, preview),
+      reason, retry, preview, app),
     show(key, canPreview) {
       reason.textContent = text(`error.${key}`);
       preview.hidden = !canPreview;
+      app.hidden = !isInsideApp || !APP_REASONS.includes(key);
     },
   };
 }

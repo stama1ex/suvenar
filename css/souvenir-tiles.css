@@ -38,7 +38,7 @@
   display: block;
   margin-top: 0.4rem;
   font-size: 0.875rem;
-  color: var(--muted-foreground);
+  color: color-mix(in oklab, var(--foreground) 25%, var(--muted-foreground)); /* на плитке обычный серый бледноват */
   transition: color 250ms ease;
 }
 
@@ -110,7 +110,7 @@
 @media (hover: hover) {
   .souvenir-tile:hover {
     color: var(--primary-foreground);
-    background: var(--primary);
+    background: var(--primary-fill);
   }
 
   .souvenir-tile:hover .souvenir-tile__count {

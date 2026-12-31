@@ -198,6 +198,18 @@ html:has(.ar-window[open]) {
   color: rgb(255 255 255 / 0.7);
 }
 
+/* Ссылку открыло приложение, а не браузер. */
+.ar-error__app {
+  max-width: 24rem;
+  padding: 0.85rem 1rem;
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 0.1);
+}
+
+.ar-loading p {
+  max-width: 20rem;
+}
+
 @keyframes ar-focus {
   from {
     opacity: 0;

@@ -87,7 +87,7 @@ export function createLivingPrint(material, wake) {
       uniforms.uReveal.value += (goal - uniforms.uReveal.value) * speed;
       const share = this.share();
       uniforms.uLine.value = smooth(share, 0, 0.125) * (1 - smooth(share, 0.82, 1));
-      uniforms.uLineColor.value.set(mono ? '#ffffff' : '#a78bfa').multiplyScalar(2.4);
+      uniforms.uLineColor.value.set(mono ? '#ffffff' : '#c585ed').multiplyScalar(2.4);
     },
 
     dispose() {

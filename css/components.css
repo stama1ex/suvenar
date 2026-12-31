@@ -16,7 +16,7 @@
   text-align: center;
   text-transform: uppercase;
   color: var(--primary-foreground);
-  background: var(--primary);
+  background: var(--primary-fill);
   transition: scale 160ms var(--ease), color 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
 }
 
@@ -81,7 +81,7 @@
   line-height: 1.125rem;
   text-align: center;
   color: var(--primary-foreground);
-  background: var(--primary);
+  background: var(--primary-fill);
   box-shadow: 0 0 0 2px var(--background);
 }
 

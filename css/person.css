@@ -29,7 +29,7 @@
   justify-items: center;
   min-width: 0;
   overflow: hidden;
-  background: radial-gradient(circle, color-mix(in oklch, var(--primary-foreground) 26%, transparent) 1px, transparent 1.5px) 0 0 / 24px 24px var(--primary);
+  background: radial-gradient(circle, color-mix(in oklch, var(--primary-foreground) 26%, transparent) 1px, transparent 1.5px) 0 0 / 24px 24px var(--primary-fill);
 }
 
 .person__field img {
@@ -38,38 +38,107 @@
   margin-top: 2.25rem;
 }
 
-.contact-links {
-  display: grid;
-  gap: 1.75rem 2.5rem;
+/* Телефон, почта и адрес — строками во всю колонку: подпись слева, значение крупно. */
+.contact-direct li > * {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1.5rem;
+  padding-block: 1.1rem;
+  border-bottom: 1px solid var(--border);
+  transition: border-color 180ms ease;
 }
 
-.contact-links dt {
-  margin-bottom: 0.5rem;
-  font-size: 0.9375rem;
+.contact-direct li:first-child > * {
+  padding-top: 0;
+}
+
+.contact-direct span {
+  flex: 0 0 100%;
+  font-size: 1.0625rem;
   color: var(--muted-foreground);
 }
 
-.contact-links dd {
+.contact-direct b {
+  min-width: 0;
   font-family: var(--font-poster);
-  font-size: clamp(2rem, 1.5rem + 1.7vw, 3.25rem);
+  font-size: clamp(2.25rem, 1.5rem + 2.4vw, 3.75rem);
   font-weight: 900;
-  line-height: 0.95;
+  line-height: 1;
   letter-spacing: -0.005em;
   overflow-wrap: anywhere;
   font-variant-numeric: tabular-nums;
+  transition: color 180ms ease;
 }
 
-/* Подчёркивание выезжает слева. */
-.contact-links a {
-  display: inline-block;
-  max-width: 100%;
-  padding-bottom: 10px;
-  background: linear-gradient(var(--primary), var(--primary)) 0 100% / 0 2px no-repeat;
-  transition: background-size 240ms ease-out, color 180ms ease;
+/* Соцсети — обычным шрифтом и в ряд: рядом с телефоном они второстепенны. */
+.contact-social {
+  display: grid;
+  gap: 0.25rem 2rem;
+  margin-top: 1.5rem;
 }
 
-.contact-links a:focus-visible {
-  background-size: 100% 2px;
+.contact-social a {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.85rem;
+  min-height: 44px;
+  padding-block: 0.4rem;
+}
+
+.contact-social .icon {
+  grid-row: span 2;
+  width: 1.5rem;
+  height: 1.5rem;
+  color: var(--primary);
+}
+
+.contact-social span {
+  font-size: 0.9375rem;
+  line-height: 1.3;
+  color: var(--muted-foreground);
+}
+
+.contact-social b {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+  transition: color 180ms ease;
+}
+
+/* Услуга: слова и картинка, вся карточка — ссылка. */
+.contact-service {
+  display: grid;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.contact-service__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.contact-service .headline {
+  font-size: clamp(2rem, 1.5rem + 1.5vw, 2.75rem);
+  line-height: 0.98;
+  transition: color 180ms ease;
+}
+
+.contact-service__copy > span:not(.text-link) {
+  max-width: 26rem;
+  font-size: 1.0625rem;
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+}
+
+.contact-service img {
+  order: -1;
+  width: 100%;
+  border-radius: 1rem;
 }
 
 .contact-map {
@@ -84,23 +153,32 @@
   border-radius: var(--radius);
 }
 
-.big-rows li {
-  padding-block: 1.2rem;
-  font-size: clamp(1.75rem, 1.3rem + 1.5vw, 2.75rem);
-  line-height: 0.95;
+@media (max-width: 1023.98px) {
+  .contact-direct,
+  .contact-service {
+    margin-top: 0.75rem;
+  }
 }
 
-.big-rows li + li {
-  border-top: 1px solid var(--border);
-}
+@media (min-width: 640px) {
+  .contact-direct span {
+    flex-basis: 7rem;
+  }
 
-.big-rows li:first-child {
-  padding-top: 0;
+  .contact-social {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 2rem;
+  }
 }
 
 @media (min-width: 768px) {
-  .contact-links {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .contact-service {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 2.5rem;
+  }
+
+  .contact-service img {
+    order: 0;
   }
 }
 
@@ -130,8 +208,13 @@
 }
 
 @media (hover: hover) {
-  .contact-links a:hover {
+  .contact-direct a:hover {
+    border-color: var(--primary);
+  }
+
+  .contact-direct a:hover b,
+  .contact-social a:hover b,
+  .contact-service:hover b {
     color: var(--primary);
-    background-size: 100% 2px;
   }
 }

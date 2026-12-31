@@ -1,0 +1,106 @@
+/* Полоса «Оживим и вашу картинку» на главной. Стол гаснет в фон страницы, и краёв у полосы не видно. */
+
+.services-band {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--foreground);
+  background: var(--background);
+}
+
+.services-band > .alive {
+  --width: 185cqw;
+  --left: calc(54cqw - var(--width) * var(--at-x));
+  --fade-right: 0%;
+  height: 104vw;
+}
+
+.services-band__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding-bottom: 4rem;
+}
+
+.services-band__title {
+  font-size: min(calc(var(--col) / var(--word-em)), 16.5vw, 7rem);
+}
+
+.services-band__copy p {
+  max-width: 30rem;
+  font-size: 1.0625rem;
+  color: var(--muted-foreground);
+  text-wrap: pretty;
+}
+
+@media (max-width: 639.98px) {
+  .services-band .button {
+    width: 100%;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .services-band > .alive {
+    --width: 122cqw;
+    --fade-right: 16%;
+    height: 68vw;
+  }
+}
+
+/* На компьютере сцена занимает всю полосу, текст лежит слева поверх неё. */
+@media (min-width: 1024px) {
+  .services-band {
+    display: grid;
+    align-items: center;
+    min-height: clamp(34rem, 50vw, 54rem);
+  }
+
+  /* Тень телефона длиннее полосы: на тёмной странице обрезаем её только по бокам. */
+  :is(.dark, .mono) .services-band,
+  :is(.dark, .mono) .services-band > .alive {
+    overflow: clip visible;
+  }
+
+  .services-band > .alive {
+    --width: max(100cqw, min(177.8cqh, 112cqw));
+    --left: calc(102cqw - var(--width));
+    --body: min(calc(var(--width) * var(--phone)), 42cqh);
+    --fade-left: 30%;
+    --fade-top: 18cqh;
+    --fade-bottom: 9cqh;
+    position: absolute;
+    inset: 0;
+    height: auto;
+  }
+
+  .services-band .container {
+    width: 100%;
+    pointer-events: none; /* мышь над пустым местом рядом с текстом ведёт телефон */
+  }
+
+  .services-band__copy {
+    gap: 1.75rem;
+    width: min(39vw, 38rem);
+    padding-block: 3rem;
+    pointer-events: auto;
+  }
+
+  .services-band__title {
+    font-size: min(calc(39vw / var(--word-em)), 7.6vw, 7.5rem);
+  }
+
+  .services-band__copy p {
+    max-width: min(26rem, 31vw);
+    font-size: 1.125rem;
+  }
+}
+
+/* Дальше снимок отсчитываем от текста: на большом мониторе колонка отходит от края, и мелки легли бы на строки. */
+@media (min-width: 1280px) {
+  .services-band > .alive {
+    --text-end: calc(max(0px, (100cqw - var(--page)) / 2) + var(--gutter) + min(26rem, 31vw) + 1.25rem);
+    --width: calc((100cqw - var(--text-end)) / 0.665);
+    --left: calc(var(--text-end) - var(--width) * 0.335);
+  }
+}

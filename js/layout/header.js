@@ -39,11 +39,10 @@ export function renderHeader(header) {
         h('span', { class: 'site-header__divider', 'aria-hidden': 'true' }),
         h('a', {
           href: 'request.html',
-          class: 'icon-button',
+          class: 'bar-button',
           title: t('Site.nav.request'),
-          'aria-label': t('Site.nav.request'),
           'aria-current': currentPage === 'request' && 'page',
-        }, icon('list'), requestCount()),
+        }, icon('list'), h('span', { class: 'bar-button__label' }, t('Site.nav.request')), requestCount()),
         themeMenu(),
         languageMenu())),
     panel,

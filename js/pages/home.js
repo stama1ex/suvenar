@@ -10,6 +10,7 @@ import { startHow } from '../home/how.js';
 import { startInstall } from '../home/install.js';
 import { startShowcase } from '../home/showcase.js';
 import { startTry } from '../home/try.js';
+import { startStillScene } from '../services/alive-scene.js';
 import { loadCities } from '../shops/cities.js';
 import { shopMap } from '../shops/map.js';
 
@@ -21,6 +22,7 @@ startHero(document.querySelector('.hero'));
 startHow(document.querySelector('#how'));
 startTry(document.querySelector('#try'));
 startArDemo(document.querySelectorAll('a[href="ar.html?show=m01"]'));
+startStillScene(document.querySelector('.services-band .alive'));
 startInstall(document.querySelector('#install'));
 // Части страницы независимы: если одна не загрузилась, остальные работают.
 for (const part of [renderNumbers(), startShowcase(document.querySelector('.make__core')), renderShops()]) {

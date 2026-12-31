@@ -165,6 +165,11 @@
     flex-basis: 7rem;
   }
 
+  .contact-direct b {
+    flex: 1; /* длинный адрес переносится в своей колонке, а не под подпись */
+    text-wrap: balance;
+  }
+
   .contact-social {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     margin-top: 2rem;

@@ -10,8 +10,8 @@ export const CONTACTS = {
   youtube: 'https://www.youtube.com/@suvenar_com',
 };
 
-// Адрес офиса: { text: 'str. …, Chișinău', at: [широта, долгота] }. Пока его нет, показываем страну.
-export const ADDRESS = null;
+// Где офис на карте: широта и долгота. Сам адрес на трёх языках лежит в переводах, Site.contacts.office.
+export const OFFICE = [46.18418, 28.76791];
 
 // Проект Supabase, куда уходят заявки. Ключ только публичный (sb_publishable_… или anon).
 export const SUPABASE_URL = '';

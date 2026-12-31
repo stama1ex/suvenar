@@ -536,7 +536,7 @@
     "contacts": {
       "phone": "Telefon",
       "address": "Adresă",
-      "country": "Republica Moldova",
+      "office": "str. Lenin 147, satul Tomai, UTA Găgăuzia, Republica Moldova",
       "map": "Pe hartă",
       "map_title": "Harta sediului",
       "open_map": "Deschideți în hărți"
@@ -589,7 +589,7 @@
       "services_1": "Orice server vede adresa IP și tipul browserului care îi cere o pagină. Site-ul folosește:",
       "services_2": "GitHub Pages: găzduiește paginile, imaginile și scenele 3D;",
       "services_3": "Supabase: primește cererile din formular;",
-      "services_4": "OpenStreetMap: afișează harta de pe pagina de contacte, dacă este publicată adresa.",
+      "services_4": "OpenStreetMap: afișează harta de pe pagina de contacte.",
       "services_5": "Linkurile spre Google Maps, Librarius, YouTube, Instagram și Telegram duc pe site-urile lor, unde se aplică regulile lor.",
       "rights_title": "Drepturile dumneavoastră",
       "rights_1": "Puteți afla ce date avem despre dumneavoastră, le puteți corecta, șterge sau vă puteți retrage acordul. Scrieți la info@suvenar.com: răspundem în 30 de zile.",

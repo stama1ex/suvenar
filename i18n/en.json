@@ -536,7 +536,7 @@
     "contacts": {
       "phone": "Phone",
       "address": "Address",
-      "country": "Republic of Moldova",
+      "office": "147 Lenin Street, Tomai, Gagauzia, Republic of Moldova",
       "map": "On the map",
       "map_title": "Office map",
       "open_map": "Open in maps"
@@ -589,7 +589,7 @@
       "services_1": "Any server sees the IP address and browser type that request a page. The site uses:",
       "services_2": "GitHub Pages, which serves the pages, images and 3D scenes;",
       "services_3": "Supabase, which receives the requests from the form;",
-      "services_4": "OpenStreetMap, which shows the map on the contacts page if an address is published there.",
+      "services_4": "OpenStreetMap, which shows the map on the contacts page.",
       "services_5": "Links to Google Maps, Librarius, YouTube, Instagram and Telegram lead to their own sites, where their rules apply.",
       "rights_title": "Your rights",
       "rights_1": "You can find out what data we hold about you, correct it, have it deleted or withdraw your consent. Write to info@suvenar.com: we reply within 30 days.",

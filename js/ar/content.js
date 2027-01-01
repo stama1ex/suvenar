@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { firstFrame } from '../lib/video.js';
 import { asset } from './engine.js';
+import { retry } from './wait.js';
 
 /** Свет для моделей. Один и тот же с камерой и без неё, чтобы сувенир выглядел одинаково. */
 export function addLight(scene) {
@@ -118,10 +119,9 @@ async function silhouette(src) {
 }
 
 async function buildModel(item, print, group, onProgress) {
-  const load = () => new GLTFLoader().loadAsync(asset(item.model), ({ loaded, total }) => {
+  const gltf = await retry(() => new GLTFLoader().loadAsync(asset(item.model), ({ loaded, total }) => {
     if (total) onProgress(loaded / total);
-  });
-  const gltf = await load().catch(load); // мобильная сеть моргнула — качаем ещё раз
+  }));
   const model = gltf.scene;
   model.traverse((node) => {
     if (node.isMesh) node.frustumCulled = false; // коробка скелетной модели врёт, части пропадали бы

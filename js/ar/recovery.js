@@ -3,7 +3,6 @@ import { easeGraphics } from './quality.js';
 
 const MAX_LOSSES = 2;
 const LOSS_WINDOW = 60_000;
-const PAUSE = 400; // за это время телефон освобождает камеру и память
 
 let losses = [];
 
@@ -17,16 +16,4 @@ export function canRecover() {
   losses.push(now);
   if (!document.hidden) easeGraphics(); // у страницы в фоне память отбирают не за тяжесть
   return true;
-}
-
-/** Зовёт callback, когда на страницу смотрят: в фоне камеру не дадут. */
-export function whenVisible(signal, callback) {
-  let timer = 0;
-  const wait = () => {
-    clearTimeout(timer);
-    if (!document.hidden) timer = setTimeout(callback, PAUSE);
-  };
-  document.addEventListener('visibilitychange', wait, { signal });
-  signal.addEventListener('abort', () => clearTimeout(timer));
-  wait();
 }

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
-import { loadEngine, loadTargets } from './engine.js';
+import { waitInBackground } from './background.js';
 import { addLight, buildContent } from './content.js';
+import { loadEngine, loadTargets } from './engine.js';
 import { fitCanvas } from './fit-canvas.js';
 
 const KEEP_LOADED = 2; // сколько собранных сувениров держим в памяти телефона
@@ -8,7 +9,8 @@ const KEEP_LOADED = 2; // сколько собранных сувениров �
 /**
  * Запускает камеру и распознавание. onEvent получает:
  * camera (requesting | hasStream | hasVideo | failed), started, found, loading, progress, shown, lost,
- * rendered (кадр только что нарисован), error.
+ * rendered (кадр только что нарисован), resumed (камера пошла после паузы), error.
+ * Возвращает { stop, pause, resume }.
  */
 export async function startStage({ canvas, items, signal, onEvent }) {
   const [XR8, targets] = await Promise.all([loadEngine(), loadTargets(items)]);
@@ -82,6 +84,7 @@ export async function startStage({ canvas, items, signal, onEvent }) {
       active?.content?.update(delta);
     },
     onRender: () => onEvent('rendered'),
+    onResume: () => onEvent('resumed'),
     onCameraStatusChange: ({ status }) => onEvent('camera', status),
     onException: (error) => onEvent('error', { error }),
     listeners: [
@@ -115,6 +118,8 @@ export async function startStage({ canvas, items, signal, onEvent }) {
     ],
   };
 
+  await waitInBackground();
+  if (signal.aborted) return null;
   fitCanvas(canvas, signal); // размер холста движку нужен до run
   XR8.XrController.configure({ imageTargetData: targets.map(({ target }) => target), disableWorldTracking: true });
   XR8.addCameraPipelineModules([
@@ -125,9 +130,13 @@ export async function startStage({ canvas, items, signal, onEvent }) {
   ]);
   XR8.run({ canvas, allowedDevices: XR8.XrConfig.device().ANY });
 
-  return () => {
-    XR8.stop();
-    XR8.clearCameraPipelineModules();
-    for (const slot of slots.values()) slot.content?.dispose();
+  return {
+    pause: () => XR8.pause(),
+    resume: () => XR8.resume(),
+    stop() {
+      XR8.stop();
+      XR8.clearCameraPipelineModules();
+      for (const slot of slots.values()) slot.content?.dispose();
+    },
   };
 }

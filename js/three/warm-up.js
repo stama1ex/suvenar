@@ -9,11 +9,17 @@ const PATIENCE = 6000; // мс: дольше не ждём, пусть лучш�
 /** Собирает всё, что нужно сцене: сначала отражения, потом материалы, потом картинки. */
 export async function warmUp(renderer, scene, camera) {
   const release = await warmReflections(renderer, scene.environment);
-  const materials = [...renderer.compile(scene, camera)];
+  const materials = renderer.compile(scene, camera);
   release();
-  await whenBuilt(renderer, materials);
+  await finish(renderer, scene, materials);
+}
 
-  const textures = materialsOf(scene).flatMap((material) => Object.values(material)).filter((value) => value?.isTexture);
+/** То же для модели, которую добавили в готовую сцену позже. */
+export const warmUpModel = (renderer, model, camera, scene) => finish(renderer, model, renderer.compile(model, camera, scene));
+
+async function finish(renderer, root, materials) {
+  await whenBuilt(renderer, [...materials]);
+  const textures = materialsOf(root).flatMap((material) => Object.values(material)).filter((value) => value?.isTexture);
   for (const texture of new Set(textures)) {
     await breathe(); // по одной: между ними страница успевает прокрутиться
     renderer.initTexture(texture);

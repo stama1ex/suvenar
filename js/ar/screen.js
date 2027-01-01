@@ -8,12 +8,14 @@ import { freeCanvas } from '../lib/webgl.js';
 import { keepAwake } from './awake.js';
 import { errorLayer, loadingLayer, scanLayer, showLayer } from './layers.js';
 import { savePhoto } from './photo.js';
-import { canRecover, isLost, whenVisible } from './recovery.js';
+import { canRecover, isLost } from './recovery.js';
 import { createVoice } from './sound.js';
+import { whenVisible } from './wait.js';
 
 const TIPS_AFTER = 8000; // столько ищем молча, потом даём советы
 const ROTATE_HINT = 4500;
 const CHECK_EVERY = 250; // как часто сверяем голос с клипом
+const RECOVER_PAUSE = 400; // за это время телефон освобождает камеру и память
 
 export function createScreen(items) {
   const voice = createVoice(() => refresh());
@@ -36,6 +38,7 @@ export function createScreen(items) {
   let again = openCamera; // что повторить по кнопке «Ещё раз»
   let message = '';
   let wantsPhoto = false;
+  let isAway = false; // страницу свернули, и камера ещё не вернулась
   const seen = new Set(); // какие сувениры камера уже находила
   let timers = [];
 
@@ -43,6 +46,7 @@ export function createScreen(items) {
   async function begin(mode, firstMessage, start) {
     stop();
     session = new AbortController();
+    isAway = false;
     const canvas = h('canvas');
     view.replaceChildren(canvas);
     element.dataset.mode = mode;
@@ -80,7 +84,8 @@ export function createScreen(items) {
     session = new AbortController(); // закроют окно, пока ждём, — stop() отменит и это
     setState('loading');
     loading.show(message, 0);
-    whenVisible(session.signal, () => again());
+    const { signal } = session;
+    whenVisible(RECOVER_PAUSE).then(() => signal.aborted || again());
   }
 
   function openCamera() {
@@ -116,10 +121,16 @@ export function createScreen(items) {
     }
     if (name === 'shown') {
       shown = { item: detail, content };
+      if (document.hidden || isAway) content.pause(); // загрузился, пока страницу свернули
       refresh();
       setState('shown');
       if (element.dataset.mode === 'preview') hintRotation();
       else feel(detail);
+    }
+    if (name === 'away') isAway = true;
+    if (name === 'resumed') {
+      isAway = false;
+      onVisibility();
     }
     if (name === 'rendered' && wantsPhoto) {
       wantsPhoto = false; // холст можно прочитать только сразу после отрисовки
@@ -164,7 +175,7 @@ export function createScreen(items) {
 
   /** Держит голос вместе с клипом и показывает «Ещё раз», когда рассказ кончился. */
   function check() {
-    if (!shown || document.hidden) return;
+    if (!shown || document.hidden || isAway) return;
     voice.follow(shown.item, shown.content);
     show.replay.hidden = !shown.content.ended;
   }
@@ -191,7 +202,7 @@ export function createScreen(items) {
     if (document.hidden) {
       shown.content.pause();
       voice.pause();
-    } else {
+    } else if (!isAway) {
       shown.content.play();
     }
   }

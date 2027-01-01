@@ -9,7 +9,7 @@ Adresa site-ului: https://tja.suvenar.com
 
 ## Ce poate face vizitatorul
 
-- caută un suvenir în catalog (145 de modele, 5 categorii), cu sau fără diacritice;
+- caută un suvenir în catalog (146 de modele, 5 categorii), cu sau fără diacritice;
 - adună suvenirurile în coș și trimite o cerere, fără cont și fără parolă;
 - găsește magazinul cel mai apropiat (79 de puncte de vânzare în 26 de localități);
 - rotește un magnet în 3D și vede cum funcționează realitatea augmentată;
@@ -50,7 +50,7 @@ Camera se deschide numai prin `https` sau pe `localhost`.
 | Bibliotecă | Versiune | Licență | Pentru ce |
 |---|---|---|---|
 | [Three.js](https://threejs.org) | 0.182.0 | MIT | afișarea modelelor 3D ale suvenirurilor |
-| Draco, parte din pachetul Three.js | din Three.js 0.182.0 | Apache 2.0 | despachetarea modelelor 3D comprimate |
+| Draco și meshopt, parte din pachetul Three.js | din Three.js 0.182.0 | Apache 2.0, MIT | despachetarea modelelor 3D comprimate |
 | [8th Wall](https://8thwall.org) | 0.1.0-sd.2 | MIT | recunoașterea suvenirului în imaginea camerei; conține un modul WebAssembly |
 
 **Three.js și 8th Wall au fost permise în scris de organizatorii competiției, la 29.12.2026.**

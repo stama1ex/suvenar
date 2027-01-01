@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { retry } from './wait.js';
 
 export const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
 
@@ -26,17 +27,21 @@ export function loadEngine() {
 export async function loadTargets(items) {
   const loaded = await Promise.all(items.map(async (item) => {
     try {
-      const data = await (await fetch(asset(item.target))).json();
-      const image = new Image();
-      image.src = asset(data.target.imagePath);
-      await image.decode();
-      return { item, layout: printLayout(data.layout), target: { ...data.target, imagePath: image.src } };
+      return await retry(() => loadTarget(item));
     } catch (error) {
       console.warn('Метка пропущена:', item.id, error);
       return null;
     }
   }));
   return loaded.filter(Boolean);
+}
+
+async function loadTarget(item) {
+  const { layout, target } = await (await fetch(asset(item.target))).json();
+  const image = new Image();
+  image.src = asset(target.imagePath);
+  await image.decode();
+  return { item, layout: printLayout(layout), target: { ...target, imagePath: image.src } };
 }
 
 /** Где печать лежит внутри метки 3:4. Единица измерения — длинная сторона метки. */

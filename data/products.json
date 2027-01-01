@@ -629,7 +629,7 @@
    "image": {
     "src": "img/products/m02.webp",
     "thumb": "img/products/m02.480.webp",
-    "w": 958,
+    "w": 953,
     "h": 1000
    }
   },
@@ -646,7 +646,7 @@
     "src": "img/products/m03.webp",
     "thumb": "img/products/m03.480.webp",
     "w": 1000,
-    "h": 959
+    "h": 969
    }
   },
   {
@@ -661,7 +661,7 @@
    "image": {
     "src": "img/products/m04.webp",
     "thumb": "img/products/m04.480.webp",
-    "w": 846,
+    "w": 850,
     "h": 1000
    }
   },
@@ -677,7 +677,7 @@
    "image": {
     "src": "img/products/m05.webp",
     "thumb": "img/products/m05.480.webp",
-    "w": 941,
+    "w": 943,
     "h": 1000
    }
   },
@@ -709,7 +709,7 @@
    "image": {
     "src": "img/products/m07.webp",
     "thumb": "img/products/m07.480.webp",
-    "w": 745,
+    "w": 733,
     "h": 1000
    }
   },
@@ -726,7 +726,7 @@
     "src": "img/products/m08.webp",
     "thumb": "img/products/m08.480.webp",
     "w": 1000,
-    "h": 823
+    "h": 821
    }
   },
   {
@@ -774,7 +774,7 @@
     "src": "img/products/m11.webp",
     "thumb": "img/products/m11.480.webp",
     "w": 1000,
-    "h": 697
+    "h": 696
    }
   },
   {
@@ -822,7 +822,7 @@
     "src": "img/products/m14.webp",
     "thumb": "img/products/m14.480.webp",
     "w": 1000,
-    "h": 891
+    "h": 880
    }
   },
   {
@@ -854,7 +854,23 @@
     "src": "img/products/m16.webp",
     "thumb": "img/products/m16.480.webp",
     "w": 1000,
-    "h": 803
+    "h": 782
+   }
+  },
+  {
+   "number": "M16.1",
+   "section": "magnets",
+   "group": 1,
+   "name": {
+    "ro": "Păstoriță găgăuză",
+    "ru": "Гагаузский пастушок",
+    "en": "Gagauz shepherdess"
+   },
+   "image": {
+    "src": "img/products/m16-1.webp",
+    "thumb": "img/products/m16-1.480.webp",
+    "w": 1000,
+    "h": 782
    }
   },
   {
@@ -1302,7 +1318,7 @@
     "src": "img/products/m46.webp",
     "thumb": "img/products/m46.480.webp",
     "w": 1000,
-    "h": 725
+    "h": 718
    }
   },
   {

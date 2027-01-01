@@ -28,7 +28,7 @@
   position: absolute;
   inset: 0;
   overflow: hidden;
-  background: url('data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBQCdASogABsAPt1irE8opaSiKAqpEBuJQBjeu4FwPLNqTvpki5YqPgGBZQOGugPgaoUXd6AAAP78/8nuR98em1JrGNmK4sX8dSlGfcSUQN4Q8aZnPQR189ZraZDBRx9FOTkpgYXiGoRADcj4v9La3VDkrab+7Kl9IkGa4CIWJze6gDVUlzAcWP0k7HQaKOKM1xyra/Ex/CbOJhv3SwL6hwLfZ40MsqQEeo+wLx++v6HnMEqWMroDX0e4NkY1iu282yJwZC1XhAqIP85ulgK9kymclgk9Wi7QXVYQ3N6y9m8k8HKuHCkt7xWk4wdLMAA=') center / cover no-repeat;
+  background: url('data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABQBQCdASogABsAPsVSn0unpKKhsAwA8BiJZAC/OYwpLbUq4uptCSFezJ4JHrxq1xaBeoAA/v6Hp4hOpOQnvPZKRv2DnSqWOAqNMgeoIwyQ/PtQ9kg5DoXOouvL8k+kiOx8FPleOKdV1qsmM/1lNCH0nvzbSWtzqRz1RaCY2moQ9GXz0A7uFnI7toSrBgjt22IgdmpyasNManlqT4s1D58MmYtW/8F4mPsfmIao72sFtZrAr7Zch8DtI/2YTQxArQAAAA==') center / cover no-repeat;
   -webkit-mask-image: linear-gradient(to bottom, #000 50%, rgb(0 0 0 / 0.5) 72%, transparent 98%);
   mask-image: linear-gradient(to bottom, #000 50%, rgb(0 0 0 / 0.5) 72%, transparent 98%);
 }
@@ -140,13 +140,15 @@
   }
 
   .hero__picture {
-    background-image: url('data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACwBQCdASoYAB4APt1epkyopSOiMAgBEBuJagDE2ywTmAv9gcSZT9YUVEKr9stqxdubvTEZSgAA/vKbNj2kH5gncP9YlamUL6qq1E0bbGKx5KQbIBe2DJMsAUvXF9/bfW1jAkynm5TKnBTDilpX5rAv/8s9BL5iymWH065N4AL9u9EzGIfMsVSZGG3/90HvpacCtEuDucKHGbWqqT53YNPoRX6vkAsn6roV1uUthtH236AaYvVtg1qZjWWuvJxlhdQ/E40mbmfYnYRO5wHLWkCsgEPPKZZK3MRk+fdpNF23MghrYN+gLYaKf+z/noj5lOP5+w4BQlWZLu/Z3zZz3sHEfAYdwAAA');
+    background-image: url('data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAACQBgCdASogACgAPslUoEunpKMhtVgIAPAZCWIAgvIR7sHS5GQEwoHux9+GrIoJsW6yM7ZqsQtjU2bjBB0AAP75D8lmx1gQaVq3BTh/HAT2nAmSVwQXHd5rZ3RUJRwUgGuzeZALIKin+BzRTax7o1xWAe+TLSlspssWgZmYNVz0XSQReVouWpKMO7mcsMJiZ3Oiu/jcHnsa+OrZI0W38zfPQeK0IXREv6A9iw6NQYXw4y5JdLxX4naM3DQy1IbDTDECET+bINFVZXDNR/TbGUEDsEcES74o+Lf/c+WEybZeWQFgwaf70gAA');
   }
 }
 
 @media (min-width: 1024px) {
   .hero {
-    min-height: clamp(34rem, calc(100svh - 4rem), 70rem);
+    --hero-height: clamp(34rem, calc(100svh - 4rem), clamp(70rem, 52.5vw, 84rem));
+    --title-width: min(52vw, calc(47.5rem + 2.7vw)); /* от края колонки до сувенира и чуть поверх него */
+    min-height: var(--hero-height);
     padding-bottom: 0;
   }
 
@@ -192,7 +194,7 @@
   }
 
   .hero__title {
-    font-size: clamp(4.25rem, min(calc(min(52vw, 72rem) / var(--word-em)), calc((100svh - 19rem) / 2.85)), 20rem);
+    font-size: clamp(4.25rem, min(calc(var(--title-width) / var(--word-em)), calc((100svh - 19rem) / 2.85)), 20rem);
   }
 
   .hero__lead {
@@ -225,5 +227,21 @@
 @media (min-width: 1024px) and (max-width: 1279.98px) {
   .hero__title {
     font-size: clamp(4.25rem, min(calc(50vw / var(--word-em)), calc((100svh - 21rem) / 2.9)), 19rem);
+  }
+}
+
+/* Шире Full HD. Кадр держит свою пропорцию, иначе на сверхшироком экране срезало бы верх и низ телефона.
+   Сувенир остаётся у заголовка, а правый край кадра, если он не дошёл до края окна, гаснет. */
+@media (min-width: 1921px) {
+  .hero__frame {
+    --frame-width: min(66%, calc(var(--hero-height) * 1.36));
+    right: auto;
+    left: calc(52.74% - 0.284 * var(--frame-width));
+    width: var(--frame-width);
+  }
+
+  .hero__picture {
+    --fade: clamp(0px, calc(47vw - var(--hero-height) * 0.98), 14rem);
+    --side: linear-gradient(to right, transparent, rgb(0 0 0 / 0.45) 15%, #000 36%, #000 calc(100% - var(--fade)), transparent calc(100% + 1px));
   }
 }

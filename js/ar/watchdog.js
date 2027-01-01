@@ -7,6 +7,8 @@ const HELP_AFTER = 3000;
 const GIVE_UP_AFTER = 10_000;
 const NO_FRAMES_AFTER = isAndroid ? 5000 : GIVE_UP_AFTER; // там пустая камера сама не оживает, ждать незачем
 
+const DOT = { display: 'block', position: 'fixed', left: 0, bottom: 0, width: '2px', height: '2px', opacity: 0.01 };
+
 const HAS_NOTHING = 0; // video.readyState: ни размера, ни кадра
 const HAS_FRAME = 2;
 
@@ -37,6 +39,7 @@ export function watchCamera({ askTap, onStall }) {
   function help(video) {
     isHelped = true;
     if (video.readyState === HAS_NOTHING) { // камера открыта, а видео о ней не знает: подключаем ещё раз
+      if (isAndroid) Object.assign(video.style, DOT); // спрятанному видео телефон может не слать кадры
       const stream = video.srcObject;
       video.srcObject = null;
       video.srcObject = stream;

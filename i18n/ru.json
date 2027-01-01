@@ -174,7 +174,7 @@
     "contact": "Связь",
     "back_to_top": "Наверх",
     "company": "Компания",
-    "copyright": "© 2026 suvenar.com. Все права защищены.",
+    "copyright": "© {year} suvenar.com. Все права защищены.",
     "terms": "Условия использования",
     "privacy": "Политика конфиденциальности"
   },

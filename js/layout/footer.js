@@ -56,7 +56,7 @@ const column = (title, links) => h('nav', { 'aria-label': title },
 
 function legalRow() {
   return h('div', { class: 'site-footer__legal' },
-    h('p', {}, t('Footer.copyright')),
+    h('p', {}, t('Footer.copyright', { year: new Date().getFullYear() })),
     h('p', { class: 'site-footer__tagline' }, t('Footer.tagline')),
     h('p', { class: 'site-footer__links' },
       h('a', { href: 'terms.html' }, t('Footer.terms')),

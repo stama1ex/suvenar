@@ -4,7 +4,7 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { HDRLoader } from 'three/addons/loaders/HDRLoader.js';
 
-const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
+export const asset = (path) => new URL(`../../${path}`, import.meta.url).href;
 
 /** Загружает модели, сжатые Draco. Возвращает их сцены в том же порядке. */
 export async function loadModels(...paths) {
@@ -42,7 +42,10 @@ export function materialsOf(root) {
 
 /** Освобождает всё, что сцена заняла в видеокарте. */
 export function disposeScene(scene) {
-  scene.traverse((node) => node.geometry?.dispose());
+  scene.traverse((node) => {
+    node.geometry?.dispose();
+    node.skeleton?.dispose();
+  });
   for (const material of materialsOf(scene)) {
     for (const value of Object.values(material)) if (value?.isTexture) value.dispose();
     material.dispose();

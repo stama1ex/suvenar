@@ -1,6 +1,7 @@
 // Камера для AR: проверки до запуска, понятные причины отказа и повторный запуск, если камера молчит.
 import { h } from '../lib/dom.js';
 import { hasAnyWebGL } from '../lib/webgl.js';
+import { onBackground, releaseInBackground } from './background.js';
 import { loadEngine } from './engine.js';
 import { useSmallerFrame } from './quality.js';
 import { canReopen, reopenPage } from './reopen.js';
@@ -21,7 +22,8 @@ const REASONS = {
 
 /**
  * Открывает камеру и распознавание, выключает их по signal.
- * onEvent получает события из stage.js, tap (нужна кнопка, см. watchdog.js) и failed с причиной отказа.
+ * onEvent получает события из stage.js, tap (нужна кнопка, см. watchdog.js), away (страницу свернули, камеру
+ * отпустили до события resumed) и failed с причиной отказа.
  */
 export async function startCamera({ canvas, items, signal, onEvent }) {
   if (signal.aborted) return; // экран закрыли раньше, чем загрузился этот файл
@@ -43,14 +45,13 @@ export async function startCamera({ canvas, items, signal, onEvent }) {
   try {
     await loadEngine();
     if (signal.aborted) return;
-    onEvent('progress', 0.7);
     const camera = sharpenCamera(signal);
     focusOnTap(canvas, camera);
     const options = { canvas, items, signal, camera, onEvent, fail };
-    let outcome = await launch(options);
+    let outcome = await launchOnScreen(options);
     if (outcome === 'again') {
       useSmallerFrame();
-      outcome = await launch(options);
+      outcome = await launchOnScreen(options);
     }
     if (outcome === 'started') return;
     if (!camera.error && canReopen()) reopenPage();
@@ -72,11 +73,24 @@ async function askPermission() {
   stream.getTracks().forEach((track) => track.stop());
 }
 
-/** Одна попытка: started — камера пошла или уже не нужна, again — стоит повторить, stuck — повторять незачем. */
+/** Страницу свернули раньше, чем пошла камера, — это не отказ: вернутся, и запустим снова. */
+async function launchOnScreen(options) {
+  let outcome;
+  do outcome = await launch(options);
+  while (outcome === 'hidden');
+  return outcome;
+}
+
+/**
+ * Одна попытка: started — камера пошла или уже не нужна, again — стоит повторить, stuck — повторять незачем,
+ * hidden — страницу свернули.
+ */
 async function launch({ canvas, items, signal, camera, onEvent, fail }) {
   let answer;
+  let onResumed = () => {};
   const result = new Promise((resolve) => { answer = resolve; });
-  const stop = await startStage({
+  onEvent('progress', 0.7);
+  const stage = await startStage({
     canvas,
     items,
     signal,
@@ -84,13 +98,14 @@ async function launch({ canvas, items, signal, camera, onEvent, fail }) {
       if (signal.aborted) return;
       if (name === 'lost' || (name === 'camera' && detail === 'hasVideo')) camera.focus();
       if (name === 'started') answer('started');
+      if (name === 'resumed') onResumed();
       if (name === 'camera' && detail === 'failed') answer('again');
       if (name === 'error') fail(detail.item ? 'asset' : 'unknown', detail.error);
       onEvent(name, detail, content);
     },
   });
   if (signal.aborted) { // пока всё загружалось, экран закрыли
-    stop();
+    stage?.stop();
     return 'started';
   }
   const dismiss = watchCamera({
@@ -98,15 +113,17 @@ async function launch({ canvas, items, signal, camera, onEvent, fail }) {
     onStall: (canRetry) => answer(canRetry ? 'again' : 'stuck'),
   });
   signal.addEventListener('abort', () => answer('started'));
+  onBackground(signal, () => answer('hidden'));
 
   const outcome = await result;
   dismiss();
   if (signal.aborted) {
-    stop();
+    stage.stop();
   } else if (outcome === 'started') {
-    signal.addEventListener('abort', stop);
+    signal.addEventListener('abort', stage.stop);
+    onResumed = releaseInBackground({ stage, signal, onAway: () => onEvent('away'), onStall: () => fail('cameraStall') });
   } else {
-    stop();
+    stage.stop();
     await new Promise((resolve) => { setTimeout(resolve, RESTART_PAUSE); });
   }
   return outcome;

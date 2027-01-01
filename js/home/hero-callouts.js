@@ -6,34 +6,50 @@ import { isPhoneLayout } from '../lib/motion.js';
 const WIDE = { width: 1440, height: 1200 };
 const TALL = { width: 1080, height: 1350 };
 
-// from и to — секунды ролика; x и y — точка в долях широкого кадра, tallY — её высота в высоком кадре,
+// from и to — секунды ролика. Место точки в долях кадра: wide — широкий кадр, tall — высокий, для телефона,
+// mid — широкий на планшете, где низ закрывает заголовок. side — с какой стороны от точки подпись,
 // labelY — где кончается подпись над точкой.
 const CALLOUTS = [
-  { from: 1.6, to: 3.5, x: 0.5, y: 0.55, tallY: 0.36, side: 'right', small: 'hero_video_magnet', big: 'hero_video_relief' },
-  { from: 9.7, to: 13.3, x: 0.47, y: 0.45, side: 'left', accent: true, small: 'hero_video_on_screen', big: 'hero_video_alive' },
-  { from: 11.3, to: 13.3, x: 0.68, y: 0.3, side: 'above', small: 'hero_video_in_hand', big: 'hero_video_souvenir' },
-  { from: 18.3, to: 21.2, x: 0.57, y: 0.3, labelY: 0.19, side: 'above', accent: true, small: 'hero_video_from_print', big: 'hero_video_3d' },
+  {
+    from: 1.2, to: 2.8, small: 'hero_video_magnet', big: 'hero_video_relief',
+    wide: { x: 0.5, y: 0.55, side: 'right' },
+    tall: { x: 0.37, y: 0.41, side: 'right' },
+  },
+  {
+    from: 5.5, to: 7, small: 'hero_video_in_hand', big: 'hero_video_souvenir',
+    wide: { x: 0.53, y: 0.34, side: 'above' },
+    tall: { x: 0.42, y: 0.29, side: 'above' },
+  },
+  {
+    from: 8.2, to: 9.5, accent: true, small: 'hero_video_on_screen', big: 'hero_video_alive',
+    wide: { x: 0.695, y: 0.45, side: 'right' },
+    tall: { x: 0.67, y: 0.3, side: 'above', labelY: 0.165 },
+  },
+  {
+    from: 14.9, to: 16.4, accent: true, small: 'hero_video_from_print', big: 'hero_video_3d',
+    wide: { x: 0.415, y: 0.72, side: 'above', labelY: 0.34 },
+    tall: { x: 0.43, y: 0.5, side: 'above', labelY: 0.28 },
+    mid: { x: 0.67, y: 0.6, side: 'above', labelY: 0.2 },
+  },
 ];
-
-/** В высоком кадре сцена та же, но сам кадр уже, и сюжет в нём стоит по центру. */
-const tallX = (x) => {
-  const fromCentre = ((x - 0.5) * WIDE.width) / WIDE.height - 0.06;
-  return 0.5 + (fromCentre * TALL.height) / TALL.width;
-};
 
 /** Возвращает show(time): какие подписи видны на этой секунде. */
 export function createCallouts(frame, title, isTall) {
-  const callouts = CALLOUTS.map((data) => ({ ...data, element: calloutElement(data), start: data.side }));
+  const callouts = CALLOUTS.map((data) => ({ ...data, element: calloutElement(data) }));
   frame.append(...callouts.map(({ element }) => element));
   let box = frame.getBoundingClientRect();
+
+  function spotOf({ wide, mid, tall }) {
+    if (isTall()) return tall;
+    return (isPhoneLayout() && mid) || wide;
+  }
 
   function place(callout) {
     const film = isTall() ? TALL : WIDE;
     const scale = Math.max(box.width / film.width, box.height / film.height); // кадр закрывает рамку, как cover
     const [width, height] = [film.width * scale, film.height * scale];
-    const x = isTall() ? tallX(callout.x) : callout.x;
-    const y = (isTall() && callout.tallY) || callout.y;
-    const { element, side, labelY } = callout;
+    const { x, y, labelY } = spotOf(callout);
+    const { element, side } = callout;
     element.className = `callout callout--${side}${callout.accent ? ' callout--accent' : ''}${callout.visible ? ' is-visible' : ''}`;
     element.style.left = `${(box.width - width) / 2 + x * width}px`;
     element.style.top = `${(box.height - height) / 2 + y * height}px`;
@@ -43,16 +59,13 @@ export function createCallouts(frame, title, isTall) {
   }
 
   /** Подписи тесно: сбоку мешает край или заголовок — встаём над точкой, а сверху не помещается — под неё. */
-  function betterSide({ element, side, start }) {
+  function betterSide({ element, side }) {
     const own = element.getBoundingClientRect();
-    if (side === 'below' || (side === 'right' && start === 'left')) return side;
+    if (side === 'below') return side;
     if (side !== 'above') {
       const tight = own.right > box.right - 16 || own.left < box.left + box.width * 0.12;
       return tight || onTitle(own) ? 'above' : side;
     }
-    const label = element.querySelector('.callout__label').getBoundingClientRect();
-    const roomRight = box.right - (own.left + own.width / 2) > own.width + 128;
-    if (start === 'left' && !isPhoneLayout() && roomRight && onTitle(label)) return 'right';
     return own.top < box.top + 12 ? 'below' : side;
   }
 
@@ -75,7 +88,7 @@ export function createCallouts(frame, title, isTall) {
   function layout() {
     box = frame.getBoundingClientRect();
     for (const callout of callouts) {
-      callout.side = callout.start;
+      callout.side = spotOf(callout).side;
       settle(callout);
     }
   }

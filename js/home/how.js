@@ -1,25 +1,14 @@
 // «Как это работает»: дорожка в три экрана, по которой прокрутка ведёт 3D-сцену и подписи.
-// Нет видеокарты или 3D выключено — остаются три шага с картинками и роликом.
+// Нет видеокарты, медленная сеть или 3D выключено — остаются три шага с картинками.
 import { MODELS_ENABLED } from '../config.js';
 import { reducedMotion } from '../lib/motion.js';
 import { savesData } from '../lib/network.js';
-import { addSources, playQuietly, watchVisible } from '../lib/video.js';
+import { watchVisible } from '../lib/video.js';
 import { hasWebGL } from '../lib/webgl.js';
 import { LENGTH, captionAt, hintAt, railAt, restAt, stepAt } from '../how/timeline.js';
 
 export function startHow(section) {
   if (MODELS_ENABLED && !savesData() && hasWebGL()) startScene(section);
-  else startFilm(section.querySelector('video'));
-}
-
-/** Запасной вид: ролик оживления играет, пока он на экране. */
-function startFilm(video) {
-  if (savesData()) return; // вместо ролика останется его первый кадр
-  watchVisible(video, (visible) => {
-    if (visible) addSources(video, 'video/how/m01-alive');
-    if (visible && !reducedMotion()) playQuietly(video);
-    else video.pause();
-  });
 }
 
 function startScene(section) {

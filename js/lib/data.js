@@ -20,7 +20,7 @@ export const loadShops = () => load('shops');
 export const loadShowcase = () => load('showcase');
 export const loadAr = () => load('ar');
 
-/** Сколько моделей в каждом разделе: { magnets: 85, … }. */
+/** Сколько моделей в каждом разделе: { magnets: 86, … }. */
 export async function loadCounts() {
   const { items } = await loadProducts();
   return Object.fromEntries(SECTIONS.map(({ type }) => [type, items.filter((item) => item.section === type).length]));

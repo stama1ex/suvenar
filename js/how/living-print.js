@@ -1,100 +1,69 @@
-// Печать магнита оживает: снизу вверх идёт светящаяся линия, ниже неё вместо картинки видео.
-import * as THREE from 'three';
-import { clamp, lerp, progress, reducedMotion, smooth } from '../lib/motion.js';
-import { addSources, playQuietly } from '../lib/video.js';
-import { LOAD_VIDEO_AT, PLAY_AT, TIMES } from './timeline.js';
+// Финал блока: рисунок на магните оживает. Здесь решается, где сейчас линия и играет ли сцена за ней.
+import { lerp, progress, smooth } from '../lib/motion.js';
+import { materialsOf } from '../three/models.js';
+import { addToEdge, addToPrint, createUniforms } from './living-shaders.js';
+import { TIMES } from './timeline.js';
 
-const VIDEO_START = 0.5; // первые полсекунды ролика ещё неподвижны
-const STILL_FRAME = 1.7; // чёткий кадр для тех, кто просил меньше движения
-const HIDDEN = -0.05; // линия ниже печати
-const OPEN = 1.08; // линия выше печати
+const BELOW = -0.05; // линия ещё под печатью
+const ABOVE = 1.2; // линия уже над печатью
+const NO_LINE = 9; // вино и листья взлетают выше печати, обрезать их больше не надо
+const LEAST_TIME = 1.1; // секунды: быстрее линия не бежит, как бы резко ни прокрутили
+const STILL_MOMENT = 25; // «меньше движения»: сцена стоит на секунде, где вино рисует сердце
 
-// Дополнение к обычному материалу three.js. howUp — высота точки на печати от 0 до 1.
-const DECLARE = /* glsl */ `#include <common>
-uniform sampler2D uVideo;
-uniform float uReveal;
-uniform float uLine;
-uniform vec3 uLineColor;`;
+/** prepare(root) готовит сцену к показу, wake() просит нарисовать кадр. */
+export function createLivingPrint(magnet, { prepare, wake }) {
+  const uniforms = createUniforms();
+  const byName = (name) => materialsOf(magnet).find((material) => material.name === name);
+  addToPrint(byName('Web_print'), uniforms);
+  addToEdge(byName('Web_edge'), uniforms);
+  let living = null;
+  let state = 'waiting'; // → loading → ready или failed; gone — блок уже убрали
+  let share = 0; // какая доля печати ожила
+  let goal = 0;
 
-const PAINT = /* glsl */ `#include <map_fragment>
-float howUp = 1.0 - vMapUv.y;
-float howEdge = uReveal - howUp;
-float howAlive = smoothstep(0.0, 0.03, howEdge);
-float howThin = pow(clamp(1.0 - abs(howEdge) / 0.012, 0.0, 1.0), 2.0) * 2.5;
-float howWide = pow(clamp(1.0 - abs(howEdge) / 0.08, 0.0, 1.0), 2.0) * 0.45;
-vec3 howVideo = sRGBTransferEOTF(texture2D(uVideo, vMapUv)).rgb;
-diffuseColor.rgb *= 1.0 - howAlive;`;
-
-// Видео светится само, иначе студийный свет исказил бы его цвета.
-const GLOW = /* glsl */ `#include <emissivemap_fragment>
-totalEmissiveRadiance += howVideo * howAlive + uLineColor * (howThin + howWide) * uLine;`;
-
-const VARNISH = /* glsl */ `#include <lights_physical_fragment>
-#ifdef USE_CLEARCOAT
-material.clearcoat *= 1.0 - 0.85 * howAlive;
-#endif`;
-
-/** wake просит сцену нарисовать новый кадр. */
-export function createLivingPrint(material, wake) {
-  const video = document.createElement('video');
-  Object.assign(video, { muted: true, loop: true, playsInline: true, preload: 'auto' });
-  const texture = new THREE.VideoTexture(video);
-  texture.flipY = false; // иначе картинка перевернётся
-  texture.colorSpace = THREE.SRGBColorSpace;
-  const uniforms = {
-    uVideo: { value: texture },
-    uReveal: { value: HIDDEN },
-    uLine: { value: 0 },
-    uLineColor: { value: new THREE.Color() },
-  };
-  let goal = HIDDEN;
-
-  material.onBeforeCompile = (shader) => {
-    Object.assign(shader.uniforms, uniforms);
-    shader.fragmentShader = shader.fragmentShader
-      .replace('#include <common>', DECLARE)
-      .replace('#include <map_fragment>', PAINT)
-      .replace('#include <emissivemap_fragment>', GLOW)
-      .replace('#include <lights_physical_fragment>', VARNISH);
-  };
-  video.addEventListener('loadeddata', () => {
-    video.currentTime = reducedMotion() ? STILL_FRAME : VIDEO_START;
-  }, { once: true });
-  video.addEventListener('seeked', () => {
-    texture.needsUpdate = true;
+  async function load() {
+    state = 'loading';
+    try {
+      const { loadLivingScene } = await import('./living-scene.js');
+      const loaded = await loadLivingScene(uniforms);
+      if (state === 'gone') return;
+      magnet.add(loaded.root);
+      await prepare(loaded.root);
+      living = loaded;
+      state = 'ready';
+    } catch (error) {
+      console.error(error); // магнит останется просто магнитом
+      state = 'failed';
+    }
     wake();
-  });
+  }
 
   return {
-    /** Видео ещё грузится, а линии уже пора идти. */
-    isLate: (s) => s > TIMES.reveal[0] && video.childElementCount > 0 && video.readyState < 2,
-    isMoving: () => !video.paused || Math.abs(goal - uniforms.uReveal.value) > 0.001,
-    /** Доля открытой печати. */
-    share: () => clamp((uniforms.uReveal.value - HIDDEN) / (OPEN - HIDDEN), 0, 1),
+    share: () => share,
+    /** Линии уже пора идти, а сцена ещё загружается. */
+    isLate: (s) => s > TIMES.reveal[0] && state === 'loading',
+    isOpening: () => share !== goal,
+    isPlaying: () => share > 0,
+    dispose: () => { state = 'gone'; },
 
     update(s, time, { near, reduced, mono }) {
-      if (s > LOAD_VIDEO_AT && !video.childElementCount) addSources(video, 'video/how/m01-alive');
-      const ready = video.readyState >= 2;
-      const opened = progress(s, ...TIMES.reveal);
-      const isWanted = near && !reduced && s > PLAY_AT;
-      if (isWanted && ready && video.paused) {
-        if (opened === 0) video.currentTime = VIDEO_START;
-        playQuietly(video);
+      if (near && state === 'waiting') load();
+      const wasPlaying = share > 0;
+      goal = living ? progress(s, ...TIMES.reveal) : 0;
+      share = reduced ? goal : Math.min(goal, share + time / LEAST_TIME);
+      if (living && share > 0) {
+        if (!wasPlaying) living.showAt(reduced ? STILL_MOMENT : 0);
+        else if (near && !reduced) living.play(time);
       }
-      if (!isWanted) video.pause();
-      goal = ready ? lerp(HIDDEN, OPEN, opened) : HIDDEN;
-      const speed = reduced ? 1 : 1 - Math.exp(-time * 12); // опоздавшее видео откроется плавно
-      uniforms.uReveal.value += (goal - uniforms.uReveal.value) * speed;
-      const share = this.share();
-      uniforms.uLine.value = smooth(share, 0, 0.125) * (1 - smooth(share, 0.82, 1));
-      uniforms.uLineColor.value.set(mono ? '#ffffff' : '#c585ed').multiplyScalar(2.4);
-    },
+      if (living) living.root.visible = share > 0;
 
-    dispose() {
-      video.pause();
-      video.replaceChildren();
-      video.load(); // браузер бросает недокачанный ролик
-      texture.dispose();
+      uniforms.uHasScene.value = Number(share > 0);
+      uniforms.uReveal.value = share === 1 ? NO_LINE : lerp(BELOW, ABOVE, share);
+      uniforms.uRisen.value = smooth(share, 0.6, 1);
+      uniforms.uLine.value = smooth(share, 0, 0.125) * (1 - smooth(share, 0.76, 0.96));
+      uniforms.uLineColor.value.set(mono ? '#ffffff' : '#c585ed').multiplyScalar(2.4);
+      uniforms.uPrint.value.copy(magnet.matrixWorld);
+      uniforms.uPrintInverse.value.copy(magnet.matrixWorld).invert();
     },
   };
 }

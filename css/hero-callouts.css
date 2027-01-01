@@ -75,17 +75,6 @@
   color: rgb(244 242 255 / 0.68);
 }
 
-.callout--left {
-  flex-direction: row-reverse;
-  text-align: right;
-  translate: -100% -50%;
-}
-
-.callout--left .callout__line {
-  background: linear-gradient(to left, currentcolor, var(--fade));
-  transform-origin: right;
-}
-
 .callout--above {
   flex-direction: column-reverse;
   text-align: center;

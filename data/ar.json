@@ -16,8 +16,7 @@
    0,
    0
   ],
-  "video": "ar/video/m01.mp4",
-  "mask": "ar/masks/m01.webp"
+  "model": "ar/models/m01.glb"
  },
  {
   "id": "m13",
@@ -83,12 +82,12 @@
   "number": "M80",
   "target": "ar/targets/m80.json",
   "loop": true,
-  "scale": 1.477,
+  "scale": 2.034,
   "videoScale": 1,
   "offset": [
-   0.02,
-   -0.002,
-   0.007
+   -0.015,
+   0.122,
+   -0.133
   ],
   "rotation": [
    0,

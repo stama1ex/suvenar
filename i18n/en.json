@@ -174,7 +174,7 @@
     "contact": "Get in touch",
     "back_to_top": "Back to top",
     "company": "Company",
-    "copyright": "© 2026 suvenar.com. All rights reserved.",
+    "copyright": "© {year} suvenar.com. All rights reserved.",
     "terms": "Terms of Use",
     "privacy": "Privacy Policy"
   },

@@ -8,17 +8,14 @@ import { createCallouts } from './hero-callouts.js';
 import { createGlow } from './hero-glow.js';
 
 const TICK = 120; // мс между обновлениями подписей и света
-const POSTER_TIME = 11.67; // секунда ролика, с которой снят постер
+const POSTER_TIME = 12.17; // секунда ролика, с которой снят постер
 const TALL_FILM = '(max-width: 767.98px)';
 
 // Какой шаг подсвечен в каждую часть ролика, в секундах.
 const PHASES = [
-  { step: 0, from: 6.7, to: 7.4 },
-  { step: 1, from: 7.4, to: 9.4 },
-  { step: 2, from: 9.4, to: 13.3 },
-  { step: 0, from: 13.3, to: 16 },
-  { step: 1, from: 16, to: 17.3 },
-  { step: 2, from: 17.3, to: 26.3 },
+  { step: 0, from: 5.4, to: 6.6 },
+  { step: 1, from: 6.6, to: 8.1 },
+  { step: 2, from: 8.1, to: 27.4 },
 ];
 
 export function startHero(hero) {

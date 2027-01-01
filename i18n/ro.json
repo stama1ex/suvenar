@@ -174,7 +174,7 @@
     "contact": "Contact",
     "back_to_top": "Sus",
     "company": "Companie",
-    "copyright": "© 2026 suvenar.com. Toate drepturile rezervate.",
+    "copyright": "© {year} suvenar.com. Toate drepturile rezervate.",
     "terms": "Condiții de utilizare",
     "privacy": "Politica de confidențialitate"
   },
